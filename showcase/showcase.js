@@ -4,7 +4,7 @@
   var SYSTEMS = [
     { key: "furnace", word: "FURNACE", name: "Furnaces", line: "Warm all winter.", desc: "Repairs, tune-ups and new high-efficiency installs.", img: "img/furnace.webp?v=4", alt: "A modern high-efficiency gas furnace", fx: "embers" },
     { key: "ac", word: "COOL", name: "Air conditioning", line: "Quiet, even cooling.", desc: "Repairs, service and new central AC installs.", img: "img/ac.webp?v=2", alt: "A modern central air conditioner outdoor unit", fx: "snow" },
-    { key: "heatpump", word: "HEAT PUMP", name: "Heat pumps", line: "One system, all year.", desc: "Heat in winter and cooling in summer from one efficient unit.", img: "img/heatpump.webp", alt: "A modern cold-climate heat pump outdoor unit", fx: "drift" },
+    { key: "heatpump", word: "HEAT PUMP", name: "Heat pumps", line: "One system, all year.", desc: "Heat in winter and cooling in summer from one efficient unit.", img: "img/heatpump.webp?v=2", alt: "A modern cold-climate heat pump outdoor unit", fx: "drift" },
     { key: "thermostat", word: "SMART", name: "Smart thermostats", line: "Comfort from your phone.", desc: "Installed, connected and set up for you.", img: "img/thermostat.webp", alt: "A round smart thermostat", fx: "dust" }
   ];
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
