@@ -212,3 +212,17 @@ body { background-color: var(--color-paper); background-image: linear-gradient(v
 .review__who { color: var(--color-muted); font-size: var(--text-sm); }
 .reviews__note { margin-top: var(--space-lg); color: var(--color-muted); font-size: var(--text-sm); }
 @media (prefers-reduced-motion: reduce) { .reviews__track { scroll-behavior: auto; } .reviews__btn { transition: none; } }
+
+/* ---------- type refinement: Sora display, Manrope body, lighter and tighter for a premium feel ---------- */
+h1, h2, h3, .section-head, .chapter h1, .fix__line, .area__list, .trust__item strong, .svc h3, .sign h3 { font-stretch: normal; }
+.chapter h1 { font-weight: 700; letter-spacing: -0.045em; line-height: 1.0; }
+.section-head { font-weight: 700; letter-spacing: -0.04em; }
+.area__list { font-weight: 600; letter-spacing: -0.04em; }
+.trust__item strong, .svc h3, .sign h3 { font-weight: 600; letter-spacing: -0.025em; }
+.wordmark { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.03em; }
+body { font-weight: 450; letter-spacing: -0.005em; }
+.lede, .svc p, .sign p { line-height: 1.55; }
+.btn { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.01em; }
+.kicker { font-weight: 600; letter-spacing: 0; }
+.chapter h1 { font-size: clamp(2.5rem, 3.6vw + 1rem, 4.25rem); max-width: 14ch; }
+.chapter .lede { font-size: var(--text-md); max-width: 42ch; color: var(--color-ink-2); }
