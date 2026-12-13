@@ -1278,6 +1278,943 @@ var COMPANIES = {
   "certs": [
    "TSSA-certified (per site)"
   ]
+ },
+ "nevs-heating": {
+  "name": "Nev's Heating & Cooling",
+  "short": "Nev's",
+  "city": "Arnprior",
+  "phone": "(613) 623-2665",
+  "tel": "+16136232665",
+  "accent": "#0090CC",
+  "logo": "https://static.wixstatic.com/media/edd959_d545f939fb4e44618d7c49b85c67ed22~mv2.png",
+  "tagline": "Serving the Ottawa Valley for over 20 years!",
+  "about": "An Arnprior heating and air conditioning company started by Nevin Young over 20 years ago, now a team of about 10 serving Arnprior and the Ottawa Valley.",
+  "services": [
+   "Furnaces",
+   "Boilers",
+   "Fireplaces",
+   "Radiant and hydronic heating",
+   "Air conditioners",
+   "Heat pumps",
+   "Hot water tanks",
+   "Back-up generators",
+   "Pool heaters",
+   "Air cleaning and humidification",
+   "Protection and maintenance plans",
+   "Rentals and financing"
+  ],
+  "areas": [
+   "Arnprior",
+   "Ottawa Valley",
+   "Ottawa"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "dodds-heating": {
+  "name": "Dodds Heating & Cooling Ltd.",
+  "short": "Dodds",
+  "city": "Belleville",
+  "phone": "(613) 962-5111",
+  "tel": "+16139625111",
+  "accent": "#E40000",
+  "logo": "https://doddsheating.com/images/logo.png",
+  "tagline": "We service / repair all makes and models of boilers and furnaces in Prince Edward County and the Bay of Quinte area.",
+  "about": "An owner-run Belleville heating and cooling company led by Joe Dodds, servicing furnaces, boilers, oil tanks and air conditioners across Prince Edward County and the Bay of Quinte.",
+  "services": [
+   "Furnace installation and service",
+   "Boiler installation and service",
+   "Air conditioning installation and service",
+   "Oil tank installation and service",
+   "Steel and fiberglass oil tanks",
+   "Heat pumps",
+   "Ductless splits",
+   "Free in-home consultations"
+  ],
+  "areas": [
+   "Belleville",
+   "Prince Edward County",
+   "Bay of Quinte area"
+  ],
+  "since": null,
+  "certs": [
+   "TSSA member (logo on site)",
+   "Licensed and insured (per site)",
+   "Brands: Lennox, York, Armstrong, American Standard"
+  ]
+ },
+ "new-tin-shop": {
+  "name": "New Tin Shop Ltd.",
+  "short": "New Tin Shop",
+  "city": "Timmins",
+  "phone": "(705) 264-3649",
+  "tel": "+17052643649",
+  "accent": "#780018",
+  "logo": "https://newtinshop.com/wp-content/uploads/2023/09/NTS-scaled.jpg",
+  "tagline": "Trusted Plumbing and Heating Professionals since 1935",
+  "about": "A Timmins plumbing, heating and cooling company serving homes and businesses since 1935, with a fully stocked parts showroom and custom sheet metal shop.",
+  "services": [
+   "Furnaces (Bryant, Payne)",
+   "Boilers",
+   "Air conditioning",
+   "Ductless heat pumps",
+   "HRVs and indoor air quality",
+   "Fireplaces",
+   "Water heaters",
+   "Plumbing",
+   "Custom sheet metal",
+   "Sewer cleaning and camera inspection",
+   "Parts showroom"
+  ],
+  "areas": [
+   "Timmins",
+   "Surrounding areas"
+  ],
+  "since": "1935",
+  "certs": null
+ },
+ "houde-mechanical": {
+  "name": "Houde Mechanical Heating & Cooling",
+  "short": "Houde",
+  "city": "Cornwall",
+  "phone": "(613) 931-1103",
+  "tel": "+16139311103",
+  "accent": null,
+  "logo": "https://houdemechanical.com/wp-content/uploads/2023/05/houde-mechanical-logo-horizontal-colour.svg",
+  "tagline": "Upfront. Honest. Reliable. Service you can trust, when it counts",
+  "about": "A family owned and operated Cornwall heating and cooling company run by owners Steve and Lynn, with their son Mackenzie as General Manager and HVAC designer.",
+  "services": [
+   "Heating (gas, propane, electric)",
+   "Cooling",
+   "Ventilation and custom sheet metal",
+   "Hot water systems",
+   "Fireplaces",
+   "Generators (Generac)",
+   "In-floor heating",
+   "HVAC design",
+   "Maintenance",
+   "Commercial HVAC",
+   "Emergency service"
+  ],
+  "areas": [
+   "Cornwall",
+   "Surrounding area"
+  ],
+  "since": null,
+  "certs": [
+   "Brands: Lennox, Mitsubishi, Venmar, Navien, Generac"
+  ]
+ },
+ "upper-canada-hvac": {
+  "name": "Upper Canada HVAC Systems",
+  "short": "Upper Canada HVAC",
+  "city": "Brockville",
+  "phone": "(613) 341-9271",
+  "tel": "+16133419271",
+  "accent": "#CC9030",
+  "logo": "https://www.uppercanadahvac.ca/wp-content/uploads/2025/12/logo.png",
+  "tagline": "Family Owned & Operated!",
+  "about": "A locally owned, family-operated Brockville heating and cooling company; Randy Sloan and Dan Towell bring 25 years of combined experience in the Brockville HVAC market.",
+  "services": [
+   "Furnaces",
+   "Air conditioning",
+   "Fireplaces",
+   "Natural gas and propane service",
+   "Heat pumps",
+   "Indoor air quality",
+   "Commercial and industrial HVAC",
+   "24 hr service"
+  ],
+  "areas": [
+   "Brockville",
+   "Surrounding areas"
+  ],
+  "since": null,
+  "certs": [
+   "Goodman dealer (Goodman Brand Advantage page)"
+  ]
+ },
+ "sheaves-mechanical": {
+  "name": "Sheaves Mechanical",
+  "short": "Sheaves",
+  "city": "Renfrew",
+  "phone": "(613) 312-7299",
+  "tel": "+16133127299",
+  "accent": "#E41818",
+  "logo": "https://sheavesmechanical.ca/wp-content/uploads/2021/11/1404-Sheaves-Logo-Colour-339x173.jpeg",
+  "tagline": "Oh Geez! Better call Sheaves!",
+  "about": "A family owned and operated Ottawa Valley HVAC contractor with over 10 years in the trade and dispatch offices in Renfrew and Pembroke.",
+  "services": [
+   "High efficiency furnaces",
+   "Central air conditioning",
+   "Ductless heating and cooling",
+   "Heat pumps",
+   "Boilers and radiant in-floor heating",
+   "Stoves and fireplaces",
+   "Space and garage heating",
+   "Pool and patio heaters",
+   "Indoor air quality",
+   "Custom ductwork",
+   "Gas/propane connections",
+   "24H emergency service"
+  ],
+  "areas": [
+   "Renfrew",
+   "Pembroke",
+   "Arnprior",
+   "Calabogie",
+   "Cobden",
+   "Eganville",
+   "Petawawa"
+  ],
+  "since": null,
+  "certs": [
+   "10 year parts and labour warranty on installations (per site)"
+  ]
+ },
+ "lakehead-burner": {
+  "name": "Lakehead Burner Service Ltd.",
+  "short": "Lakehead Burner",
+  "city": "Thunder Bay",
+  "phone": "(807) 473-1890",
+  "tel": "+18074731890",
+  "accent": "#2490FC",
+  "logo": "https://static.wixstatic.com/media/ba2cd3_8475e8f870d845e0af845735c37de395~mv2.png",
+  "tagline": "Reliable HVAC, Furnace, and Boiler Contractors in Thunder Bay",
+  "about": "A family-owned Thunder Bay heating and cooling company in business since 1990, installing, repairing and servicing furnaces, boilers and air conditioning as an authorized Lennox dealer.",
+  "services": [
+   "Furnaces",
+   "Boilers",
+   "Air conditioning",
+   "Air quality (air cleaners, ventilators)",
+   "Maintenance",
+   "Lennox service and maintenance",
+   "24-hour emergency service"
+  ],
+  "areas": [
+   "Thunder Bay",
+   "Surrounding areas"
+  ],
+  "since": "1990",
+  "certs": [
+   "Authorized Lennox dealer",
+   "Licensed and trained technicians (per site)"
+  ]
+ },
+ "allam-heating": {
+  "name": "Allam Heating & Cooling",
+  "short": "Allam",
+  "city": "Thunder Bay",
+  "phone": "(807) 251-3585",
+  "tel": "+18072513585",
+  "accent": "#003C60",
+  "logo": "https://images.squarespace-cdn.com/content/v1/5fa6e1fcaf21c04dd26340cc/1604842248082-OZM3XCTG7R2OJIGQCVNC/ALLAM_Heating%26Cooling_Logo_Navy.PNG",
+  "tagline": "Come home to quality comfort.",
+  "about": "A family-owned Thunder Bay heating and cooling company built on over 10 years of HVAC experience, serving homes and businesses in Thunder Bay and the surrounding area.",
+  "services": [
+   "Furnace installation and repair",
+   "AC installation",
+   "Fireplace installation",
+   "Garage heaters",
+   "Gas line installation",
+   "Ventilation",
+   "New builds"
+  ],
+  "areas": [
+   "Thunder Bay",
+   "Surrounding area"
+  ],
+  "since": null,
+  "certs": [
+   "TSSA registered contractor (per Our Story)",
+   "Union, licensed and certified technicians"
+  ]
+ },
+ "mack-hvac": {
+  "name": "MACK HVAC",
+  "short": "Mack HVAC",
+  "city": "Smiths Falls",
+  "phone": "(343) 881-2345",
+  "tel": "+13438812345",
+  "accent": "#E40000",
+  "logo": "https://img1.wsimg.com/isteam/ip/57d7c50f-8b39-4172-8d0b-978264655852/blob-7209337.png",
+  "tagline": "Top-notch heating, ventilation, and air conditioning services to our community",
+  "about": "A Smiths Falls HVAC company whose team has over 17 years of experience, covering residential maintenance and installs plus commercial and commercial kitchen work.",
+  "services": [
+   "AC maintenance, service and installation",
+   "Heating tune-ups",
+   "Geothermal and heat pump maintenance",
+   "Gas fireplace maintenance",
+   "Generator maintenance and repair",
+   "Pool heaters",
+   "Commercial rooftop units, make-up air, exhaust fans",
+   "Commercial kitchen and refrigeration"
+  ],
+  "areas": [
+   "Smiths Falls",
+   "Surrounding area"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "brockville-hvac": {
+  "name": "Brockville HVAC",
+  "short": "Brockville HVAC",
+  "city": "Brockville",
+  "phone": "(613) 802-9263",
+  "tel": "+16138029263",
+  "accent": null,
+  "logo": "https://brockvillehvac.ca/wp-content/uploads/2023/04/Ai-Vector-Printing-Source-file-2-1-300x179.png",
+  "tagline": "Elevate Your Home Comfort with Our HVAC Services",
+  "about": "An owner-operated Brockville HVAC service and GE HVAC PRO with over a decade in the trade, handling installs, repairs and maintenance for homes and businesses.",
+  "services": [
+   "Air conditioning (central and ductless)",
+   "Furnaces, heat pumps and boilers",
+   "Air purification",
+   "Thermostats and controls",
+   "Ductwork",
+   "System installation and replacement",
+   "Maintenance and repair",
+   "Energy efficiency upgrades",
+   "24/7 emergency service"
+  ],
+  "areas": [
+   "Brockville",
+   "Surrounding areas"
+  ],
+  "since": null,
+  "certs": [
+   "GE HVAC PRO"
+  ]
+ },
+ "watson-mechanical": {
+  "name": "Watson Mechanical Ltd.",
+  "short": "Watson Mechanical",
+  "city": "Pembroke",
+  "phone": "(613) 732-1319",
+  "tel": "+16137321319",
+  "accent": "#FCD818",
+  "logo": "https://watsonmechanical.ca/wp-content/uploads/2019/07/logo-4.png",
+  "tagline": "Reliable service and support in all areas of heating, air conditioning, water heating and plumbing.",
+  "about": "A locally owned and operated Pembroke company established in 2004, providing heating, air conditioning, water heating and plumbing service across the Upper Ottawa Valley.",
+  "services": [
+   "Heating and furnace service",
+   "Air conditioning",
+   "Water heating (natural gas and propane)",
+   "Plumbing",
+   "Annual maintenance",
+   "Replacements and upgrades",
+   "Emergency service",
+   "Financing and leasing"
+  ],
+  "areas": [
+   "Pembroke",
+   "Petawawa",
+   "Cobden",
+   "Beachburg",
+   "Deep River",
+   "Chalk River"
+  ],
+  "since": "2004",
+  "certs": null
+ },
+ "hardy-boys-heating": {
+  "name": "Hardy Boys Heating Ltd.",
+  "short": "Hardy Boys",
+  "city": "Timmins",
+  "phone": "(705) 360-3577",
+  "tel": "+17053603577",
+  "accent": "#E43030",
+  "logo": "https://img1.wsimg.com/isteam/ip/fa248c3d-375c-4050-a70d-c348409af413/blob-cffc55a.png",
+  "tagline": "Family-Owned and Operated Since 1991. Serving Timmins and Area. Residential and Commercial.",
+  "about": "A family-owned Timmins heating company since 1991, selling, installing and servicing natural gas and propane systems for homes and businesses.",
+  "services": [
+   "Furnaces, air conditioners, heat pumps and boilers",
+   "Heating maintenance",
+   "24/7 emergency service",
+   "Water heaters and tankless (Bradford White, Navien)",
+   "Gas appliance hookups",
+   "Gas fireplaces (Savannah)",
+   "HRV/ERV indoor air quality (Venmar, Lifebreath)",
+   "Custom sheet metal",
+   "Garage and unit heaters (Reznor, Modine)",
+   "Financing O.A.C."
+  ],
+  "areas": [
+   "Timmins",
+   "Surrounding area"
+  ],
+  "since": "1991",
+  "certs": [
+   "Member of the Timmins Chamber of Commerce"
+  ]
+ },
+ "xcel-home-comfort": {
+  "name": "X-Cel Home Comfort",
+  "short": "X-Cel",
+  "city": "Smiths Falls",
+  "phone": "(613) 283-3312",
+  "tel": "+16132833312",
+  "accent": "#003C84",
+  "logo": "https://img1.wsimg.com/isteam/ip/ea5088cf-1487-4b0c-95c5-b5df7815c393/xcel%20logo.png",
+  "tagline": "Your local HVAC contractor. We can fix it!",
+  "about": "A family-run Smiths Falls HVAC company, owned by the MacFarlane family since 2004, with three MacFarlane brothers working as licensed technicians across Lanark County.",
+  "services": [
+   "Furnaces",
+   "Air conditioners",
+   "Water heaters (John Wood, tankless)",
+   "HRVs",
+   "Thermostats",
+   "Repairs and maintenance",
+   "Rentals, rent-to-own and financing"
+  ],
+  "areas": [
+   "Smiths Falls",
+   "Lanark County"
+  ],
+  "since": "2004",
+  "certs": [
+   "Licensed HVAC technicians (per site)"
+  ]
+ },
+ "hemlock-heating": {
+  "name": "Hemlock Heating and Cooling Ltd.",
+  "short": "Hemlock",
+  "city": "Perth",
+  "phone": "(613) 869-0910",
+  "tel": "+16138690910",
+  "accent": "#184824",
+  "logo": "https://static.wixstatic.com/media/9fb0d8_5c010b8f0c9140799262483e31bc586c~mv2.png",
+  "tagline": "Your Local Top-Rated Heating & Cooling Service",
+  "about": "An owner-operated heating and cooling company in Perth, run by Matt, offering furnace, AC, heat pump, fireplace and boiler work plus a yearly maintenance plan.",
+  "services": [
+   "Furnace installation and maintenance",
+   "AC maintenance and installation",
+   "Heat pump maintenance",
+   "Fireplace maintenance",
+   "Tankless and boiler maintenance",
+   "Diagnostics",
+   "Emergency furnace repair",
+   "Maintenance plan"
+  ],
+  "areas": [
+   "Perth",
+   "Surrounding areas"
+  ],
+  "since": null,
+  "certs": [
+   "Certified technicians (per site)"
+  ]
+ },
+ "watsons-heating-cooling": {
+  "name": "Watson's Heating & Cooling Ltd.",
+  "short": "Watson's",
+  "city": "North Bay",
+  "phone": "(705) 825-0794",
+  "tel": "+17058250794",
+  "accent": "#0078C0",
+  "logo": "https://static.wixstatic.com/media/ba2cd3_d10ba87e17a042e2b649694a7ab35449~mv2.png",
+  "tagline": "Top-notch heating and cooling services in North Bay, ON",
+  "about": "A family owned and operated North Bay heating and cooling company in business since 2018, serving residential and commercial customers.",
+  "services": [
+   "Furnaces",
+   "Heat pumps",
+   "Air conditioning",
+   "Ductless mini-splits",
+   "Fireplaces",
+   "Boilers",
+   "Water heaters",
+   "Rooftop units",
+   "New builds and conversions",
+   "Financing"
+  ],
+  "areas": [
+   "North Bay"
+  ],
+  "since": "2018",
+  "certs": [
+   "TSSA registered contractor",
+   "Licensed technicians",
+   "WSIB in good standing",
+   "Fully insured",
+   "Brands: Weil-McLain, Regency, Continental, Savannah, Modine, Rinnai, Carrier, Payne, Navien"
+  ]
+ },
+ "lamantia-heating": {
+  "name": "LAMANTIA Heating & Cooling Inc.",
+  "short": "Lamantia",
+  "city": "Windsor",
+  "phone": "(519) 965-8749",
+  "tel": "+15199658749",
+  "accent": null,
+  "logo": "https://irp.cdn-website.com/fc5bed9a/dms3rep/multi/lamantia.svg",
+  "tagline": "HVAC Services in Windsor and Surroundings",
+  "about": "A Windsor heating and cooling company founded by Tim LaMantia in 1991, serving homes and businesses across Windsor-Essex with sales, installation, repair and maintenance.",
+  "services": [
+   "Furnace repair and installation",
+   "Air conditioner repair",
+   "HVAC maintenance",
+   "HVAC cleaning",
+   "Filter changes",
+   "Heat pumps",
+   "Fireplace installation",
+   "HRV systems",
+   "Hot water tanks",
+   "HEPA filter upgrades",
+   "24-hour emergency service"
+  ],
+  "areas": [
+   "Windsor",
+   "Belle River",
+   "Amherstburg",
+   "Kingsville",
+   "LaSalle",
+   "Essex",
+   "Harrow",
+   "Colchester",
+   "Lakeshore"
+  ],
+  "since": "1991",
+  "certs": [
+   "Gas Fitter's licence",
+   "Refrigeration licence",
+   "City of Windsor Master's Licence",
+   "Sheet Metal Licence",
+   "TSSA Contractor's Licence",
+   "RHEEM pro-partner"
+  ]
+ },
+ "action-air-windsor": {
+  "name": "Action Air Heating and Air Conditioning Inc.",
+  "short": "Action Air",
+  "city": "Windsor",
+  "phone": "(226) 346-4313",
+  "tel": "+12263464313",
+  "accent": null,
+  "logo": null,
+  "tagline": "Call for a free quote",
+  "about": "A fully licensed and insured heating and air conditioning company serving Windsor, Essex County and surrounding areas since 2009, for residential and commercial customers.",
+  "services": [
+   "Heating system maintenance",
+   "Air conditioning installation",
+   "Residential maintenance plan",
+   "Heat pumps",
+   "Emergency HVAC repair",
+   "Gas appliances and fireplaces",
+   "Financing"
+  ],
+  "areas": [
+   "Windsor",
+   "Essex County",
+   "Surrounding areas"
+  ],
+  "since": "2009",
+  "certs": [
+   "Fully licensed and insured (no numbers shown)"
+  ]
+ },
+ "sarnia-heating": {
+  "name": "Sarnia Heating & Cooling Inc.",
+  "short": "Sarnia Heating",
+  "city": "Sarnia",
+  "phone": "(519) 542-3633",
+  "tel": "+15195423633",
+  "accent": "#0C3090",
+  "logo": "https://static.wixstatic.com/media/1ab81c_60a3dc500e03481fb8ca13a79e9b8b97~mv2.png",
+  "tagline": "An independent residential home comfort contractor",
+  "about": "An independent Sarnia home comfort company in business for over 70 years, owned since 2016 by the Kenny and Vautour families, with a fireplace showroom on Ontario Street.",
+  "services": [
+   "Gas furnaces",
+   "Air conditioning",
+   "Hot water tanks and tankless",
+   "Fireplaces (17+ on display)",
+   "Gas lines",
+   "Rheem and Navien boilers",
+   "Mini-splits and ductless",
+   "Indoor air quality",
+   "HVAC design",
+   "Furnace filters"
+  ],
+  "areas": [
+   "Sarnia",
+   "Surrounding area"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "policella": {
+  "name": "Policella Plumbing, Heating & Air Conditioning",
+  "short": "Policella",
+  "city": "Leamington",
+  "phone": "(519) 326-3033",
+  "tel": "+15193263033",
+  "accent": "#540C18",
+  "logo": "https://policellaplumbing.com/wp-content/uploads/2014/05/PolicellaLogo.png",
+  "tagline": "Your comfort is our business!",
+  "about": "A Leamington plumbing, heating and air conditioning company with a showroom at 162 Oak Street West, serving all of Essex County.",
+  "services": [
+   "Full-service heating and cooling",
+   "A/C inspection, maintenance and cleaning",
+   "Full-service plumbing",
+   "New construction",
+   "Free estimates",
+   "Showroom"
+  ],
+  "areas": [
+   "Leamington",
+   "Kingsville",
+   "Essex",
+   "Harrow",
+   "Wheatley",
+   "Windsor",
+   "LaSalle",
+   "Lakeshore",
+   "Amherstburg",
+   "Tilbury",
+   "All of Essex County"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "lloyds-woodstock": {
+  "name": "Lloyd's Heating, Air Conditioning & Electrical",
+  "short": "Lloyd's",
+  "city": "Woodstock",
+  "phone": "(519) 539-6161",
+  "tel": "+15195396161",
+  "accent": "#E41824",
+  "logo": "https://irp.cdn-website.com/c5e6b06a/dms3rep/multi/opt/LLoyds+Logo+Final+V1-01-1920w.jpg",
+  "tagline": "Locals love Lloyd's!",
+  "about": "A family-owned Woodstock HVAC and electrical contractor since 1947 and a Carrier Factory Authorized Dealer, serving homes and businesses within 50 to 100 km of Woodstock.",
+  "services": [
+   "Furnace installation and repair",
+   "Air conditioners",
+   "Ductless systems",
+   "Heat pumps",
+   "Indoor air quality",
+   "Fireplaces, stoves and inserts (Napoleon)",
+   "Electrical, generators and rewiring"
+  ],
+  "areas": [
+   "Woodstock",
+   "London",
+   "Ingersoll",
+   "Brantford",
+   "Stratford"
+  ],
+  "since": "1947",
+  "certs": [
+   "Carrier Factory Authorized Dealer",
+   "Carrier President's Award winner (2026)"
+  ]
+ },
+ "select-heating": {
+  "name": "Select Heating and Cooling Inc.",
+  "short": "Select Heating",
+  "city": "Woodstock",
+  "phone": "(226) 232-5559",
+  "tel": "+12262325559",
+  "accent": null,
+  "logo": "https://selectheatingandcooling.ca/wp-content/uploads/2020/10/Select-Heating-and-Cooling-01.svg",
+  "tagline": "Oxford County's Premier HVAC Company",
+  "about": "An Oxford County heating, cooling and fireplace company founded in 2017, now at a new location at 59 Montclair Drive in Woodstock.",
+  "services": [
+   "Air conditioner installation and repair",
+   "Furnace installation and repair",
+   "Fireplace installation",
+   "Service and maintenance",
+   "Retrofit installation",
+   "New construction",
+   "Design and zoning",
+   "Ventilation"
+  ],
+  "areas": [
+   "Woodstock",
+   "Oxford County",
+   "Surrounding area"
+  ],
+  "since": "2017",
+  "certs": [
+   "Certified technicians (no numbers shown)"
+  ]
+ },
+ "gastech": {
+  "name": "Gastech Solutions Inc.",
+  "short": "Gastech",
+  "city": "St. Thomas",
+  "phone": "(519) 633-5106",
+  "tel": "+15196335106",
+  "accent": null,
+  "logo": "https://gastechsolutionsinc.com/assets/images/gastech-logo-web-colour.svg",
+  "tagline": "Quality Heating and Cooling",
+  "about": "A family-owned heating and cooling company founded in 2006, based at 45 Progress Dr in St. Thomas and serving St. Thomas, London, Aylmer and Elgin County.",
+  "services": [
+   "High-efficiency gas furnaces",
+   "Boilers",
+   "Ductless systems",
+   "Air conditioning",
+   "Hot water",
+   "Clean air",
+   "Service and maintenance",
+   "Precision Care maintenance plan",
+   "Emergency service",
+   "Financing"
+  ],
+  "areas": [
+   "St. Thomas",
+   "London",
+   "Aylmer",
+   "Elgin County"
+  ],
+  "since": "2006",
+  "certs": [
+   "Licensed gas technicians (per team page)"
+  ]
+ },
+ "jcg-mechanical": {
+  "name": "JCG Mechanical Inc.",
+  "short": "JCG Mechanical",
+  "city": "Owen Sound",
+  "phone": "(519) 378-1495",
+  "tel": "+15193781495",
+  "accent": "#F09018",
+  "logo": "https://d14ty28lkqz1hw.cloudfront.net/data/org/26211/theme/43680/img/logo.png",
+  "tagline": "Experience Unmatched HVAC Service and Installation",
+  "about": "An Owen Sound HVAC contractor at 121 Jason St, offering residential and commercial heating and cooling installation, service and repair across Grey-Bruce.",
+  "services": [
+   "Residential HVAC installation",
+   "HVAC service and repair",
+   "Maintenance",
+   "Commercial and industrial heating and cooling",
+   "Furnace installation",
+   "Natural gas hookups"
+  ],
+  "areas": [
+   "Owen Sound",
+   "Port Elgin",
+   "Tobermory",
+   "Chesley",
+   "Markdale"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "boyce-hvac": {
+  "name": "Boyce Heating and Air Conditioning",
+  "short": "Boyce HVAC",
+  "city": "Collingwood",
+  "phone": "(705) 441-5872",
+  "tel": "+17054415872",
+  "accent": "#0084D8",
+  "logo": "https://boycehvac.com/wp-content/uploads/2023/06/Boyce-LogO-1024x556.png",
+  "tagline": "Stay Cool. Breathe Easy.",
+  "about": "A heating and air conditioning company with over 20 years of experience, offering geothermal, heat pump, HVAC service and installation.",
+  "services": [
+   "Geothermal",
+   "Air source heat pumps",
+   "Navien service",
+   "Natural gas and propane",
+   "HVAC service and installation"
+  ],
+  "areas": [
+   "Collingwood area"
+  ],
+  "since": null,
+  "certs": [
+   "Licensed in refrigeration",
+   "Navien service specialist"
+  ]
+ },
+ "dellers-heating": {
+  "name": "Deller's Heating",
+  "short": "Deller's",
+  "city": "Wasaga Beach",
+  "phone": "(705) 606-4365",
+  "tel": "+17056064365",
+  "accent": "#007860",
+  "logo": "https://static.wixstatic.com/media/6d4cd6_65a9920106754d4886f8c5d3de677cce~mv2.png",
+  "tagline": "Expert Cooling. Hometown Care.",
+  "about": "A family heating and cooling business opened in Wasaga Beach in June 2021 by Kyle, who has worked in HVAC since 2009, with Mariah running the office.",
+  "services": [
+   "Furnaces",
+   "Ductless heat pumps",
+   "Pool heaters",
+   "Fireplaces",
+   "Boilers",
+   "Rooftop units",
+   "Geothermal"
+  ],
+  "areas": [
+   "Wasaga Beach",
+   "Collingwood",
+   "The Blue Mountains"
+  ],
+  "since": "2021",
+  "certs": null
+ },
+ "cgs-hvac": {
+  "name": "CGS HVAC Inc.",
+  "short": "CGS HVAC",
+  "city": "Orillia",
+  "phone": "(705) 881-1950",
+  "tel": "+17058811950",
+  "accent": "#FC7830",
+  "logo": "https://images.squarespace-cdn.com/content/v1/6552b1e4845ce848ae152a83/39817a87-8d91-4533-a3d4-74498fd49038/Asset+1.png",
+  "tagline": "Partners in Your Home's Health",
+  "about": "A family-run Orillia heating and cooling company serving Simcoe County and Muskoka Lakes, with the same familiar technicians on every call.",
+  "services": [
+   "Furnace replacement, installation and maintenance",
+   "Boiler repair, replacement and maintenance",
+   "In-floor heating",
+   "Gas fireplaces",
+   "Outdoor gas fire pits",
+   "AC replacement, installation and maintenance",
+   "Ductless AC",
+   "Heat pumps",
+   "Air purification and ventilation",
+   "Custom sheet metal",
+   "Commercial HVAC and new construction"
+  ],
+  "areas": [
+   "Orillia",
+   "Simcoe County",
+   "Muskoka Lakes"
+  ],
+  "since": null,
+  "certs": [
+   "Licensed technicians (no numbers shown)"
+  ]
+ },
+ "top-notch-mechanical": {
+  "name": "Top Notch Mechanical Ltd.",
+  "short": "Top Notch",
+  "city": "Newmarket",
+  "phone": "(905) 716-0522",
+  "tel": "+19057160522",
+  "accent": "#F2C200",
+  "logo": "https://topnotchmechanical.com/wp-content/uploads/2024/06/top-notch-mechanical-logo-hp.png",
+  "tagline": "Your Local Heating & Air Conditioning Professionals",
+  "about": "A heating and air conditioning company led by Tony, serving homes and businesses in Bradford, Newmarket, Aurora, Richmond Hill, Innisfil and Cookstown.",
+  "services": [
+   "Furnace repair",
+   "Air conditioner repair and service",
+   "Gas fireplaces (Continental)",
+   "Garage heaters",
+   "Aprilaire home comfort",
+   "Maintenance",
+   "All makes and models"
+  ],
+  "areas": [
+   "Bradford",
+   "Newmarket",
+   "Aurora",
+   "Richmond Hill",
+   "Innisfil",
+   "Cookstown"
+  ],
+  "since": null,
+  "certs": [
+   "License #M-201874"
+  ]
+ },
+ "th-oliver": {
+  "name": "T.H. Oliver Heating & Air Conditioning",
+  "short": "T.H. Oliver",
+  "city": "Aurora",
+  "phone": "(905) 727-4258",
+  "tel": "+19057274258",
+  "accent": "#003090",
+  "logo": "https://static.wixstatic.com/media/ba2cd3_de0a572c6b904aa2ac43b9a43281332d~mv2.jpg",
+  "tagline": "Trust Your Home Comfort to Us!",
+  "about": "Aurora's heating and air conditioning company since 1924, with a showroom at 136 Wellington St E, serving Aurora, Newmarket and York Region.",
+  "services": [
+   "Gas furnace and central AC service and maintenance",
+   "Furnace and AC sales and retrofit installs",
+   "Ductless and heat pumps",
+   "Gas fireplaces",
+   "Truck-powered duct cleaning",
+   "Thermostats",
+   "Water heaters",
+   "Humidifiers, HRVs and air cleaners",
+   "Financing"
+  ],
+  "areas": [
+   "Aurora",
+   "Newmarket",
+   "York Region"
+  ],
+  "since": "1924",
+  "certs": [
+   "HRAI member",
+   "Daikin Comfort Pro",
+   "Aurora Chamber of Commerce Retail Business of the Year"
+  ]
+ },
+ "doug-scott-heating": {
+  "name": "Doug Scott Heating and Air Conditioning",
+  "short": "Doug Scott",
+  "city": "Whitby",
+  "phone": "(905) 668-6677",
+  "tel": "+19056686677",
+  "accent": "#1860B4",
+  "logo": "https://dougscotthc.com/resources/DougScottLogo2.gif",
+  "tagline": "Personal, Honest, Fast Service",
+  "about": "A residential furnace and air conditioning repair and replacement specialist since 1988, serving Durham Region with personal, no-pressure service from Doug himself.",
+  "services": [
+   "Residential gas furnace repair, maintenance and installation",
+   "Residential air conditioning repair, maintenance and installation",
+   "Gas fireplace repair",
+   "Oil to gas conversions",
+   "Complete ductwork systems",
+   "HRV repair and installation",
+   "Indoor air quality",
+   "Gas hot water tank repair",
+   "24-hour service"
+  ],
+  "areas": [
+   "Whitby",
+   "Brooklin",
+   "Oshawa",
+   "Courtice",
+   "Bowmanville",
+   "Ajax"
+  ],
+  "since": "1988",
+  "certs": null
+ },
+ "renes-home-comfort": {
+  "name": "René's Total Home Comfort Ltd.",
+  "short": "René's",
+  "city": "Brighton",
+  "phone": "(866) 597-0007",
+  "tel": "+18665970007",
+  "accent": null,
+  "logo": "https://reneshomecomfort.ca/wp-content/uploads/2024/10/Renes-Total-Home-Comfort-logo.svg",
+  "tagline": "Canadian, Family Owned and Operated",
+  "about": "A Canadian, family-owned heating, cooling and fireplace company with showrooms in Brighton and Campbellford, carrying Napoleon and other Canadian-made brands.",
+  "services": [
+   "Fireplaces",
+   "Wood stoves",
+   "Furnaces",
+   "Heat pumps",
+   "Air conditioning",
+   "Custom ductwork",
+   "In-floor radiant heating",
+   "Grills",
+   "Commercial heating and cooling",
+   "Financing (Financeit)"
+  ],
+  "areas": [
+   "Brighton",
+   "Campbellford",
+   "Northumberland County",
+   "Trent Hills"
+  ],
+  "since": null,
+  "certs": [
+   "Licensed and insured technicians",
+   "Napoleon dealer"
+  ]
  }
 };
 
