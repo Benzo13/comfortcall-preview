@@ -22,7 +22,8 @@ var COMPANIES = {
    "Rockland"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "kemptville-hvac": {
   "name": "Kemptville Heating & AC",
@@ -52,7 +53,8 @@ var COMPANIES = {
    "BBB accredited since 2013 (A+ rating)",
    "Fully licensed technicians",
    "Bryant equipment (furnaces and AC)"
-  ]
+  ],
+  "rating": null
  },
  "dion-comfort": {
   "name": "Dion Comfort Heating & Cooling",
@@ -90,7 +92,8 @@ var COMPANIES = {
   "since": null,
   "certs": [
    "Rheem partner"
-  ]
+  ],
+  "rating": null
  },
  "caron-heating": {
   "name": "Caron Heating & Cooling",
@@ -119,7 +122,8 @@ var COMPANIES = {
    "Ottawa"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "mckieran": {
   "name": "McKieran Heating & Cooling",
@@ -153,7 +157,8 @@ var COMPANIES = {
   "certs": [
    "TSSA certified",
    "Fully insured"
-  ]
+  ],
+  "rating": null
  },
  "mjk-heating": {
   "name": "MJK Heating & Cooling",
@@ -182,7 +187,8 @@ var COMPANIES = {
   "certs": [
    "Factory Authorized Bryant Dealer",
    "Licensed technicians"
-  ]
+  ],
+  "rating": null
  },
  "climate-keepers": {
   "name": "Climate Keepers Heating & Cooling",
@@ -193,7 +199,7 @@ var COMPANIES = {
   "accent": "#CF961C",
   "logo": "https://climatekeepers.ca/wp-content/uploads/2026/01/climatekeepers-logo.png",
   "tagline": "24/7 Emergency Service - We'll Bee There!",
-  "about": "A family-owned Ottawa HVAC company started in 2021 (their about page says 2020) to focus on energy-efficient systems sized right for each home. Their techs have over 15 years of experience and they also help with heat pump rebates.",
+  "about": "A family-owned Ottawa HVAC company started in 2021 to focus on energy-efficient systems sized right for each home. Their techs have over 15 years of experience and they also help with heat pump rebates.",
   "services": [
    "Furnace installation and repair",
    "AC installation and repair",
@@ -223,7 +229,8 @@ var COMPANIES = {
    "TSSA certified",
    "ESA registered",
    "BBB accredited (A+)"
-  ]
+  ],
+  "rating": null
  },
  "mannion": {
   "name": "Mannion Plumbing and Heating",
@@ -251,7 +258,8 @@ var COMPANIES = {
    "Kemptville"
   ],
   "since": "over 60 years",
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "comfortrama": {
   "name": "Comfortrama Heating & Cooling",
@@ -289,7 +297,8 @@ var COMPANIES = {
   "certs": [
    "TSSA-certified licensed gas technician",
    "Fully insured"
-  ]
+  ],
+  "rating": null
  },
  "advanced-hvac": {
   "name": "Advanced HVAC Inc.",
@@ -330,7 +339,8 @@ var COMPANIES = {
    "Factory authorized Bryant dealer",
    "Carrier dealer",
    "Mitsubishi Electric, Rinnai, American Standard, Uponor, Bradford White installer"
-  ]
+  ],
+  "rating": null
  },
  "mackay-heating": {
   "name": "MacKay Heating & Cooling",
@@ -365,7 +375,8 @@ var COMPANIES = {
   "certs": [
    "Certified gas fitters in Ontario",
    "Fully insured and bonded"
-  ]
+  ],
+  "rating": null
  },
  "orzech-heating": {
   "name": "Orzech Heating & Cooling",
@@ -394,7 +405,8 @@ var COMPANIES = {
    "Surrounding communities"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "generations-heating": {
   "name": "Generations Heating and Air Conditioning Ltd",
@@ -427,7 +439,8 @@ var COMPANIES = {
   "since": null,
   "certs": [
    "Brands: Bryant, Payne, John Wood, Navien, Continental, Kingsman"
-  ]
+  ],
+  "rating": null
  },
  "kingston-home-heating": {
   "name": "Kingston Home Heating",
@@ -457,7 +470,8 @@ var COMPANIES = {
   "certs": [
    "Licensed and insured",
    "Certified, well-trained technicians"
-  ]
+  ],
+  "rating": null
  },
  "custom-gas": {
   "name": "Custom Gas Heating & Air Conditioning",
@@ -484,7 +498,8 @@ var COMPANIES = {
    "Surrounding area"
   ],
   "since": "1986",
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "home-comfort-hvac": {
   "name": "Home Comfort HVAC",
@@ -513,8 +528,9 @@ var COMPANIES = {
   "certs": [
    "TSSA",
    "HRAI",
-   "Skilled Trades Ontario (names inferred from logo link URLs)"
-  ]
+   "Skilled Trades Ontario"
+  ],
+  "rating": null
  },
  "shiptons-heating": {
   "name": "Shipton's Heating & Cooling Ltd",
@@ -554,8 +570,9 @@ var COMPANIES = {
   "certs": [
    "Readers' Choice 2022 Platinum Winner",
    "Top Choice Air Conditioning & Heating Company 2022 and 2024",
-   "Fully licensed (no numbers shown)"
-  ]
+   "Fully licensed"
+  ],
+  "rating": null
  },
  "northland-home-comfort": {
   "name": "Northland Home Comfort Ltd.",
@@ -598,7 +615,8 @@ var COMPANIES = {
    "TSSA registered (Reg. FS-R-50021)",
    "WSIB covered",
    "Licensed and insured"
-  ]
+  ],
+  "rating": null
  },
  "hamilton-heating-cooling": {
   "name": "Hamilton Heating and Cooling",
@@ -632,7 +650,8 @@ var COMPANIES = {
    "TSSA certified (gas work)",
    "Licensed and insured",
    "Certified refrigerant technicians"
-  ]
+  ],
+  "rating": null
  },
  "arcc-mechanical": {
   "name": "A.R.C.C. Mechanical",
@@ -673,8 +692,9 @@ var COMPANIES = {
   "certs": [
    "TSSA licensed contractor",
    "Member of the Ontario College of Trades",
-   "Consumer Choice Awards recipient (no year given)"
-  ]
+   "Consumer Choice Awards recipient"
+  ],
+  "rating": null
  },
  "gillanders-heating": {
   "name": "Gillanders Heating Ltd.",
@@ -708,7 +728,8 @@ var COMPANIES = {
    "Lambton"
   ],
   "since": "1947",
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "evertemp": {
   "name": "Evertemp Inc.",
@@ -732,8 +753,9 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "Factory authorized and trained technicians (per site)"
-  ]
+   "Factory authorized and trained technicians"
+  ],
+  "rating": null
  },
  "syncair": {
   "name": "SyncAir Heating and Cooling Inc.",
@@ -759,8 +781,9 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "Licensed and insured (no numbers shown)"
-  ]
+   "Licensed and insured"
+  ],
+  "rating": null
  },
  "ambient-air-systems": {
   "name": "Ambient Air Systems",
@@ -792,7 +815,8 @@ var COMPANIES = {
    "TSSA certified",
    "WSIB certified",
    "Fully insured"
-  ]
+  ],
+  "rating": null
  },
  "comfortek": {
   "name": "Comfortek Heating & Air Conditioning Inc.",
@@ -823,7 +847,11 @@ var COMPANIES = {
    "Gas Technician licence (owner, since 1992)",
    "Certificate of Qualification, Refrigeration and Air Conditioning (owner, since 1997)",
    "BBB profile linked on site"
-  ]
+  ],
+  "rating": {
+   "stars": "5.0",
+   "count": "99"
+  }
  },
  "hvac-homestyle": {
   "name": "HVAC Homestyle Inc.",
@@ -846,8 +874,9 @@ var COMPANIES = {
   ],
   "since": "2013",
   "certs": [
-   "Certified HVAC technician (per owner bio, no licence numbers shown)"
-  ]
+   "Certified HVAC technician"
+  ],
+  "rating": null
  },
  "kyle-spurr-hvac": {
   "name": "Kyle Spurr HVAC",
@@ -885,7 +914,11 @@ var COMPANIES = {
    "Licensed Refrigeration and Air Conditioning Systems Mechanic (Ontario College of Trades)",
    "G2 licensed gas fitter",
    "TSSA certified"
-  ]
+  ],
+  "rating": {
+   "stars": "4.9",
+   "count": "264"
+  }
  },
  "dons-heating": {
   "name": "Don's Heating and Cooling",
@@ -925,8 +958,9 @@ var COMPANIES = {
   "since": "1990",
   "certs": [
    "Carrier Factory Authorized Dealer",
-   "Carrier President's Award, fifth consecutive year in 2024 (per site)"
-  ]
+   "Carrier President's Award, fifth consecutive year in 2024"
+  ],
+  "rating": null
  },
  "premier-hvac-brantford": {
   "name": "Premier HVAC Inc.",
@@ -959,8 +993,12 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "Licensed air conditioning and gas technicians (no numbers shown)"
-  ]
+   "Licensed air conditioning and gas technicians"
+  ],
+  "rating": {
+   "stars": "5.0",
+   "count": "29"
+  }
  },
  "emrick-mechanical": {
   "name": "Emrick Mechanical",
@@ -991,7 +1029,11 @@ var COMPANIES = {
   "since": null,
   "certs": [
    "Licensed 313A Refrigeration and Air Conditioning Systems Mechanic (co-founder Chris Stewart)"
-  ]
+  ],
+  "rating": {
+   "stars": "4.8",
+   "count": "39"
+  }
  },
  "frost-gas": {
   "name": "Frost Gas Services",
@@ -1016,7 +1058,11 @@ var COMPANIES = {
    "Brantford"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": {
+   "stars": "5.0",
+   "count": "32"
+  }
  },
  "bailey-heating": {
   "name": "Bailey Heating and Cooling Ltd.",
@@ -1055,7 +1101,11 @@ var COMPANIES = {
    "TSSA",
    "Safe Contractor certified",
    "Milton Chamber of Commerce member"
-  ]
+  ],
+  "rating": {
+   "stars": "4.8",
+   "count": "29"
+  }
  },
  "halls-heat-cool": {
   "name": "Hall's Heat & Cool Inc.",
@@ -1087,8 +1137,9 @@ var COMPANIES = {
   "since": "1975",
   "certs": [
    "Authorized Carrier dealer",
-   "Fully licensed technicians (no numbers shown)"
-  ]
+   "Fully licensed technicians"
+  ],
+  "rating": null
  },
  "pinewood-heating": {
   "name": "Pinewood Heating & Air Conditioning Ltd.",
@@ -1116,7 +1167,8 @@ var COMPANIES = {
    "Greater Toronto Area"
   ],
   "since": "1982",
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "gm-heating": {
   "name": "GM Heating & Cooling Inc.",
@@ -1148,9 +1200,13 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "Licensed and insured (no numbers shown)",
-   "10-year parts and labour warranty on installs (per site)"
-  ]
+   "Licensed and insured",
+   "10-year parts and labour warranty on installs"
+  ],
+  "rating": {
+   "stars": "5.0",
+   "count": "98"
+  }
  },
  "airtemp-hvac": {
   "name": "AirTemp HVAC Heating & Air Conditioning",
@@ -1184,8 +1240,9 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "TSSA-certified technicians (per site)"
-  ]
+   "TSSA-certified technicians"
+  ],
+  "rating": null
  },
  "air-heating-plus": {
   "name": "Air Heating Plus, Ltd.",
@@ -1212,9 +1269,13 @@ var COMPANIES = {
   ],
   "since": "2007",
   "certs": [
-   "TSSA-certified technicians (per site)",
+   "TSSA-certified technicians",
    "Sheet metal fabrication"
-  ]
+  ],
+  "rating": {
+   "stars": "4.8",
+   "count": "16"
+  }
  },
  "arthurs-fuel": {
   "name": "Arthurs Fuel",
@@ -1246,7 +1307,8 @@ var COMPANIES = {
   "certs": [
    "TSSA Quality Assessed Contractor",
    "WSIB certified"
-  ]
+  ],
+  "rating": null
  },
  "aq-heating": {
   "name": "AQ Heating and Cooling",
@@ -1276,8 +1338,12 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "TSSA-certified (per site)"
-  ]
+   "TSSA-certified"
+  ],
+  "rating": {
+   "stars": "5.0",
+   "count": "159"
+  }
  },
  "nevs-heating": {
   "name": "Nev's Heating & Cooling",
@@ -1309,7 +1375,11 @@ var COMPANIES = {
    "Ottawa"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": {
+   "stars": "4.9",
+   "count": "297"
+  }
  },
  "dodds-heating": {
   "name": "Dodds Heating & Cooling Ltd.",
@@ -1338,10 +1408,14 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "TSSA member (logo on site)",
-   "Licensed and insured (per site)",
+   "TSSA member",
+   "Licensed and insured",
    "Brands: Lennox, York, Armstrong, American Standard"
-  ]
+  ],
+  "rating": {
+   "stars": "4.7",
+   "count": "312"
+  }
  },
  "new-tin-shop": {
   "name": "New Tin Shop Ltd.",
@@ -1371,7 +1445,11 @@ var COMPANIES = {
    "Surrounding areas"
   ],
   "since": "1935",
-  "certs": null
+  "certs": null,
+  "rating": {
+   "stars": "4.5",
+   "count": "8"
+  }
  },
  "houde-mechanical": {
   "name": "Houde Mechanical Heating & Cooling",
@@ -1403,7 +1481,8 @@ var COMPANIES = {
   "since": null,
   "certs": [
    "Brands: Lennox, Mitsubishi, Venmar, Navien, Generac"
-  ]
+  ],
+  "rating": null
  },
  "upper-canada-hvac": {
   "name": "Upper Canada HVAC Systems",
@@ -1432,7 +1511,11 @@ var COMPANIES = {
   "since": null,
   "certs": [
    "Goodman dealer (Goodman Brand Advantage page)"
-  ]
+  ],
+  "rating": {
+   "stars": "4.8",
+   "count": "64"
+  }
  },
  "sheaves-mechanical": {
   "name": "Sheaves Mechanical",
@@ -1469,8 +1552,12 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "10 year parts and labour warranty on installations (per site)"
-  ]
+   "10 year parts and labour warranty on installations"
+  ],
+  "rating": {
+   "stars": "4.7",
+   "count": "38"
+  }
  },
  "lakehead-burner": {
   "name": "Lakehead Burner Service Ltd.",
@@ -1498,8 +1585,9 @@ var COMPANIES = {
   "since": "1990",
   "certs": [
    "Authorized Lennox dealer",
-   "Licensed and trained technicians (per site)"
-  ]
+   "Licensed and trained technicians"
+  ],
+  "rating": null
  },
  "allam-heating": {
   "name": "Allam Heating & Cooling",
@@ -1526,9 +1614,13 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "TSSA registered contractor (per Our Story)",
+   "TSSA registered contractor",
    "Union, licensed and certified technicians"
-  ]
+  ],
+  "rating": {
+   "stars": "5.0",
+   "count": "53"
+  }
  },
  "mack-hvac": {
   "name": "MACK HVAC",
@@ -1555,7 +1647,11 @@ var COMPANIES = {
    "Surrounding area"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": {
+   "stars": "5.0",
+   "count": "10"
+  }
  },
  "brockville-hvac": {
   "name": "Brockville HVAC",
@@ -1585,7 +1681,8 @@ var COMPANIES = {
   "since": null,
   "certs": [
    "GE HVAC PRO"
-  ]
+  ],
+  "rating": null
  },
  "watson-mechanical": {
   "name": "Watson Mechanical Ltd.",
@@ -1616,7 +1713,11 @@ var COMPANIES = {
    "Chalk River"
   ],
   "since": "2004",
-  "certs": null
+  "certs": null,
+  "rating": {
+   "stars": "4.6",
+   "count": "52"
+  }
  },
  "hardy-boys-heating": {
   "name": "Hardy Boys Heating Ltd.",
@@ -1647,7 +1748,8 @@ var COMPANIES = {
   "since": "1991",
   "certs": [
    "Member of the Timmins Chamber of Commerce"
-  ]
+  ],
+  "rating": null
  },
  "xcel-home-comfort": {
   "name": "X-Cel Home Comfort",
@@ -1674,8 +1776,9 @@ var COMPANIES = {
   ],
   "since": "2004",
   "certs": [
-   "Licensed HVAC technicians (per site)"
-  ]
+   "Licensed HVAC technicians"
+  ],
+  "rating": null
  },
  "hemlock-heating": {
   "name": "Hemlock Heating and Cooling Ltd.",
@@ -1703,8 +1806,12 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "Certified technicians (per site)"
-  ]
+   "Certified technicians"
+  ],
+  "rating": {
+   "stars": "5.0",
+   "count": "70"
+  }
  },
  "watsons-heating-cooling": {
   "name": "Watson's Heating & Cooling Ltd.",
@@ -1738,7 +1845,11 @@ var COMPANIES = {
    "WSIB in good standing",
    "Fully insured",
    "Brands: Weil-McLain, Regency, Continental, Savannah, Modine, Rinnai, Carrier, Payne, Navien"
-  ]
+  ],
+  "rating": {
+   "stars": "5.0",
+   "count": "13"
+  }
  },
  "lamantia-heating": {
   "name": "LAMANTIA Heating & Cooling Inc.",
@@ -1782,7 +1893,11 @@ var COMPANIES = {
    "Sheet Metal Licence",
    "TSSA Contractor's Licence",
    "RHEEM pro-partner"
-  ]
+  ],
+  "rating": {
+   "stars": "4.9",
+   "count": "104"
+  }
  },
  "action-air-windsor": {
   "name": "Action Air Heating and Air Conditioning Inc.",
@@ -1810,8 +1925,12 @@ var COMPANIES = {
   ],
   "since": "2009",
   "certs": [
-   "Fully licensed and insured (no numbers shown)"
-  ]
+   "Fully licensed and insured"
+  ],
+  "rating": {
+   "stars": "4.9",
+   "count": "49"
+  }
  },
  "sarnia-heating": {
   "name": "Sarnia Heating & Cooling Inc.",
@@ -1840,7 +1959,11 @@ var COMPANIES = {
    "Surrounding area"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": {
+   "stars": "4.6",
+   "count": "45"
+  }
  },
  "policella": {
   "name": "Policella Plumbing, Heating & Air Conditioning",
@@ -1874,7 +1997,8 @@ var COMPANIES = {
    "All of Essex County"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "lloyds-woodstock": {
   "name": "Lloyd's Heating, Air Conditioning & Electrical",
@@ -1906,7 +2030,11 @@ var COMPANIES = {
   "certs": [
    "Carrier Factory Authorized Dealer",
    "Carrier President's Award winner (2026)"
-  ]
+  ],
+  "rating": {
+   "stars": "4.7",
+   "count": "112"
+  }
  },
  "select-heating": {
   "name": "Select Heating and Cooling Inc.",
@@ -1935,8 +2063,12 @@ var COMPANIES = {
   ],
   "since": "2017",
   "certs": [
-   "Certified technicians (no numbers shown)"
-  ]
+   "Certified technicians"
+  ],
+  "rating": {
+   "stars": "4.9",
+   "count": "149"
+  }
  },
  "gastech": {
   "name": "Gastech Solutions Inc.",
@@ -1968,8 +2100,12 @@ var COMPANIES = {
   ],
   "since": "2006",
   "certs": [
-   "Licensed gas technicians (per team page)"
-  ]
+   "Licensed gas technicians"
+  ],
+  "rating": {
+   "stars": "4.9",
+   "count": "538"
+  }
  },
  "jcg-mechanical": {
   "name": "JCG Mechanical Inc.",
@@ -1997,7 +2133,8 @@ var COMPANIES = {
    "Markdale"
   ],
   "since": null,
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "boyce-hvac": {
   "name": "Boyce Heating and Air Conditioning",
@@ -2023,7 +2160,8 @@ var COMPANIES = {
   "certs": [
    "Licensed in refrigeration",
    "Navien service specialist"
-  ]
+  ],
+  "rating": null
  },
  "dellers-heating": {
   "name": "Deller's Heating",
@@ -2050,7 +2188,8 @@ var COMPANIES = {
    "The Blue Mountains"
   ],
   "since": "2021",
-  "certs": null
+  "certs": null,
+  "rating": null
  },
  "cgs-hvac": {
   "name": "CGS HVAC Inc.",
@@ -2082,8 +2221,12 @@ var COMPANIES = {
   ],
   "since": null,
   "certs": [
-   "Licensed technicians (no numbers shown)"
-  ]
+   "Licensed technicians"
+  ],
+  "rating": {
+   "stars": "4.9",
+   "count": "165"
+  }
  },
  "top-notch-mechanical": {
   "name": "Top Notch Mechanical Ltd.",
@@ -2115,7 +2258,11 @@ var COMPANIES = {
   "since": null,
   "certs": [
    "License #M-201874"
-  ]
+  ],
+  "rating": {
+   "stars": "4.7",
+   "count": "26"
+  }
  },
  "th-oliver": {
   "name": "T.H. Oliver Heating & Air Conditioning",
@@ -2148,7 +2295,11 @@ var COMPANIES = {
    "HRAI member",
    "Daikin Comfort Pro",
    "Aurora Chamber of Commerce Retail Business of the Year"
-  ]
+  ],
+  "rating": {
+   "stars": "4.7",
+   "count": "108"
+  }
  },
  "doug-scott-heating": {
   "name": "Doug Scott Heating and Air Conditioning",
@@ -2180,7 +2331,11 @@ var COMPANIES = {
    "Ajax"
   ],
   "since": "1988",
-  "certs": null
+  "certs": null,
+  "rating": {
+   "stars": "4.8",
+   "count": "21"
+  }
  },
  "renes-home-comfort": {
   "name": "René's Total Home Comfort Ltd.",
@@ -2214,7 +2369,8 @@ var COMPANIES = {
   "certs": [
    "Licensed and insured technicians",
    "Napoleon dealer"
-  ]
+  ],
+  "rating": null
  }
 };
 
@@ -2309,6 +2465,7 @@ var COMPANIES = {
     var tag = first(co.tagline, 60); if (tag) setAll('[data-brand="tagline"]', function (el) { el.textContent = tag; });
     setAll('[data-brand="headline"]', function (el) { el.textContent = co.headline || ("Heating and cooling in " + (co.city || "Ottawa") + "."); });
     setAll('[data-brand="about"]', function (el) { var ab = first(co.about, 170); if (ab) el.textContent = ab; else el.innerHTML = esc(co.short) + " repairs, installs and tunes furnaces, AC and heat pumps."; });
+    setAll('[data-brand="rating"]', function (el) { var r = co.rating; if (!r) return; el.innerHTML = '<span class="rating__stars" aria-hidden="true">\u2605\u2605\u2605\u2605\u2605</span><b>' + esc(r.stars) + '</b> from ' + esc(r.count) + ' Google reviews'; el.hidden = false; });
     setAll('[data-brand="note"]', function (el) {
       el.textContent = "A preview made for " + co.name + " by Comfort Call. Footage and photographs are AI-generated; your own photos, details and reviews go in before launch.";
     });

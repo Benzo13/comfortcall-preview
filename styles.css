@@ -2,7 +2,7 @@
  * paper: oklch(16% 0.025 255) · accent: oklch(72% 0.17 52) · display: Archivo (wide, 850) · body: Archivo · hero: a portrait window of photoreal footage scrubbed by scroll, the headline beside it, six chapters crossfading · nav: wordmark, three anchors, one action · footer: wordmark, phone, demo notice · imagery: the client's footage (AI-generated, replaceable) · signature: the camera flying through the front window as you scroll
  * axes: dark/grotesk-heavy/warm · posture: Restrained, ember reserved for actions and the progress marks · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, a heating page could be any trade; the journey follows this furnace's own air path and the signs name Ottawa's gas utility */
-@import url("./tokens.css?v=7");
+@import url("./tokens.css?v=8");
 @import url("./base.css");
 
 :root {
@@ -39,10 +39,10 @@
 
 .dock { position: fixed; z-index: var(--z-sticky); left: 50%; bottom: max(var(--space-md), env(safe-area-inset-bottom)); transform: translateX(-50%); display: flex; gap: var(--space-2xs); padding: var(--space-2xs); border-radius: var(--radius-pill); background: var(--color-paper-2); border: 1px solid var(--color-rule); box-shadow: 0 10px 30px -12px var(--color-scrim); }
 .dock a { white-space: nowrap; display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); text-decoration: none; font-weight: 650; font-size: var(--text-md); transition: background-color var(--dur-short) var(--ease-out); }
-.dock__call { color: var(--color-ink); }
-.dock__call:hover { background: var(--color-paper-3); }
-.dock__book { background: var(--color-accent); color: var(--color-accent-ink); }
-.dock__book:hover { background: var(--color-accent-2); }
+.dock__call { background: var(--color-accent); color: var(--color-accent-ink); gap: var(--space-2xs); }
+.dock__call:hover { background: var(--color-accent-2); }
+.dock__book { color: var(--color-ink); }
+.dock__book:hover { background: var(--color-paper-3); }
 .dock a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
 
 /* ---------- the journey: static by default (no script, reduced motion) ---------- */
@@ -265,3 +265,10 @@ body { font-weight: 450; -webkit-font-smoothing: antialiased; }
 .band__tel:hover { text-decoration: underline; }
 .band__tel:focus-visible, .btn--light:focus-visible { outline: 2px solid var(--color-accent-ink); outline-offset: 4px; }
 @media (max-width: 40rem) { .band__inner { padding: var(--space-2xl) var(--space-lg); } .trust__item { border-left: 0; padding-left: 0; } }
+
+/* call-first pass, 2026-12-13 */
+.ico { flex: none; }
+.rating { display: inline-flex; align-items: center; gap: var(--space-2xs); margin: 0 0 var(--space-md); font-size: var(--text-sm); color: var(--color-ink); }
+.rating[hidden] { display: none; }
+.chapter .rating .rating__stars, .rating .rating__stars { color: var(--color-star); letter-spacing: 0.08em; }
+.rating b { font-weight: 700; }

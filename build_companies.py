@@ -49,6 +49,14 @@ for slug, d in b2.items():
         "services": d.get("services") or None, "areas": d.get("areas") or None,
         "since": d.get("since"), "certs": d.get("certs") or None,
     }
+RATINGS = json.loads((here / "../../outreach/google-ratings.json").read_text(encoding="utf-8"))
+for k in out: out[k]["rating"] = RATINGS.get(k)
+NOTE = re.compile(r"\s*\((?:per |no |their |names inferred|logo on site)[^)]*\)", re.I)
+def clean(v):
+    if isinstance(v, str): return NOTE.sub("", v).strip()
+    if isinstance(v, list): return [clean(x) for x in v]
+    return v
+out = {k: {f: clean(x) for f, x in v.items()} for k, v in out.items()}
 js = (here / "personalize.js").read_text(encoding="utf-8")
 js = re.sub(r"var COMPANIES = \{.*?\};", "var COMPANIES = " + json.dumps(out, ensure_ascii=False, indent=1) + ";", js, count=1, flags=re.S)
 (here / "personalize.js").write_text(js, encoding="utf-8")
