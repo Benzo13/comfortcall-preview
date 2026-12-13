@@ -133,3 +133,13 @@
     ['pointerdown', 'wheel', 'focusin', 'touchstart'].forEach((e) => track.addEventListener(e, stop, { passive: true }));
   }
 })();
+
+// section reveals: fade up once as each block enters (content visible without JS)
+(() => {
+  if (!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+  const els = document.querySelectorAll('.trust__row, .services .section-head, .svc, .sign, .reviews__head, .review, .tuneup__grid, .area .section-head, .area__list');
+  els.forEach((el) => el.setAttribute('data-reveal', ''));
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  els.forEach((el, i) => { el.style.transitionDelay = (el.matches('.svc, .sign, .review') ? (i % 3) * 80 : 0) + 'ms'; io.observe(el); });
+})();
