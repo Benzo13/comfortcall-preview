@@ -29,6 +29,21 @@ for slug, (name, short, city) in base.items():
         "services": d.get("services") or None, "areas": d.get("areas") or None,
         "since": d.get("since"), "certs": d.get("certs") or None,
     }
+# batch 2 (outside Ottawa): names/city come from the content file, colours from their logos
+b2 = json.loads((here / "../../outreach/company-content-batch2.json").read_text(encoding="utf-8"))
+cols = json.loads((here / "../../outreach/batch2_colours.json").read_text(encoding="utf-8"))
+SKIP_LOGO2 = {"northland-home-comfort"}  # white "light" logo, invisible on the logo plate
+for slug, d in b2.items():
+    digits = re.sub(r"\D", "", d.get("phone") or "")[-10:]
+    acc = d.get("accent") if (d.get("accent") or "").startswith("#") else cols.get(slug)
+    out[slug] = {
+        "name": d["name"], "short": d.get("short") or d["name"], "city": d.get("city"),
+        "phone": f"({digits[:3]}) {digits[3:6]}-{digits[6:]}", "tel": "+1" + digits,
+        "accent": acc, "logo": None if slug in SKIP_LOGO2 else d.get("logo"),
+        "tagline": d.get("tagline"), "about": d.get("about"),
+        "services": d.get("services") or None, "areas": d.get("areas") or None,
+        "since": d.get("since"), "certs": d.get("certs") or None,
+    }
 js = (here / "personalize.js").read_text(encoding="utf-8")
 js = re.sub(r"var COMPANIES = \{.*?\};", "var COMPANIES = " + json.dumps(out, ensure_ascii=False, indent=1) + ";", js, count=1, flags=re.S)
 (here / "personalize.js").write_text(js, encoding="utf-8")

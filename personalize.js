@@ -331,6 +331,468 @@ var COMPANIES = {
    "Carrier dealer",
    "Mitsubishi Electric, Rinnai, American Standard, Uponor, Bradford White installer"
   ]
+ },
+ "mackay-heating": {
+  "name": "MacKay Heating & Cooling",
+  "short": "MacKay",
+  "city": "St. Catharines",
+  "phone": "(905) 688-1849",
+  "tel": "+19056881849",
+  "accent": "#CC9C3C",
+  "logo": "https://mackayheating.ca/wp-content/uploads/2024/10/MACKAY-HVAC-logo.png",
+  "tagline": "Your Trusted Local HVAC Experts",
+  "about": "A trusted HVAC service provider in the Niagara region since 1967, serving homes and businesses from its shop in St. Catharines.",
+  "services": [
+   "Furnaces",
+   "Air conditioning",
+   "Boilers",
+   "Water heaters",
+   "Mini splits",
+   "Heat pumps",
+   "Indoor air quality",
+   "Commercial HVAC",
+   "24/7 emergency service"
+  ],
+  "areas": [
+   "Grimsby",
+   "St. Catharines",
+   "Niagara Falls",
+   "Welland",
+   "Fort Erie",
+   "Niagara Region"
+  ],
+  "since": "1967",
+  "certs": [
+   "Certified gas fitters in Ontario",
+   "Fully insured and bonded"
+  ]
+ },
+ "orzech-heating": {
+  "name": "Orzech Heating & Cooling",
+  "short": "Orzech",
+  "city": "London",
+  "phone": "(519) 204-8080",
+  "tel": "+15192048080",
+  "accent": null,
+  "logo": null,
+  "tagline": "HVAC London Ontario. Quality Service Guaranteed.",
+  "about": "A London, Ontario heating, cooling and plumbing company founded by Victor Orzech, based at 15 Towerline Place.",
+  "services": [
+   "Furnace install, repair and replacement",
+   "Central and ductless AC",
+   "Heat pumps",
+   "Gas fireplaces",
+   "Ductwork",
+   "Pool heaters",
+   "Plumbing repairs",
+   "Commercial boiler and rooftop HVAC",
+   "Maintenance plans",
+   "Financing"
+  ],
+  "areas": [
+   "London",
+   "Surrounding communities"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "generations-heating": {
+  "name": "Generations Heating and Air Conditioning Ltd",
+  "short": "Generations Heating",
+  "city": "Kitchener",
+  "phone": "(519) 635-4561",
+  "tel": "+15196354561",
+  "accent": "#FC9C24",
+  "logo": "https://www.generationsheating.com/wp-content/uploads/2022/08/Generations-Logo-1.png",
+  "tagline": "Serving the Kitchener-Waterloo-Cambridge & Surrounding Areas for 20+ Years!",
+  "about": "A family-owned heating and air conditioning company serving Kitchener, Waterloo, Cambridge and the surrounding area.",
+  "services": [
+   "Furnaces",
+   "Air conditioners",
+   "Heat pumps",
+   "Water heaters",
+   "Pool heaters",
+   "Ductless heating and cooling",
+   "Fireplaces",
+   "Air quality",
+   "Water softeners",
+   "Gas fitting and piping"
+  ],
+  "areas": [
+   "Kitchener",
+   "Waterloo",
+   "Cambridge",
+   "Surrounding areas"
+  ],
+  "since": null,
+  "certs": [
+   "Brands: Bryant, Payne, John Wood, Navien, Continental, Kingsman"
+  ]
+ },
+ "kingston-home-heating": {
+  "name": "Kingston Home Heating",
+  "short": "Kingston Home Heating",
+  "city": "Kingston",
+  "phone": "(613) 389-5544",
+  "tel": "+16133895544",
+  "accent": "#6C0C0C",
+  "logo": "https://static.wixstatic.com/media/12e639_7b9f5ee3c0324eacbb99feb1ddf39d6e~mv2.png",
+  "tagline": "Trusted HVAC services in Kingston",
+  "about": "A Kingston heating and cooling company in business since 1990, now led by James Lilly, offering heating, cooling, water heaters, fireplaces and oil boilers.",
+  "services": [
+   "Heating",
+   "Boilers and water heaters",
+   "Air conditioning",
+   "Oil heat",
+   "Fireplaces",
+   "HVAC installation",
+   "Maintenance and repairs",
+   "Viessmann oil boilers",
+   "Memberships"
+  ],
+  "areas": [
+   "Kingston"
+  ],
+  "since": "1990",
+  "certs": [
+   "Licensed and insured",
+   "Certified, well-trained technicians"
+  ]
+ },
+ "custom-gas": {
+  "name": "Custom Gas Heating & Air Conditioning",
+  "short": "Custom Gas",
+  "city": "Orillia",
+  "phone": "(705) 326-1649",
+  "tel": "+17053261649",
+  "accent": null,
+  "logo": null,
+  "tagline": "Servicing Orillia, Ontario & Area since 1986",
+  "about": "An Orillia company installing and servicing natural gas and propane heating, hot water and air conditioning since 1986.",
+  "services": [
+   "Natural gas and propane installations",
+   "Domestic hot water",
+   "Boiler heating systems",
+   "Forced-air furnaces",
+   "Air conditioning",
+   "Single-room units",
+   "Zone heating and cooling",
+   "Ductless systems"
+  ],
+  "areas": [
+   "Orillia",
+   "Surrounding area"
+  ],
+  "since": "1986",
+  "certs": null
+ },
+ "home-comfort-hvac": {
+  "name": "Home Comfort HVAC",
+  "short": "Home Comfort HVAC",
+  "city": "Kingston",
+  "phone": "(613) 572-1511",
+  "tel": "+16135721511",
+  "accent": "#0C3C6C",
+  "logo": "https://irp.cdn-website.com/14e2fc61/dms3rep/multi/opt/226162783_109287398114270_2984037272198636047_n-189w.jpg",
+  "tagline": "Delivering Premier Comfort Solutions",
+  "about": "A Kingston heating and cooling company with about two decades of experience, covering a 150 km radius between Napanee and Gananoque.",
+  "services": [
+   "Heating and cooling systems",
+   "Water and fireplace systems",
+   "Gas and piping infrastructure",
+   "Air quality and ventilation"
+  ],
+  "areas": [
+   "Kingston",
+   "South Frontenac",
+   "Napanee",
+   "Gananoque",
+   "Sharbot Lake"
+  ],
+  "since": null,
+  "certs": [
+   "TSSA",
+   "HRAI",
+   "Skilled Trades Ontario (names inferred from logo link URLs)"
+  ]
+ },
+ "shiptons-heating": {
+  "name": "Shipton's Heating & Cooling Ltd",
+  "short": "Shipton's",
+  "city": "Hamilton",
+  "phone": "(905) 549-4616",
+  "tel": "+19055494616",
+  "accent": "#0CB4B4",
+  "logo": "https://d2if3j13w19mqs.cloudfront.net/6aaafc5d23d85fb823c14463/shiptons.ca/images/134ebd6a202c201c2897e34012c740cf2cd13ddc11c5364d972c14d4a88ac979.webp",
+  "tagline": "Your Family's Comfort is Our Business",
+  "about": "A locally owned and operated family heating and cooling company serving Hamilton, Burlington, Brantford, Niagara and nearby towns.",
+  "services": [
+   "Air conditioning repair and installation",
+   "Furnace repair and installation",
+   "Boilers",
+   "Heat pumps",
+   "Gas fireplaces",
+   "Water heaters and tankless",
+   "Air quality and duct cleaning",
+   "Water filtration",
+   "VIP Membership maintenance plan"
+  ],
+  "areas": [
+   "Hamilton",
+   "Ancaster",
+   "Dundas",
+   "Stoney Creek",
+   "Waterdown",
+   "Burlington",
+   "Oakville",
+   "Brantford",
+   "Caledonia",
+   "Grimsby",
+   "St. Catharines"
+  ],
+  "since": null,
+  "certs": [
+   "Readers' Choice 2022 Platinum Winner",
+   "Top Choice Air Conditioning & Heating Company 2022 and 2024",
+   "Fully licensed (no numbers shown)"
+  ]
+ },
+ "northland-home-comfort": {
+  "name": "Northland Home Comfort Ltd.",
+  "short": "Northland",
+  "city": "Warminster",
+  "phone": "(705) 321-9456",
+  "tel": "+17053219456",
+  "accent": "#243C54",
+  "logo": null,
+  "tagline": "Furnace, heat pump or hydronics, priced before anything is ordered.",
+  "about": "A Warminster-based heating and cooling company with 20+ years in the trade, serving Simcoe County and Muskoka with flat-rate, priced-up-front quotes.",
+  "services": [
+   "Hydronic heating",
+   "In-floor heating",
+   "Snow melt",
+   "Furnaces and air handlers",
+   "Central and ductless heat pumps",
+   "Air conditioning",
+   "Indoor air quality",
+   "Custom ductwork",
+   "Water heaters and tankless",
+   "Emergency service"
+  ],
+  "areas": [
+   "Barrie",
+   "Orillia",
+   "Coldwater",
+   "Midland",
+   "Penetanguishene",
+   "Oro-Medonte",
+   "Severn",
+   "Ramara",
+   "Washago",
+   "Gravenhurst",
+   "Bracebridge",
+   "Muskoka Lakes"
+  ],
+  "since": null,
+  "certs": [
+   "TSSA registered (Reg. FS-R-50021)",
+   "WSIB covered",
+   "Licensed and insured"
+  ]
+ },
+ "hamilton-heating-cooling": {
+  "name": "Hamilton Heating and Cooling",
+  "short": "Hamilton Heating & Cooling",
+  "city": "Hamilton",
+  "phone": "(905) 847-1641",
+  "tel": "+19058471641",
+  "accent": null,
+  "logo": null,
+  "tagline": "Heating & Cooling Experts Since 2000",
+  "about": "A Hamilton heating and cooling company serving Hamilton, Stoney Creek, Ancaster, Dundas and Waterdown with furnace, AC, heat pump and water heater work.",
+  "services": [
+   "AC repair, installation and replacement",
+   "Furnace repair, installation and maintenance",
+   "24/7 emergency furnace repair",
+   "Heat pumps",
+   "Water heaters (tank and tankless)",
+   "Air treatment, filtration and humidifiers"
+  ],
+  "areas": [
+   "Hamilton",
+   "Stoney Creek",
+   "Ancaster",
+   "Dundas",
+   "Waterdown",
+   "Glanbrook",
+   "Mount Hope"
+  ],
+  "since": "2000",
+  "certs": [
+   "TSSA certified (gas work)",
+   "Licensed and insured",
+   "Certified refrigerant technicians"
+  ]
+ },
+ "arcc-mechanical": {
+  "name": "A.R.C.C. Mechanical",
+  "short": "A.R.C.C.",
+  "city": "Innisfil",
+  "phone": "(705) 718-6616",
+  "tel": "+17057186616",
+  "accent": "#E49C54",
+  "logo": "https://irp.cdn-website.com/4ad82f3b/dms3rep/multi/opt/transparent-logo-1920w.png",
+  "tagline": "Dedicated to excellence in heating and cooling solutions",
+  "about": "An Innisfil HVAC contractor serving Simcoe County since 2013 with furnace, air conditioning, heat pump, boiler and gas work.",
+  "services": [
+   "Furnace installation and repair",
+   "Air conditioning installation and repair",
+   "Tankless water heaters",
+   "Heat pumps",
+   "Boilers",
+   "Water heaters",
+   "Ductless AC",
+   "Generators",
+   "Gas piping",
+   "Gas fireplaces",
+   "Sheet metal",
+   "HRV/ERV"
+  ],
+  "areas": [
+   "Innisfil",
+   "Angus",
+   "Barrie",
+   "Essa Township",
+   "Orillia",
+   "Oro-Medonte",
+   "Shanty Bay",
+   "Springwater",
+   "Wasaga"
+  ],
+  "since": "2013",
+  "certs": [
+   "TSSA licensed contractor",
+   "Member of the Ontario College of Trades",
+   "Consumer Choice Awards recipient (no year given)"
+  ]
+ },
+ "gillanders-heating": {
+  "name": "Gillanders Heating Ltd.",
+  "short": "Gillanders",
+  "city": "Chatham",
+  "phone": "(519) 354-3380",
+  "tel": "+15193543380",
+  "accent": "#E48424",
+  "logo": "https://gillandersheating.ca/wp-content/uploads/2023/07/Logo-1080x720-px-01.png",
+  "tagline": "We'll treat you like family!",
+  "about": "A family-run Chatham heating and cooling company in business since 1947, serving Chatham-Kent and nearby towns.",
+  "services": [
+   "AC tune-up, repair and installation",
+   "Ductless AC and heat pumps",
+   "Furnace tune-up, repair and installation",
+   "Fireplaces",
+   "Indoor air quality",
+   "Water heaters",
+   "Financing and leasing"
+  ],
+  "areas": [
+   "Chatham",
+   "Blenheim",
+   "Dresden",
+   "Tilbury",
+   "Ridgetown",
+   "Merlin",
+   "Thamesville",
+   "Wallaceburg",
+   "Sarnia",
+   "Lambton"
+  ],
+  "since": "1947",
+  "certs": null
+ },
+ "evertemp": {
+  "name": "Evertemp Inc.",
+  "short": "Evertemp",
+  "city": "Inverary",
+  "phone": "(613) 634-0178",
+  "tel": "+16136340178",
+  "accent": "#0C840C",
+  "logo": "https://cdn.actionlocalwebsites.com/wp-content/uploads/sites/132/2022/11/21110939/605.jpeg",
+  "tagline": "Quality service is our pride",
+  "about": "A locally and family owned heating, ventilation, air conditioning and refrigeration company in Inverary, serving the Greater Kingston area for more than 23 years.",
+  "services": [
+   "Heating",
+   "Ventilation",
+   "Air conditioning",
+   "Refrigeration"
+  ],
+  "areas": [
+   "Greater Kingston area",
+   "Inverary"
+  ],
+  "since": null,
+  "certs": [
+   "Factory authorized and trained technicians (per site)"
+  ]
+ },
+ "syncair": {
+  "name": "SyncAir Heating and Cooling Inc.",
+  "short": "SyncAir",
+  "city": "Peterborough",
+  "phone": "(683) 307-0001",
+  "tel": "+16833070001",
+  "accent": "#FC3C0C",
+  "logo": "https://www.syncair.ca/assets/logo.PNG",
+  "tagline": "Reliable heating and cooling solutions for homes across Peterborough and surrounding communities.",
+  "about": "A locally owned and operated heating and cooling company serving Peterborough, Kawartha Lakes and Durham.",
+  "services": [
+   "Furnace repair, installation and maintenance",
+   "AC repair, installation and maintenance",
+   "Heat pumps",
+   "Hot water tanks and tankless water heaters",
+   "Boilers"
+  ],
+  "areas": [
+   "Peterborough",
+   "Kawartha Lakes",
+   "Durham"
+  ],
+  "since": null,
+  "certs": [
+   "Licensed and insured (no numbers shown)"
+  ]
+ },
+ "ambient-air-systems": {
+  "name": "Ambient Air Systems",
+  "short": "Ambient Air",
+  "city": "Sutton",
+  "phone": "(905) 713-5398",
+  "tel": "+19057135398",
+  "accent": "#3C9CCC",
+  "logo": "https://ambientairsystems.com/wp-content/uploads/2025/12/header-10_header-10_logo_image-1.webp",
+  "tagline": "Honest, Professional and Affordable",
+  "about": "A locally owned heating and cooling company at 157 High St in Sutton, serving Georgina, Keswick, Newmarket and Aurora since 2007.",
+  "services": [
+   "Heating and furnace installation, repair and maintenance",
+   "Cooling and AC installation and repair",
+   "Water treatment systems",
+   "Gas piping",
+   "Residential emergency repairs",
+   "Commercial installation, repair and maintenance"
+  ],
+  "areas": [
+   "Georgina",
+   "Keswick",
+   "Sutton",
+   "Newmarket",
+   "Aurora"
+  ],
+  "since": "2007",
+  "certs": [
+   "TSSA certified",
+   "WSIB certified",
+   "Fully insured"
+  ]
  }
 };
 
@@ -358,6 +820,9 @@ var COMPANIES = {
     [/filter|air quality|duct|humid|purif/i, "Filter and airflow"]
   ];
   var BLURB = [
+    [/\boil\b/i, "Oil furnaces and tanks serviced and replaced."],
+    [/^heating$|hvac install|installation/i, "New systems sized right and installed clean."],
+    [/repair/i, "Fast diagnosis and repairs on all makes and models."],
     [/emergenc|24/i, "Heat out at night? Call any time and a tech comes out."],
     [/furnace.*(repair|install)|furnaces?$/i, "Repairs, replacements and high-efficiency installs."],
     [/clean|tune|mainten|plan/i, "Yearly checks that keep it safe, efficient and running."],

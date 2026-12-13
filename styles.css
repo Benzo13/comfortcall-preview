@@ -2,7 +2,7 @@
  * paper: oklch(16% 0.025 255) · accent: oklch(72% 0.17 52) · display: Archivo (wide, 850) · body: Archivo · hero: a portrait window of photoreal footage scrubbed by scroll, the headline beside it, six chapters crossfading · nav: wordmark, three anchors, one action · footer: wordmark, phone, demo notice · imagery: the client's footage (AI-generated, replaceable) · signature: the camera flying through the front window as you scroll
  * axes: dark/grotesk-heavy/warm · posture: Restrained, ember reserved for actions and the progress marks · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, a heating page could be any trade; the journey follows this furnace's own air path and the signs name Ottawa's gas utility */
-@import url("./tokens.css?v=6");
+@import url("./tokens.css?v=7");
 @import url("./base.css");
 
 :root {
