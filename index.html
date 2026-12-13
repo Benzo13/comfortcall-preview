@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthline Heating: furnace repair and tune-ups in Ottawa</title>
+<meta name="claude:search" content="A cinematic scroll-driven demo website for a heating company. Scrolling flies a camera from a snowy house at dusk through the window, past the thermostat, burner flame, filter and ducts, down to the furnace. Dark night-blue page with huge bold type, ember-orange pill buttons, a booking form and a floating call dock.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Furnace repair, tune-ups, filters and heat pumps across Ottawa. One call books a visit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="frames/f001.webp">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a class="wordmark" href="#top" data-brand="short">Hearthline</a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#fix">What we fix</a></li>
+        <li><a href="#signs">When to call</a></li>
+        <li><a href="#area">Where we go</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--small" href="#book">Book a visit</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- The journey: one pinned window, scroll moves the camera from the street to the furnace -->
+  <section class="journey" id="top" aria-label="From the street to the furnace">
+    <div class="journey__stage">
+      <div class="window" aria-hidden="true">
+        <img class="window__poster" src="img/1-house.webp" alt="" width="720" height="1290">
+        <canvas class="window__canvas" width="540" height="960"></canvas>
+        <div class="window__shade"></div>
+      </div>
+      <ol class="journey__marks" aria-hidden="true">
+        <li></li><li></li><li></li><li></li><li></li><li></li>
+      </ol>
+
+      <div class="chapters">
+        <div class="chapter chapter--hero is-on" data-from="0">
+          <h1>Follow the heat through your house.</h1>
+          <p class="lede"><span data-brand="short">Hearthline</span> repairs and tunes furnaces across Ottawa. One call books it.</p>
+          <div class="actions">
+            <a class="btn" href="#book">Book a visit</a>
+            <a class="btn btn--quiet" href="tel:+16135550142" data-tel>Call <span data-brand="phone">(613) 555-0142</span></a>
+          </div>
+          <p class="scroll-hint">Scroll to go inside</p>
+        </div>
+        <div class="chapter" data-from="0.18">
+          <h2>You set it to 21.</h2>
+          <p>From there it is the furnace’s job. Here is what has to go right.</p>
+        </div>
+        <div class="chapter" data-from="0.35">
+          <h2>A steady blue flame is a clean burn.</h2>
+          <p>Yellow, orange or a flame that dances is a reason to call.</p>
+        </div>
+        <div class="chapter" data-from="0.51">
+          <h2>The filter lets it breathe.</h2>
+          <p>A clogged one chokes the airflow and wears out the blower. Check it every month or two in winter.</p>
+        </div>
+        <div class="chapter" data-from="0.67">
+          <h2>Warm air reaches every room.</h2>
+          <p>A room that never warms up is usually an airflow problem, and often a quick fix.</p>
+        </div>
+        <div class="chapter" data-from="0.84">
+          <h2>We keep all of it working.</h2>
+          <p>One visit checks the flame, the filter, the airflow and the safety controls.</p>
+          <div class="actions"><a class="btn" href="#book">Book a visit</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fix" id="fix" aria-labelledby="fix-h">
+    <div class="container">
+      <h2 id="fix-h" class="visually-hidden">What we fix</h2>
+      <p class="fix__line">
+        We fix <a href="#book" data-issue="Furnace repair">furnaces that quit</a>,
+        tune <a href="#book" data-issue="Tune-up">furnaces before winter</a>,
+        swap <a href="#book" data-issue="Filter and airflow">filters</a>,
+        set up <a href="#book" data-issue="Thermostat">thermostats</a>
+        and service <a href="#book" data-issue="Heat pump or AC">heat pumps and AC</a>.
+      </p>
+      <p class="fix__note">Tap any of them to start a booking for it.</p>
+    </div>
+  </section>
+
+  <section class="signs" id="signs" aria-labelledby="signs-h">
+    <div class="container">
+      <h2 id="signs-h" class="section-head">Call us when you hear it, see it or feel it.</h2>
+      <ul class="signs__grid">
+        <li class="sign"><h3>A bang when it starts</h3><p>Gas building up before it lights. Get it looked at soon.</p></li>
+        <li class="sign"><h3>A yellow flame</h3><p>The burn is not clean. That can mean carbon monoxide.</p></li>
+        <li class="sign"><h3>One room stays cold</h3><p>Blocked ducts, a closed damper or a tired blower.</p></li>
+        <li class="sign"><h3>On, off, on again</h3><p>Short cycling wears parts out and runs up the gas bill.</p></li>
+        <li class="sign sign--alarm"><h3>You smell gas</h3><p>Leave the house first. Then call Enbridge Gas’s emergency line, and us after.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="tuneup" aria-labelledby="tune-h">
+    <div class="container tuneup__grid">
+      <figure class="tuneup__photo">
+        <img src="img/7-furnace.webp" alt="A clean high-efficiency furnace in a basement utility room" width="720" height="1290" loading="lazy">
+      </figure>
+      <div class="tuneup__copy">
+        <h2 id="tune-h" class="section-head">What a tune-up actually covers.</h2>
+        <ul class="checklist">
+          <li>Burners cleaned and the flame checked</li>
+          <li>Flame sensor and igniter tested</li>
+          <li>Heat exchanger inspected for cracks</li>
+          <li>Filter changed, blower cleaned</li>
+          <li>Carbon monoxide and venting checked</li>
+          <li>Thermostat calibrated</li>
+        </ul>
+        <a class="link-cta" href="#book" data-issue="Tune-up">Book a tune-up</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="area" id="area" aria-labelledby="area-h">
+    <div class="container">
+      <h2 id="area-h" class="section-head">Where we go.</h2>
+      <p class="area__list">Kanata <span>Orléans</span> Barrhaven <span>Nepean</span> Westboro <span>The Glebe</span> Gloucester <span>Stittsville</span> Manotick</p>
+      <p class="area__note">Somewhere else in Ottawa? Call and ask.</p>
+    </div>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-h">
+    <div class="container book__grid">
+      <div class="book__intro">
+        <h2 id="book-h" class="section-head">Tell us what it is doing.</h2>
+        <p>We call you back to set a time. Or skip the form and call now.</p>
+        <a class="book__phone" href="tel:+16135550142" data-tel><span data-brand="phone">(613) 555-0142</span></a>
+      </div>
+      <form class="book__form" data-endpoint="" novalidate>
+        <fieldset class="chips">
+          <legend>What’s going on?</legend>
+          <label><input type="radio" name="issue" value="No heat"><span>No heat</span></label>
+          <label><input type="radio" name="issue" value="Furnace repair"><span>Strange noise</span></label>
+          <label><input type="radio" name="issue" value="Tune-up"><span>Tune-up</span></label>
+          <label><input type="radio" name="issue" value="Filter and airflow"><span>Cold rooms</span></label>
+          <label><input type="radio" name="issue" value="Thermostat"><span>Thermostat</span></label>
+          <label><input type="radio" name="issue" value="Heat pump or AC"><span>Heat pump or AC</span></label>
+        </fieldset>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9 ()+\-.]{10,}">
+        </div>
+        <button class="btn btn--wide" type="submit">Request a visit</button>
+        <p class="book__help" id="book-help" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container foot__grid">
+    <p class="foot__mark" data-brand="short">Hearthline</p>
+    <div class="foot__col">
+      <a href="tel:+16135550142" data-tel><span data-brand="phone">(613) 555-0142</span></a>
+      <a href="#book">Book a visit</a>
+    </div>
+    <p class="foot__small" data-brand="note">Demo site for a fictional Ottawa heating company. Name, phone and service details are placeholders. Footage and photographs are AI-generated.</p>
+  </div>
+</footer>
+
+<div class="dock" role="group" aria-label="Quick contact">
+  <a class="dock__call" href="tel:+16135550142" data-tel>Call</a>
+  <a class="dock__book" href="#book">Book a visit</a>
+</div>
+
+<script src="personalize.js"></script>
+<script src="app.js" defer></script>
+</body>
+</html>
