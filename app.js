@@ -143,3 +143,9 @@
   const io = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   els.forEach((el, i) => { el.style.transitionDelay = (el.matches('.svc, .sign, .review') ? (i % 3) * 80 : 0) + 'ms'; io.observe(el); });
 })();
+
+// default demo cards: same icons as personalised ones
+document.querySelectorAll('.svc[data-icon]').forEach((li) => {
+  const h = li.querySelector('h3');
+  if (h && window.__svcIcon) li.insertAdjacentHTML('afterbegin', window.__svcIcon(h.textContent));
+});

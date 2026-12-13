@@ -337,7 +337,6 @@ var COMPANIES = {
 (function () {
   var slug = new URLSearchParams(location.search).get("c");
   var co = slug && Object.prototype.hasOwnProperty.call(COMPANIES, slug) ? COMPANIES[slug] : null;
-  if (!co) return;
 
   function hexToRgb(h) {
     var m = /^#?([0-9a-f]{6})$/i.exec(h || ""); if (!m) return null;
@@ -374,6 +373,33 @@ var COMPANIES = {
     [/commercial/i, "Rooftop units and HVAC for shops and offices."]
   ];
   function blurbFor(name) { for (var i = 0; i < BLURB.length; i++) if (BLURB[i][0].test(name)) return BLURB[i][1]; return "Done right, with a price before any work starts."; }
+  var ICON = {
+    flame: '<path d="M12 3c1 3 4 4.5 4 9a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-8z"/>',
+    snow: '<path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2"/>',
+    wind: '<path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/>',
+    drop: '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
+    gauge: '<circle cx="12" cy="13" r="8"/><path d="M12 13l4-4M8 17h8"/>',
+    wrench: '<path d="M14.5 5.5a4 4 0 0 0 5 5L12 18a2.1 2.1 0 0 1-3-3l7.5-7.5a4 4 0 0 0-2-2z"/><path d="M6 21l3-3"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    home: '<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+    building: '<path d="M4 21V5l8-2v18M12 9h8v12M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/>',
+    check: '<path d="M4 12l5 5L20 6"/>'
+  };
+  function iconFor(n) {
+    if (/emergenc|24/i.test(n)) return "clock";
+    if (/heat pump|ductless|mini/i.test(n)) return "wind";
+    if (/air cond|\bac\b|cool/i.test(n)) return "snow";
+    if (/water|tankless|plumb|boiler|radiant/i.test(n)) return "drop";
+    if (/thermostat/i.test(n)) return "gauge";
+    if (/clean|tune|mainten|plan|inspect/i.test(n)) return "wrench";
+    if (/commercial/i.test(n)) return "building";
+    if (/duct|air quality|humid|purif|ventil/i.test(n)) return "wind";
+    if (/furnace|fireplace|gas|heat/i.test(n)) return "flame";
+    return "check";
+  }
+  function svg(k) { return '<svg class="svc__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICON[k] + "</svg>"; }
+  window.__svcIcon = function (n) { return svg(iconFor(n)); };
+
   function issueFor(name) { for (var i = 0; i < ISSUE.length; i++) if (ISSUE[i][0].test(name)) return ISSUE[i][1]; return "Furnace repair"; }
 
   function apply() {
@@ -409,7 +435,7 @@ var COMPANIES = {
     if (co.services && co.services.length) setAll("[data-services]", function (ul) {
       ul.innerHTML = co.services.slice(0, 8).map(function (s, i) {
         var name = typeof s === "string" ? s : s.name, blurb = typeof s === "string" ? "" : (s.blurb || "");
-        return '<li class="svc' + (i === 0 ? " svc--lead" : "") + '"><h3>' + esc(name) + "</h3><p>" + esc(blurb || blurbFor(name)) +
+        return '<li class="svc' + (i === 0 ? " svc--lead" : "") + '">' + svg(iconFor(name)) + '<h3>' + esc(name) + "</h3><p>" + esc(blurb || blurbFor(name)) +
           '</p><a href="#book" data-issue="' + issueFor(name) + '">Get a quote</a></li>';
       }).join("");
     });
@@ -431,5 +457,6 @@ var COMPANIES = {
 
     document.title = co.short + ": heating and cooling" + (co.city ? " in " + co.city : "");
   }
+  if (!co) return;
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply); else apply();
 })();
