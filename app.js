@@ -115,3 +115,21 @@
     });
   }
 })();
+
+// reviews carousel: buttons, plus a slow auto-advance that stops on interaction or reduced motion
+(() => {
+  const track = document.querySelector('[data-reviews]');
+  if (!track) return;
+  const step = () => (track.firstElementChild ? track.firstElementChild.getBoundingClientRect().width + 16 : 300);
+  const go = (dir) => {
+    const end = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+    if (dir > 0 && end) track.scrollTo({ left: 0 }); else track.scrollBy({ left: dir * step() });
+  };
+  document.querySelectorAll('[data-rev]').forEach((b) => b.addEventListener('click', () => { stop(); go(+b.dataset.rev); }));
+  let timer = null;
+  const stop = () => { clearInterval(timer); timer = null; };
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    timer = setInterval(() => go(1), 5000);
+    ['pointerdown', 'wheel', 'focusin', 'touchstart'].forEach((e) => track.addEventListener(e, stop, { passive: true }));
+  }
+})();

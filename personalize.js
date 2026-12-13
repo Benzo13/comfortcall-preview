@@ -418,6 +418,8 @@ var COMPANIES = {
       p.innerHTML = co.areas.slice(0, 10).map(function (a, i) { return i % 2 ? "<span>" + esc(a) + "</span>" : esc(a); }).join(" ");
     });
 
+    if (co.areas && co.areas.length) document.querySelectorAll(".review__who").forEach(function (el, i) { el.textContent = "Homeowner, " + co.areas[i % co.areas.length]; });
+
     var facts = [];
     if (co.since) facts.push([/^\d{4}$/.test(co.since) ? "Since " + co.since : co.since.charAt(0).toUpperCase() + co.since.slice(1), "Serving " + (co.city || "the area")]);
     (co.certs || []).slice(0, 2).forEach(function (c) { facts.push([c, "Certified"]); });
