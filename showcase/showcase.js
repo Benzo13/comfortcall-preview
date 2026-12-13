@@ -37,7 +37,6 @@
     $$("[data-brand='city']").forEach(function (el) { el.textContent = co.city || "your area"; });
     $$("[data-brand='phone']").forEach(function (el) { el.textContent = co.phone; });
     $$("[data-tel]").forEach(function (el) { el.setAttribute("href", "tel:" + co.tel); });
-    var ab = first(co.about, 220); if (ab) $$("[data-brand='about']").forEach(function (el) { el.textContent = ab; });
     if (co.logo) {
       var img = $("[data-brand='logo']");
       if (img) { img.src = co.logo; img.alt = co.short + " logo"; img.onload = function () { img.closest(".brand__plate").hidden = false; }; }
@@ -49,10 +48,43 @@
     var rt = $("[data-brand='rating']");
     if (rt) { rt.innerHTML = '<span class="rating__stars" aria-hidden="true">★★★★★</span><b>' + esc(r.stars) + "</b> from " + esc(r.count) + " Google reviews"; rt.hidden = false; }
     var big = $("[data-brand='bigrating']");
-    if (big) { big.innerHTML = '<span class="proof__num">' + esc(r.stars) + '</span><span class="proof__stars" aria-hidden="true">★★★★★</span><span class="proof__count">' + esc(r.count) + " Google reviews</span>"; big.hidden = false; }
-  } else {
-    var ph = $("[data-brand='proofhead']"); if (ph) ph.textContent = "Local, and here to stay.";
+    if (big) { big.innerHTML = '<span class="about__num">' + esc(r.stars) + '</span><span class="about__stars" aria-hidden="true">★★★★★</span><span class="about__label">from ' + esc(r.count) + " Google reviews</span>"; big.hidden = false; }
   }
+  if (co) {
+    var since = String(co.since || "").match(/\b(18|19|20)\d\d\b/);
+    var sn = $("[data-brand='since']");
+    if (since && sn) { sn.innerHTML = '<span class="about__num">' + esc(since[0]) + '</span><span class="about__label">the year we started</span>'; sn.hidden = false; }
+    if (co.certs && co.certs.length) { var cl = $("[data-brand='certs']"); if (cl) { cl.innerHTML = co.certs.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join(""); cl.hidden = false; } }
+    if (co.services && co.services.length) { var sl = $("[data-brand='services']"); if (sl) sl.innerHTML = co.services.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join(""); }
+    var fin = (co.services || []).concat(co.certs || []).some(function (t) { return /financ/i.test(t); });
+    if (fin) $$("[data-brand='financing']").forEach(function (el) { el.hidden = false; });
+    if (co.areas && co.areas.length) $$(".review__who").forEach(function (el, i) { el.textContent = "Homeowner, " + co.areas[i % co.areas.length]; });
+    var full = co.about ? String(co.about) : ""; if (full) $$("[data-brand='about']").forEach(function (el) { el.textContent = full; });
+  }
+
+  /* ---------- header goes solid once past the stage ---------- */
+  var top = $(".top"), stg = $(".stage");
+  if (top && stg && "IntersectionObserver" in window) new IntersectionObserver(function (es) { top.classList.toggle("is-solid", !es[0].isIntersecting); }, { rootMargin: "-80px 0px 0px 0px" }).observe(stg);
+
+  /* ---------- menu ---------- */
+  var tog = $(".nav__toggle"), list = $(".nav__list");
+  if (tog && list) {
+    tog.addEventListener("click", function () { var open = tog.getAttribute("aria-expanded") !== "true"; tog.setAttribute("aria-expanded", open ? "true" : "false"); list.classList.toggle("is-open", open); });
+    $$("a", list).forEach(function (a) { a.addEventListener("click", function () { tog.setAttribute("aria-expanded", "false"); list.classList.remove("is-open"); }); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && list.classList.contains("is-open")) { tog.setAttribute("aria-expanded", "false"); list.classList.remove("is-open"); tog.focus(); } });
+  }
+
+  /* ---------- reviews carousel ---------- */
+  (function () {
+    var track = $("[data-reviews]"); if (!track) return;
+    var timer = null, halted = false;
+    function step(dir) { var card = track.querySelector(".review"); if (!card) return; var w = card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 16); var max = track.scrollWidth - track.clientWidth - 4; var next = track.scrollLeft + dir * w; if (next > max + 2) next = 0; if (next < -2) next = max; track.scrollTo({ left: next, behavior: reduce ? "auto" : "smooth" }); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function halt() { halted = true; stop(); }
+    $$("[data-rev]").forEach(function (b) { b.addEventListener("click", function () { halt(); step(+b.dataset.rev); }); });
+    ["pointerdown", "wheel", "keydown", "focusin"].forEach(function (ev) { track.addEventListener(ev, halt, { passive: true }); });
+    if (!reduce && "IntersectionObserver" in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting && timer === null && !halted) timer = setInterval(function () { if (!document.hidden) step(1); }, 5000); else if (!es[0].isIntersecting) stop(); }).observe(track);
+  })();
 
   /* ---------- carousel ---------- */
   var stage = $(".stage"), word = $(".stage__word"), img0 = $(".stage__img");

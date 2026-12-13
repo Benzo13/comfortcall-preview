@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=satoshi@400,500,700&f[]=clash-display@600,700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/furnace.webp?v=4">
-<link rel="stylesheet" href="showcase.css?v=2">
+<link rel="stylesheet" href="showcase.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,6 +19,16 @@
     <span class="brand__plate" hidden><img data-brand="logo" alt="" width="120" height="40"></span>
     <span class="brand__name" data-brand="short">Hearthline</span>
   </a>
+  <nav class="nav" aria-label="Main">
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <ul class="nav__list" id="nav-list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#area">Areas</a></li>
+    </ul>
+  </nav>
   <a class="top__call" href="tel:+16135550142" data-tel>
     <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
     <span data-brand="phone">(613) 555-0142</span>
@@ -82,17 +92,77 @@
     </div>
   </section>
 
-  <section class="proof" aria-labelledby="proof-h">
-    <div class="wrap proof__grid">
-      <div>
-        <h2 id="proof-h" class="head" data-brand="proofhead">Neighbours call us back.</h2>
-        <p class="proof__about" data-brand="about">Hearthline repairs, installs and tunes furnaces, AC and heat pumps.</p>
-      </div>
-      <div class="proof__big" data-brand="bigrating" hidden></div>
+  <section class="services" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h" class="head">Everything we do.</h2>
+      <ul class="svc__list" data-brand="services">
+        <li>Furnace repair and installation</li><li>Air conditioning</li><li>Heat pumps</li><li>Smart thermostats</li><li>Maintenance plans</li><li>Emergency service</li>
+      </ul>
+      <a class="btn btn--call svc__cta" href="tel:+16135550142" data-tel>Not sure what you need? Call <span data-brand="phone">(613) 555-0142</span></a>
     </div>
   </section>
 
-  <section class="area" aria-labelledby="area-h">
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <div class="reviews__head">
+        <h2 id="rev-h" class="head">What homeowners say.</h2>
+        <div class="reviews__ctrl">
+          <button class="reviews__btn" type="button" data-rev="-1" aria-label="Previous review">&lsaquo;</button>
+          <button class="reviews__btn" type="button" data-rev="1" aria-label="Next review">&rsaquo;</button>
+        </div>
+      </div>
+      <ul class="reviews__track" data-reviews tabindex="0" aria-label="Reviews">
+        <li class="review"><p class="review__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote><p>No heat at 11 pm in January. They picked up, came out first thing and had it running before breakfast.</p></blockquote><p class="review__who">Homeowner</p></li>
+        <li class="review"><p class="review__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote><p>Clear price before they touched anything. No upsell, no surprises on the bill.</p></blockquote><p class="review__who">Homeowner</p></li>
+        <li class="review"><p class="review__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote><p>The tech walked me through what was wrong with the furnace and showed me the cracked part.</p></blockquote><p class="review__who">Homeowner</p></li>
+        <li class="review"><p class="review__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote><p>Swapped our old furnace and AC in one day and left the basement cleaner than they found it.</p></blockquote><p class="review__who">Homeowner</p></li>
+        <li class="review"><p class="review__stars" aria-label="5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</p><blockquote><p>Heat pump went in before winter. The house is warmer and the gas bill dropped.</p></blockquote><p class="review__who">Homeowner</p></li>
+      </ul>
+      <p class="reviews__note">Sample reviews for this preview. Your real Google reviews go here before launch.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="wrap about__grid">
+      <div>
+        <h2 id="about-h" class="head">About <span data-brand="short">Hearthline</span>.</h2>
+        <p class="about__text" data-brand="about">Hearthline repairs, installs and tunes furnaces, AC and heat pumps.</p>
+        <ul class="about__certs" data-brand="certs" hidden></ul>
+      </div>
+      <div class="about__facts">
+        <div class="about__fact" data-brand="since" hidden></div>
+        <div class="about__fact" data-brand="bigrating" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="signs" aria-labelledby="signs-h">
+    <div class="wrap">
+      <h2 id="signs-h" class="head">Call us when you hear it, see it or feel it.</h2>
+      <ul class="signs__grid">
+        <li class="sign"><h3>A bang when it starts</h3><p>Gas building up before it lights. Get it looked at soon.</p></li>
+        <li class="sign"><h3>A yellow flame</h3><p>The burn isn't clean. That can mean carbon monoxide.</p></li>
+        <li class="sign"><h3>One room stays cold</h3><p>Blocked ducts, a closed damper or a tired blower.</p></li>
+        <li class="sign"><h3>On, off, on again</h3><p>Short cycling wears parts out and runs up the gas bill.</p></li>
+        <li class="sign sign--alarm"><h3>You smell gas</h3><p>Leave the house first. Call your gas utility's emergency line from outside, then us.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq__grid">
+      <h2 id="faq-h" class="head">Questions we get a lot.</h2>
+      <div class="faq__list">
+        <details><summary>Should I repair my furnace or replace it?</summary><p>If it's under about 15 years old and the fix is small, repair usually makes sense. Older units with big repairs are often better replaced. We'll give you both prices and let you decide.</p></details>
+        <details><summary>Furnace or heat pump: which do I need?</summary><p>A heat pump heats and cools from one unit and can run alongside your furnace. It depends on your home, your ducts and your gas rates. We'll walk you through it.</p></details>
+        <details><summary>How often should I get a tune-up?</summary><p>Once a year: the furnace in the fall and the AC in the spring. It catches small problems before they turn into a no-heat call.</p></details>
+        <details><summary>How often do I change my filter?</summary><p>Check it every month and change it every 1 to 3 months, more often with pets or renovations.</p></details>
+        <details data-brand="financing" hidden><summary>Do you offer financing?</summary><p>Yes. Ask when you call and we'll go through the options.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="area" id="area" aria-labelledby="area-h">
     <div class="wrap">
       <h2 id="area-h" class="head">Where we work.</h2>
       <ul class="area__list" data-brand="areas"><li>Ottawa</li><li>Kanata</li><li>Orleans</li><li>Nepean</li><li>Barrhaven</li></ul>
@@ -125,6 +195,7 @@
 <footer class="foot">
   <div class="wrap">
     <p class="foot__name" data-brand="name">Hearthline Heating</p>
+    <ul class="foot__links"><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Free quote</a></li></ul>
     <a href="tel:+16135550142" data-tel><span data-brand="phone">(613) 555-0142</span></a>
     <p class="foot__small">Preview built by Comfort Call. These are sample units: your live site shows the exact brands you install.</p>
   </div>
@@ -138,7 +209,7 @@
   <a class="dock__quote" href="#quote">Free quote</a>
 </div>
 
-<script src="../companies.js?v=1"></script>
-<script src="showcase.js?v=1" defer></script>
+<script src="../companies.js?v=2"></script>
+<script src="showcase.js?v=2" defer></script>
 </body>
 </html>
