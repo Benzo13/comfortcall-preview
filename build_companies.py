@@ -30,9 +30,14 @@ for slug, (name, short, city) in base.items():
         "since": d.get("since"), "certs": d.get("certs") or None,
     }
 # batch 2 (outside Ottawa): names/city come from the content file, colours from their logos
-b2 = json.loads((here / "../../outreach/company-content-batch2.json").read_text(encoding="utf-8"))
-cols = json.loads((here / "../../outreach/batch2_colours.json").read_text(encoding="utf-8"))
 SKIP_LOGO2 = {"northland-home-comfort"}  # white "light" logo, invisible on the logo plate
+b2, cols = {}, {}
+for n in range(2, 10):
+    f = here / f"../../outreach/company-content-batch{n}.json"
+    if not f.exists(): continue
+    b2.update(json.loads(f.read_text(encoding="utf-8")))
+    c = here / f"../../outreach/batch{n}_colours.json"
+    if c.exists(): cols.update(json.loads(c.read_text(encoding="utf-8")))
 for slug, d in b2.items():
     digits = re.sub(r"\D", "", d.get("phone") or "")[-10:]
     acc = d.get("accent") if (d.get("accent") or "").startswith("#") else cols.get(slug)

@@ -793,6 +793,491 @@ var COMPANIES = {
    "WSIB certified",
    "Fully insured"
   ]
+ },
+ "comfortek": {
+  "name": "Comfortek Heating & Air Conditioning Inc.",
+  "short": "Comfortek",
+  "city": "Mississauga",
+  "phone": "(416) 885-4376",
+  "tel": "+14168854376",
+  "accent": "#0C609C",
+  "logo": "https://comfortek.baremetal.ca/images/comfortek_logo.gif",
+  "tagline": "Pleasant, courteous and reliable customer service",
+  "about": "A family-owned Mississauga heating and air conditioning company founded in 2001 by technician Chet Solanki, selling, installing and servicing home heating and cooling systems.",
+  "services": [
+   "Furnace sales and installation (Goodman, KeepRite)",
+   "Air conditioner sales and installation (Goodman, KeepRite)",
+   "Tankless water heaters (Navien, Noritz, Rinnai)",
+   "Humidifiers",
+   "UV air purification",
+   "Air filters",
+   "Furnace and AC maintenance",
+   "Service on all brands",
+   "Financing"
+  ],
+  "areas": [
+   "Mississauga"
+  ],
+  "since": "2001",
+  "certs": [
+   "Gas Technician licence (owner, since 1992)",
+   "Certificate of Qualification, Refrigeration and Air Conditioning (owner, since 1997)",
+   "BBB profile linked on site"
+  ]
+ },
+ "hvac-homestyle": {
+  "name": "HVAC Homestyle Inc.",
+  "short": "HVAC Homestyle",
+  "city": "Brampton",
+  "phone": "(647) 862-8459",
+  "tel": "+16478628459",
+  "accent": null,
+  "logo": null,
+  "tagline": "Working to serve comfort and bring satisfaction.",
+  "about": "A Brampton heating, ventilation and air conditioning company run by certified HVAC technician Babak Hushidary, established in 2013, doing installs, replacements and repairs and selling gas fireplaces.",
+  "services": [
+   "Installations and replacements",
+   "Diagnostics and service calls",
+   "Sales calls and estimates",
+   "Gas fireplaces (online store)"
+  ],
+  "areas": [
+   "Brampton"
+  ],
+  "since": "2013",
+  "certs": [
+   "Certified HVAC technician (per owner bio, no licence numbers shown)"
+  ]
+ },
+ "kyle-spurr-hvac": {
+  "name": "Kyle Spurr HVAC",
+  "short": "Kyle Spurr HVAC",
+  "city": "Georgetown (Halton Hills)",
+  "phone": "(289) 440-4281",
+  "tel": "+12894404281",
+  "accent": "#54B4E4",
+  "logo": "https://www.kylespurrhvac.com/files/theme/400dpilogocropped.png",
+  "tagline": "Professional, Affordable Heating & Air Conditioning Services",
+  "about": "A family-operated Halton Hills HVAC company run by Kyle and Hillary, providing residential heating, cooling, gas, air quality, hot water and refrigeration service since 2019, 24/7.",
+  "services": [
+   "Furnaces",
+   "Gas lines and gas appliance connection",
+   "Air conditioners",
+   "Indoor air quality",
+   "Water heaters",
+   "Fireplaces",
+   "Refrigeration",
+   "24/7 emergency service"
+  ],
+  "areas": [
+   "Halton Hills",
+   "Milton",
+   "Guelph",
+   "Erin",
+   "Brampton",
+   "Mississauga",
+   "Orangeville",
+   "Arthur",
+   "Mount Forest"
+  ],
+  "since": "2019",
+  "certs": [
+   "Licensed Refrigeration and Air Conditioning Systems Mechanic (Ontario College of Trades)",
+   "G2 licensed gas fitter",
+   "TSSA certified"
+  ]
+ },
+ "dons-heating": {
+  "name": "Don's Heating and Cooling",
+  "short": "Don's",
+  "city": "Orangeville",
+  "phone": "(519) 942-1568",
+  "tel": "+15199421568",
+  "accent": "#D0312D",
+  "logo": "https://donsheatingandcooling.com/wp-content/uploads/2025/06/cropped-Dons-Heating-and-Cooling-logo.webp",
+  "tagline": "Since 1990 making your house feel like home",
+  "about": "An Orangeville HVAC contractor since 1990, with a second location in Alliston, installing and servicing heating, cooling, fireplaces and more across Dufferin and Simcoe counties.",
+  "services": [
+   "Furnaces",
+   "Air conditioners",
+   "Heat pumps",
+   "Water heaters and boilers",
+   "Indoor air quality",
+   "Fireplaces",
+   "Barbecues",
+   "Gas lines",
+   "Central vacuums",
+   "Ductless systems",
+   "Service maintenance agreements"
+  ],
+  "areas": [
+   "Orangeville",
+   "Alliston",
+   "Erin",
+   "Caledon",
+   "Shelburne",
+   "Adjala-Tosorontio",
+   "Grand Valley",
+   "Mulmur",
+   "Amaranth",
+   "Fergus"
+  ],
+  "since": "1990",
+  "certs": [
+   "Carrier Factory Authorized Dealer",
+   "Carrier President's Award, fifth consecutive year in 2024 (per site)"
+  ]
+ },
+ "premier-hvac-brantford": {
+  "name": "Premier HVAC Inc.",
+  "short": "Premier HVAC",
+  "city": "Brantford",
+  "phone": "(519) 755-8199",
+  "tel": "+15197558199",
+  "accent": "#FC6000",
+  "logo": "https://www.premierhvac.ca/assets/images/newlogo2022b.png",
+  "tagline": "Reliable Heating & Cooling Service",
+  "about": "A Brantford-area heating and air conditioning company with over 15 years of experience, serving homes and businesses in Brantford, Paris and St. George.",
+  "services": [
+   "A/C installation and repair",
+   "Ductless mini splits",
+   "Duct work",
+   "Gas fireplaces, inserts and stoves",
+   "Furnace repair and replacement",
+   "Humidifiers",
+   "Pre-season maintenance",
+   "UV germicidal lights",
+   "HRV/ERV ventilation",
+   "Water heaters (tank and tankless)",
+   "Financing"
+  ],
+  "areas": [
+   "Brantford",
+   "Paris",
+   "St. George",
+   "Surrounding area"
+  ],
+  "since": null,
+  "certs": [
+   "Licensed air conditioning and gas technicians (no numbers shown)"
+  ]
+ },
+ "emrick-mechanical": {
+  "name": "Emrick Mechanical",
+  "short": "Emrick",
+  "city": "Brantford",
+  "phone": "(519) 770-8234",
+  "tel": "+15197708234",
+  "accent": "#0090CC",
+  "logo": "https://static.wixstatic.com/media/59f53f_c39e788b4f504d2cb8816cd52054fc92~mv2.png",
+  "tagline": "Precision, Punctuality, Quality",
+  "about": "A Brantford commercial and residential HVAC company co-founded by Chris Stewart and Chuck, handling heating, air conditioning, refrigeration, ventilation and gas piping.",
+  "services": [
+   "Furnace repair and installation",
+   "Air conditioning repair and installation",
+   "Fireplaces",
+   "Duct work",
+   "Hot water tanks and boilers",
+   "Excalibur water softeners",
+   "Gas lines",
+   "Commercial rooftop units",
+   "Refrigeration",
+   "Leasing and financing (Comfort Owl)"
+  ],
+  "areas": [
+   "Brantford",
+   "Surrounding area"
+  ],
+  "since": null,
+  "certs": [
+   "Licensed 313A Refrigeration and Air Conditioning Systems Mechanic (co-founder Chris Stewart)"
+  ]
+ },
+ "frost-gas": {
+  "name": "Frost Gas Services",
+  "short": "Frost Gas",
+  "city": "Brantford",
+  "phone": "(519) 771-7401",
+  "tel": "+15197717401",
+  "accent": "#003C78",
+  "logo": "https://www.frostgasservices.com/wp-content/themes/frost/assets/images/logo.jpg",
+  "tagline": "Keeping you warm and cool is what we do!",
+  "about": "A Brantford heating and air conditioning company at 628 Mt Pleasant Rd that repairs and installs furnaces, air conditioners, gas lines, hot water tanks and water softeners, and also rents equipment.",
+  "services": [
+   "Furnace repair and new furnaces",
+   "Residential air conditioning",
+   "Gas lines",
+   "Hot water tanks",
+   "Water softeners",
+   "Furnace, A/C and water heater rentals",
+   "Commercial restaurant equipment repair"
+  ],
+  "areas": [
+   "Brantford"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "bailey-heating": {
+  "name": "Bailey Heating and Cooling Ltd.",
+  "short": "Bailey",
+  "city": "Milton",
+  "phone": "(905) 878-4821",
+  "tel": "+19058784821",
+  "accent": "#FC6000",
+  "logo": "https://baileyheatingcooling.com/__static/production-networksolutions-9/559/2001559/9gH7TEjP/a7412c10fec142baacb616294b107046",
+  "tagline": "Serving Milton and Area for Over 65 Years",
+  "about": "Milton's oldest heating and cooling company, family-owned and operated since 1960, installing, servicing and repairing furnaces, air conditioners and fireplaces.",
+  "services": [
+   "Furnace service, repair and replacement",
+   "Air conditioner service and installation",
+   "Fireplace installation and service",
+   "Service contracts",
+   "Commercial HVAC"
+  ],
+  "areas": [
+   "Milton",
+   "Georgetown",
+   "Puslinch",
+   "Campbellville",
+   "Hornby",
+   "Oakville",
+   "Freelton",
+   "Burlington",
+   "Acton",
+   "Moffat",
+   "Halton Hills"
+  ],
+  "since": "1960",
+  "certs": [
+   "WSIB",
+   "HRAI",
+   "TSSA",
+   "Safe Contractor certified",
+   "Milton Chamber of Commerce member"
+  ]
+ },
+ "halls-heat-cool": {
+  "name": "Hall's Heat & Cool Inc.",
+  "short": "Hall's",
+  "city": "Guelph",
+  "phone": "(519) 836-8900",
+  "tel": "+15198368900",
+  "accent": "#0078C0",
+  "logo": "http://www.hallsheatcool.com/web/image/website/1/logo",
+  "tagline": "Guelph's Oldest Home Comfort Supplier since 1975!",
+  "about": "A family-owned Guelph heating and cooling company since 1975 and an authorized Carrier dealer, serving Guelph, Elora, Fergus and the surrounding area from 245 Speedvale Ave West.",
+  "services": [
+   "Furnaces",
+   "Air conditioners and heat pumps",
+   "Humidifiers",
+   "Air quality systems",
+   "Fireplaces (Continental, Heat N Glo)",
+   "HRV / air exchangers",
+   "In-floor warming",
+   "Rental water heaters",
+   "24/7 emergency service"
+  ],
+  "areas": [
+   "Guelph",
+   "Elora",
+   "Fergus",
+   "Surrounding area"
+  ],
+  "since": "1975",
+  "certs": [
+   "Authorized Carrier dealer",
+   "Fully licensed technicians (no numbers shown)"
+  ]
+ },
+ "pinewood-heating": {
+  "name": "Pinewood Heating & Air Conditioning Ltd.",
+  "short": "Pinewood",
+  "city": "Cambridge",
+  "phone": "(519) 622-8000",
+  "tel": "+15196228000",
+  "accent": "#FCCC00",
+  "logo": "https://static.wixstatic.com/media/ba2cd3_3fdedb0f081d4a35af0c06b10c29c02c~mv2.png",
+  "tagline": "Your Home Comfort Specialists",
+  "about": "A family owned and operated Cambridge heating and air conditioning company serving customers since 1982, with a second location in Markham and 24/7 emergency service.",
+  "services": [
+   "Heating",
+   "Hydronic heating",
+   "Fireplaces",
+   "Cooling",
+   "Air quality, ventilation and air cleaning",
+   "Seasonal maintenance",
+   "24/7 emergency service"
+  ],
+  "areas": [
+   "Cambridge",
+   "Kitchener",
+   "Markham",
+   "Greater Toronto Area"
+  ],
+  "since": "1982",
+  "certs": null
+ },
+ "gm-heating": {
+  "name": "GM Heating & Cooling Inc.",
+  "short": "GM Heating",
+  "city": "Brampton",
+  "phone": "(647) 749-8899",
+  "tel": "+16477498899",
+  "accent": "#D86024",
+  "logo": "https://gmheating.ca/wp-content/uploads/2026/09/cropped-cropped-GM-Heating-Cooling-Final-Logo-Original-scaled-3-e1790207660193-1.png",
+  "tagline": "Comfort You Can Feel. Service You Can Trust.",
+  "about": "A family HVAC business at 8 Melanie Dr in Brampton with over a decade of heating, cooling and air quality work across the GTA.",
+  "services": [
+   "Air conditioners",
+   "Furnaces",
+   "Water heaters",
+   "Heat pumps",
+   "Boilers and radiant",
+   "Protection and maintenance plans",
+   "Emergency service"
+  ],
+  "areas": [
+   "Brampton",
+   "Mississauga",
+   "Etobicoke",
+   "Vaughan",
+   "North York",
+   "Oakville",
+   "Burlington"
+  ],
+  "since": null,
+  "certs": [
+   "Licensed and insured (no numbers shown)",
+   "10-year parts and labour warranty on installs (per site)"
+  ]
+ },
+ "airtemp-hvac": {
+  "name": "AirTemp HVAC Heating & Air Conditioning",
+  "short": "AirTemp",
+  "city": "Burlington",
+  "phone": "(905) 630-5949",
+  "tel": "+19056305949",
+  "accent": "#3C90CC",
+  "logo": "https://airtemp-hvac.ca/wp-content/uploads/2024/06/AirTemp-HVAC-Logo-1.png",
+  "tagline": "Trustworthy and efficient HVAC service",
+  "about": "A Burlington heating and air conditioning company at 3432 Mikalda Rd offering furnace, AC, heat pump, gas line and fireplace service with same-day repairs.",
+  "services": [
+   "Air conditioning installation and repair",
+   "Furnace repair",
+   "Gas fireplace service",
+   "Gas line service",
+   "Heat pump service",
+   "Preventive maintenance",
+   "Annual HVAC inspections",
+   "Financing"
+  ],
+  "areas": [
+   "Burlington",
+   "Hamilton",
+   "Oakville",
+   "Milton",
+   "Mississauga",
+   "St. Catharines",
+   "Waterdown",
+   "Toronto"
+  ],
+  "since": null,
+  "certs": [
+   "TSSA-certified technicians (per site)"
+  ]
+ },
+ "air-heating-plus": {
+  "name": "Air Heating Plus, Ltd.",
+  "short": "Air Heating Plus",
+  "city": "Mississauga",
+  "phone": "(416) 889-6344",
+  "tel": "+14168896344",
+  "accent": null,
+  "logo": null,
+  "tagline": "Top quality solutions for a comfortable and healthy home environment",
+  "about": "A family owned and operated heating and air conditioning company serving the Greater Toronto area since 2007, with TSSA-certified technicians.",
+  "services": [
+   "Gas and electric heating",
+   "Air conditioning",
+   "Air quality (filtration and UV)",
+   "Water heater installation",
+   "Gas fireplace installation and service",
+   "Gas pool heaters",
+   "Furnace and AC tune-ups",
+   "24-hour service"
+  ],
+  "areas": [
+   "Greater Toronto Area"
+  ],
+  "since": "2007",
+  "certs": [
+   "TSSA-certified technicians (per site)",
+   "Sheet metal fabrication"
+  ]
+ },
+ "arthurs-fuel": {
+  "name": "Arthurs Fuel",
+  "short": "Arthurs",
+  "city": "East Garafraxa (Orangeville area)",
+  "phone": "(866) 644-9326",
+  "tel": "+18666449326",
+  "accent": "#006CA8",
+  "logo": "https://arthursfuel.com/wp-content/uploads/2020/12/arthursfuellogo2020.jpg",
+  "tagline": "A Trusted Name In The Industry Since 1963!",
+  "about": "A locally owned family business run by the Arthurs family since 1963, delivering propane and fuel and installing furnaces, air conditioning and boilers around Orangeville.",
+  "services": [
+   "High-efficiency oil, propane and natural gas furnaces",
+   "Air conditioning",
+   "In-floor heating",
+   "Boilers",
+   "Garage and shop heaters",
+   "Humidifiers and HRVs",
+   "24-hour emergency repair",
+   "Fuel and propane delivery"
+  ],
+  "areas": [
+   "Orangeville",
+   "Grand Valley",
+   "Shelburne",
+   "Surrounding areas"
+  ],
+  "since": "1963",
+  "certs": [
+   "TSSA Quality Assessed Contractor",
+   "WSIB certified"
+  ]
+ },
+ "aq-heating": {
+  "name": "AQ Heating and Cooling",
+  "short": "AQ Heating",
+  "city": "Brampton",
+  "phone": "(647) 272-5165",
+  "tel": "+16472725165",
+  "accent": "#3078D8",
+  "logo": "https://aqhvac.ca/wp-content/uploads/2025/08/Group-2147226932.png",
+  "tagline": "Trusted HVAC Services in the Greater Toronto Area",
+  "about": "A locally owned and operated HVAC company with 15+ years of experience, serving homes and businesses in Brampton, Mississauga, Georgetown and Caledon.",
+  "services": [
+   "Gas furnace repair, maintenance and installation",
+   "Air conditioning service and installation",
+   "Water heaters",
+   "Air handlers",
+   "UV lights",
+   "Commercial rooftop units",
+   "Unit heaters",
+   "24/7 emergency repair"
+  ],
+  "areas": [
+   "Brampton",
+   "Mississauga",
+   "Georgetown",
+   "Caledon"
+  ],
+  "since": null,
+  "certs": [
+   "TSSA-certified (per site)"
+  ]
  }
 };
 
