@@ -1,31 +1,433 @@
-/* Per-prospect preview: site/?c=<slug> swaps in that company's name and phone.
-   Without ?c (or with an unknown slug) the page stays the Hearthline demo.
-   Add one entry per prospect. phone = display text, tel = digits for the link. */
+/* Per-prospect preview: site/?c=<slug> renders that company's real details
+   (name, phone, logo, brand colour, services, areas, facts) into the template.
+   Without ?c, or with an unknown slug, the page stays the Hearthline demo.
+   COMPANIES is generated from comfort-call/outreach/company-content.json by build_companies.py. */
 var COMPANIES = {
-  "premier-comfort":  { name: "Premier Comfort Heating & Cooling", short: "Premier Comfort", phone: "(613) 880-2754", tel: "+16138802754" },
-  "kemptville-hvac":  { name: "Kemptville Heating & AC", short: "Kemptville Heating", phone: "(613) 867-3838", tel: "+16138673838" },
-  "dion-comfort":     { name: "Dion Comfort Heating & Cooling", short: "Dion Comfort", phone: "(613) 301-1333", tel: "+16133011333" },
-  "caron-heating":    { name: "Caron Heating & Cooling", short: "Caron Heating", phone: "(613) 298-7356", tel: "+16132987356" },
-  "mckieran":         { name: "McKieran Heating & Cooling", short: "McKieran Heating", phone: "(613) 510-1350", tel: "+16135101350" },
-  "mjk-heating":      { name: "MJK Heating & Cooling", short: "MJK Heating", phone: "(613) 282-9309", tel: "+16132829309" },
-  "climate-keepers":  { name: "Climate Keepers Heating & Cooling", short: "Climate Keepers", phone: "(613) 974-2899", tel: "+16139742899" },
-  "mannion":          { name: "Mannion Plumbing and Heating", short: "Mannion Heating", phone: "(613) 745-7135", tel: "+16137457135" },
-  "comfortrama":      { name: "Comfortrama Heating & Cooling", short: "Comfortrama", phone: "(613) 422-2939", tel: "+16134222939" },
-  "advanced-hvac":    { name: "Advanced HVAC Inc.", short: "Advanced HVAC", phone: "(613) 833-9963", tel: "+16138339963" }
+ "premier-comfort": {
+  "name": "Premier Comfort Heating & Cooling",
+  "short": "Premier Comfort",
+  "city": "Barrhaven",
+  "phone": "(613) 880-2754",
+  "tel": "+16138802754",
+  "accent": null,
+  "logo": null,
+  "tagline": null,
+  "about": null,
+  "services": null,
+  "areas": [
+   "Barrhaven",
+   "Manotick",
+   "Kanata",
+   "Orleans",
+   "Rockland"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "kemptville-hvac": {
+  "name": "Kemptville Heating & AC",
+  "short": "Kemptville Heating",
+  "city": "Kemptville",
+  "phone": "(613) 867-3838",
+  "tel": "+16138673838",
+  "accent": "#5699D0",
+  "logo": null,
+  "tagline": "Heating - Cooling - Hot Water. 100% locally owned and operated!",
+  "about": "A locally owned HVAC company on Rideau River Rd in Kemptville, focused on residential (and light commercial) heating, cooling and hot water. Licensed technicians service all makes and models, with 24-hour emergency service and service plans.",
+  "services": [
+   "Furnace repair and installation",
+   "Air conditioners",
+   "Water heaters and tankless",
+   "Boilers",
+   "Furnace cleaning",
+   "Maintenance plans",
+   "Gas piping",
+   "24-hour emergency service"
+  ],
+  "areas": [
+   "Kemptville"
+  ],
+  "since": null,
+  "certs": [
+   "BBB accredited since 2013 (A+ rating)",
+   "Fully licensed technicians",
+   "Bryant equipment (furnaces and AC)"
+  ]
+ },
+ "dion-comfort": {
+  "name": "Dion Comfort Heating & Cooling",
+  "short": "Dion Comfort",
+  "city": "Ottawa",
+  "phone": "(613) 301-1333",
+  "tel": "+16133011333",
+  "accent": "#1768E6",
+  "logo": "https://dioncomfort.com/wp-content/uploads/2021/08/site-logo-alt.png",
+  "tagline": "Your trusted Ottawa HVAC team.",
+  "about": "Dion Comfort Heating & Cooling installs, services and offers service plans for heating, cooling and ventilation across Ottawa. Owner Frank Dion's team calls itself Ottawa's one-stop shop for HVAC, with fair, competitive pricing.",
+  "services": [
+   "Furnaces",
+   "Air conditioners",
+   "Heat pumps",
+   "Water heaters",
+   "Fireplaces",
+   "Plumbing",
+   "Commercial HVAC",
+   "24/7 emergency HVAC"
+  ],
+  "areas": [
+   "Ottawa",
+   "Gloucester",
+   "Orleans",
+   "Navan",
+   "Barrhaven",
+   "Greely",
+   "Nepean",
+   "Westboro",
+   "Kanata",
+   "Vanier",
+   "Stittsville"
+  ],
+  "since": null,
+  "certs": [
+   "Rheem partner"
+  ]
+ },
+ "caron-heating": {
+  "name": "Caron Heating & Cooling",
+  "short": "Caron Heating",
+  "city": "Orleans",
+  "phone": "(613) 298-7356",
+  "tel": "+16132987356",
+  "accent": "#112165",
+  "logo": "https://caronheating-cooling.com/wp-content/uploads/2024/01/NEWEST-LOGO.jpg",
+  "tagline": "Your friendly local Commercial & Residential HVAC Company.",
+  "about": "Caron Heating & Cooling is an Orleans-based HVAC company run by Patrick Caron, serving homes and businesses. They install, maintain and repair heating, cooling and air quality systems using brands they trust.",
+  "services": [
+   "Air conditioning",
+   "Furnaces",
+   "Heat pumps",
+   "Boilers",
+   "Fireplaces",
+   "Water heaters and tankless",
+   "Air quality solutions",
+   "PTAC units"
+  ],
+  "areas": [
+   "Orleans",
+   "Rockland",
+   "Cumberland",
+   "Ottawa"
+  ],
+  "since": null,
+  "certs": null
+ },
+ "mckieran": {
+  "name": "McKieran Heating & Cooling",
+  "short": "McKieran Heating",
+  "city": "Orleans",
+  "phone": "(613) 510-1350",
+  "tel": "+16135101350",
+  "accent": "#2D5689",
+  "logo": "https://www.mckieran.com/wp-content/uploads/2021/04/mckieran-logo.jpeg",
+  "tagline": "Heating and Cooling Experts. Bringing comfort to you and your family.",
+  "about": "A family-owned Orleans heating and cooling company working on natural gas equipment since 2005. They promise upfront pricing, set appointment times and a satisfaction guarantee on installs and repairs.",
+  "services": [
+   "Furnace repair and installation",
+   "Air conditioning",
+   "Water heaters",
+   "Gas fireplaces",
+   "Gas piping",
+   "BBQ and gas stove connections",
+   "Pool heaters",
+   "Gas dryer connection"
+  ],
+  "areas": [
+   "Orleans",
+   "Kanata",
+   "Barrhaven",
+   "Nepean",
+   "Gloucester",
+   "Calabogie"
+  ],
+  "since": "2005",
+  "certs": [
+   "TSSA certified",
+   "Fully insured"
+  ]
+ },
+ "mjk-heating": {
+  "name": "MJK Heating & Cooling",
+  "short": "MJK Heating",
+  "city": "Stittsville",
+  "phone": "(613) 282-9309",
+  "tel": "+16132829309",
+  "accent": null,
+  "logo": "https://www.mjkheatingcooling.com/wp-content/uploads/2020/02/MJK_Logo_350.png",
+  "tagline": "Heating & Cooling Specialists. Factory Authorized Bryant Dealer.",
+  "about": "A family-owned heating and cooling company in Stittsville that specializes in custom-home installations plus service for all heating and cooling needs. The team has over 70 years of combined experience.",
+  "services": [
+   "Furnaces",
+   "Air conditioners",
+   "Ductless systems",
+   "Heat pumps",
+   "Boilers",
+   "Hot water heaters",
+   "Gas fireplaces",
+   "Humidifiers and HRV"
+  ],
+  "areas": [
+   "Stittsville and surrounding areas"
+  ],
+  "since": null,
+  "certs": [
+   "Factory Authorized Bryant Dealer",
+   "Licensed technicians"
+  ]
+ },
+ "climate-keepers": {
+  "name": "Climate Keepers Heating & Cooling",
+  "short": "Climate Keepers",
+  "city": "Ottawa",
+  "phone": "(613) 974-2899",
+  "tel": "+16139742899",
+  "accent": "#CF961C",
+  "logo": "https://climatekeepers.ca/wp-content/uploads/2026/01/climatekeepers-logo.png",
+  "tagline": "24/7 Emergency Service - We'll Bee There!",
+  "about": "A family-owned Ottawa HVAC company started in 2021 (their about page says 2020) to focus on energy-efficient systems sized right for each home. Their techs have over 15 years of experience and they also help with heat pump rebates.",
+  "services": [
+   "Furnace installation and repair",
+   "AC installation and repair",
+   "Heat pumps",
+   "Water heaters and tankless",
+   "Maintenance plans",
+   "Commercial HVAC",
+   "Rebate guidance",
+   "24/7 emergency service"
+  ],
+  "areas": [
+   "Ottawa",
+   "Almonte",
+   "Bells Corners",
+   "Arnprior",
+   "Carleton Place",
+   "Kanata",
+   "Barrhaven",
+   "Renfrew",
+   "Carp",
+   "Stittsville",
+   "Nepean",
+   "Orléans"
+  ],
+  "since": "2021",
+  "certs": [
+   "TSSA certified",
+   "ESA registered",
+   "BBB accredited (A+)"
+  ]
+ },
+ "mannion": {
+  "name": "Mannion Plumbing and Heating",
+  "short": "Mannion",
+  "city": "Manotick",
+  "phone": "(613) 745-7135",
+  "tel": "+16137457135",
+  "accent": "#F68624",
+  "logo": "https://mannionhpac.com/wp-content/themes/hvac6/images/logo.png",
+  "tagline": "The Perfect Temperature All the Time",
+  "about": "Mannion Plumbing and Heating has served the Ottawa region for over 60 years with plumbing and HVAC work. Licensed HVAC experts handle heating, cooling, ventilation, water heaters and air quality for homes and businesses.",
+  "services": [
+   "Furnace repair and replacement",
+   "Air conditioning repair and replacement",
+   "Boiler services",
+   "Heat pumps",
+   "Radiators",
+   "Water heaters",
+   "Plumbing",
+   "Commercial HVAC"
+  ],
+  "areas": [
+   "Ottawa",
+   "Manotick",
+   "Kemptville"
+  ],
+  "since": "over 60 years",
+  "certs": null
+ },
+ "comfortrama": {
+  "name": "Comfortrama Heating & Cooling",
+  "short": "Comfortrama",
+  "city": "Ottawa",
+  "phone": "(613) 422-2939",
+  "tel": "+16134222939",
+  "accent": "#E8500A",
+  "logo": "https://comfortrama.com/assets/images/LOGO__1_.webp",
+  "tagline": "Your home's comfort starts here.",
+  "about": "An Ottawa-based heating, cooling, gas and water heater team with over 15 years serving the region. Work is done by a TSSA-certified licensed gas technician with clear pricing before any job starts.",
+  "services": [
+   "Furnace installation and repair",
+   "Heat pumps and boilers",
+   "Central AC",
+   "Ductless mini-splits",
+   "Water heaters and tankless",
+   "Gas lines and BBQ hookups",
+   "Gas fireplaces",
+   "HRV and air quality"
+  ],
+  "areas": [
+   "Ottawa",
+   "Orléans",
+   "Kanata",
+   "Nepean",
+   "Barrhaven",
+   "Stittsville",
+   "Gloucester",
+   "Manotick",
+   "Blackburn Hamlet",
+   "Greely"
+  ],
+  "since": "15+ years in Ottawa",
+  "certs": [
+   "TSSA-certified licensed gas technician",
+   "Fully insured"
+  ]
+ },
+ "advanced-hvac": {
+  "name": "Advanced HVAC Inc.",
+  "short": "Advanced HVAC",
+  "city": "Ottawa",
+  "phone": "(613) 833-9963",
+  "tel": "+16138339963",
+  "accent": "#D0021B",
+  "logo": "https://advancedhvac.ca/wp-content/uploads/2025/03/logo-header.png",
+  "tagline": "Ottawa HVAC, Heating & Cooling Experts. Furnace, AC, Heat Pump & Water Heater Service, 24/7",
+  "about": "A family-operated Ottawa heating and cooling company owned by brothers Dave and Martin, serving homes and businesses since 2007 from their Gloucester office. They offer 24-hour service year-round and focus on long-term client relationships.",
+  "services": [
+   "Furnace installation and repair",
+   "Air conditioning",
+   "Heat pumps",
+   "Boilers",
+   "Radiant floor heating",
+   "Gas fireplaces",
+   "Water heaters and tankless",
+   "Commercial HVAC"
+  ],
+  "areas": [
+   "Ottawa",
+   "Kanata",
+   "Stittsville",
+   "Nepean",
+   "Gloucester",
+   "Alta Vista",
+   "Barrhaven",
+   "Vanier",
+   "Orleans",
+   "Westboro"
+  ],
+  "since": "2007",
+  "certs": [
+   "TSSA-licensed technicians",
+   "BBB A+ accredited",
+   "Factory authorized Bryant dealer",
+   "Carrier dealer",
+   "Mitsubishi Electric, Rinnai, American Standard, Uponor, Bradford White installer"
+  ]
+ }
 };
 
 (function () {
   var slug = new URLSearchParams(location.search).get("c");
   var co = slug && Object.prototype.hasOwnProperty.call(COMPANIES, slug) ? COMPANIES[slug] : null;
   if (!co) return;
+
+  function hexToRgb(h) {
+    var m = /^#?([0-9a-f]{6})$/i.exec(h || ""); if (!m) return null;
+    var n = parseInt(m[1], 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+  }
+  function lum(rgb) {
+    var a = rgb.map(function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+    return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2];
+  }
+  function mix(rgb, t) { return rgb.map(function (v) { return Math.round(v + (255 - v) * t); }); }
+  function css(rgb, a) { return "rgb(" + rgb.join(" ") + (a != null ? " / " + a : "") + ")"; }
+  function esc(s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+  function setAll(sel, fn) { document.querySelectorAll(sel).forEach(fn); }
+
+  var ISSUE = [
+    [/ac|air cond|cool|heat pump|ductless|mini/i, "Heat pump or AC"],
+    [/thermostat/i, "Thermostat"],
+    [/tune|mainten|clean|inspect/i, "Tune-up"],
+    [/filter|air quality|duct|humid|purif/i, "Filter and airflow"]
+  ];
+  var BLURB = [
+    [/emergenc|24/i, "Heat out at night? Call any time and a tech comes out."],
+    [/furnace.*(repair|install)|furnaces?$/i, "Repairs, replacements and high-efficiency installs."],
+    [/clean|tune|mainten|plan/i, "Yearly checks that keep it safe, efficient and running."],
+    [/heat pump|ductless|mini/i, "Heat and cool with one efficient system."],
+    [/air cond|\bac\b|cool/i, "Central AC installed, repaired and ready for summer."],
+    [/water heater|tankless|hot water/i, "Tank and tankless water heaters, installed and fixed."],
+    [/boiler|radiant/i, "Boilers and radiant heat, serviced and installed."],
+    [/fireplace/i, "Gas fireplaces installed and serviced."],
+    [/thermostat/i, "Smart thermostats set up and dialled in."],
+    [/duct|air quality|humid|purif|ventil/i, "Cleaner air and better airflow in every room."],
+    [/gas/i, "Licensed gas lines for appliances and BBQs."],
+    [/plumb/i, "Plumbing repairs and installs from the same team."],
+    [/commercial/i, "Rooftop units and HVAC for shops and offices."]
+  ];
+  function blurbFor(name) { for (var i = 0; i < BLURB.length; i++) if (BLURB[i][0].test(name)) return BLURB[i][1]; return "Done right, with a price before any work starts."; }
+  function issueFor(name) { for (var i = 0; i < ISSUE.length; i++) if (ISSUE[i][0].test(name)) return ISSUE[i][1]; return "Furnace repair"; }
+
   function apply() {
-    document.querySelectorAll('[data-brand="short"]').forEach(function (el) { el.textContent = co.short; });
-    document.querySelectorAll('[data-brand="phone"]').forEach(function (el) { el.textContent = co.phone; });
-    document.querySelectorAll("[data-tel]").forEach(function (el) { el.setAttribute("href", "tel:" + co.tel); });
-    document.querySelectorAll('[data-brand="note"]').forEach(function (el) {
-      el.textContent = "A preview made for " + co.name + " by Comfort Call. Footage and photographs are AI-generated; your own photos, services and details go in before launch.";
+    var root = document.documentElement.style;
+    var rgb = hexToRgb(co.accent);
+    if (rgb) {
+      var L = lum(rgb);
+      // keep the accent readable on the dark page: lift very dark brand colours
+      var acc = L < 0.12 ? mix(rgb, 0.35) : rgb;
+      root.setProperty("--color-accent", css(acc));
+      root.setProperty("--color-accent-2", css(mix(acc, 0.25)));
+      root.setProperty("--color-accent-ink", lum(acc) > 0.35 ? "rgb(20 20 24)" : "rgb(250 250 250)");
+      root.setProperty("--color-glow", css(acc, 0.5));
+    }
+
+    setAll('[data-brand="short"]', function (el) { el.textContent = co.short; });
+    setAll('[data-brand="phone"]', function (el) { el.textContent = co.phone; });
+    setAll("[data-tel]", function (el) { el.setAttribute("href", "tel:" + co.tel); });
+    function first(t, max) { if (!t) return null; var f = (t.match(/^[^.!?]+[.!?]?/) || [t])[0].trim(); return f.length <= max ? f : null; }
+    var tag = first(co.tagline, 60); if (tag) setAll('[data-brand="tagline"]', function (el) { el.textContent = tag; });
+    setAll('[data-brand="headline"]', function (el) { el.textContent = co.headline || ("Heating and cooling in " + (co.city || "Ottawa") + "."); });
+    setAll('[data-brand="about"]', function (el) { var ab = first(co.about, 170); if (ab) el.textContent = ab; else el.innerHTML = esc(co.short) + " repairs, installs and tunes furnaces, AC and heat pumps."; });
+    setAll('[data-brand="note"]', function (el) {
+      el.textContent = "A preview made for " + co.name + " by Comfort Call. Footage and photographs are AI-generated; your own photos, details and reviews go in before launch.";
     });
-    document.title = co.short + ": furnace repair and tune-ups in Ottawa";
+
+    if (co.logo) setAll("[data-logo]", function (img) {
+      img.onload = function () { img.hidden = false; };
+      img.onerror = function () { img.remove(); };
+      img.alt = co.short + " logo"; img.src = co.logo;
+    });
+
+    if (co.services && co.services.length) setAll("[data-services]", function (ul) {
+      ul.innerHTML = co.services.slice(0, 8).map(function (s, i) {
+        var name = typeof s === "string" ? s : s.name, blurb = typeof s === "string" ? "" : (s.blurb || "");
+        return '<li class="svc' + (i === 0 ? " svc--lead" : "") + '"><h3>' + esc(name) + "</h3><p>" + esc(blurb || blurbFor(name)) +
+          '</p><a href="#book" data-issue="' + issueFor(name) + '">Get a quote</a></li>';
+      }).join("");
+    });
+
+    if (co.areas && co.areas.length) setAll("[data-areas]", function (p) {
+      p.innerHTML = co.areas.slice(0, 10).map(function (a, i) { return i % 2 ? "<span>" + esc(a) + "</span>" : esc(a); }).join(" ");
+    });
+
+    var facts = [];
+    if (co.since) facts.push([/^\d{4}$/.test(co.since) ? "Since " + co.since : co.since.charAt(0).toUpperCase() + co.since.slice(1), "Serving " + (co.city || "the area")]);
+    (co.certs || []).slice(0, 2).forEach(function (c) { facts.push([c, "Certified"]); });
+    facts.push(["Free quotes", "Price before any work"]);
+    if (facts.length < 3) facts.unshift(["Furnaces and AC", "Repair, install, maintain"]);
+    setAll("[data-trust]", function (row) {
+      row.innerHTML = facts.slice(0, 4).map(function (f) { return '<p class="trust__item"><strong>' + esc(f[0]) + "</strong><span>" + esc(f[1]) + "</span></p>"; }).join("");
+    });
+
+    document.title = co.short + ": heating and cooling" + (co.city ? " in " + co.city : "");
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", apply); else apply();
 })();

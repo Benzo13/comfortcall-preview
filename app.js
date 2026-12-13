@@ -47,15 +47,16 @@
       const span = journey.offsetHeight - window.innerHeight;
       return span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : 0;
     };
+    const wide = window.matchMedia('(min-width: 60rem)');
     const update = () => {
       ticking = false;
       const p = progress();
       const i = Math.min(FRAMES - 1, Math.round(p * (FRAMES - 1)));
       if (i !== current) { current = i; draw(i); }
       let on = 0;
-      chapters.forEach((c, k) => { if (p >= parseFloat(c.dataset.from)) on = k; });
+      chapters.forEach((c, k) => { if (p >= parseFloat(c.dataset.from)) on = k; }); if (p > 0.04 && chapters.length === 1 && !wide.matches) on = -1;
       chapters.forEach((c, k) => c.classList.toggle('is-on', k === on));
-      marks.forEach((m, k) => m.classList.toggle('is-done', k <= on));
+      marks.forEach((m, k) => m.classList.toggle('is-done', k <= Math.floor(p * marks.length)));
     };
     const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
 
@@ -86,10 +87,12 @@
   }
 
   // service links preselect the booking reason
-  document.querySelectorAll('a[data-issue]').forEach((a) => a.addEventListener('click', () => {
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[data-issue]');
+    if (!a) return;
     const r = document.querySelector(`.chips input[value="${a.dataset.issue}"]`);
     if (r) r.checked = true;
-  }));
+  });
 
   // booking form: not connected to anything yet
   const form = document.querySelector('form[data-endpoint]');

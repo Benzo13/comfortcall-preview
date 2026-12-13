@@ -16,3 +16,4 @@
   --radius-card: 22px; --radius-window: 28px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
   --tracking-display: -0.035em; --container: 1320px;
 }
+:root { --color-grid: oklch(100% 0 0 / 0.035); --color-glow: oklch(72% 0.17 52 / 0.55); --color-logo-bg: oklch(98% 0 0); }

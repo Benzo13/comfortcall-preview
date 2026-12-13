@@ -81,8 +81,8 @@
 .journey__marks li.is-done { background: var(--color-accent); }
 
 @media (min-width: 60rem) {
-  .is-scrub .journey__stage { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; max-width: var(--container); margin-inline: auto; padding: var(--nav-h) var(--gutter) 0; gap: var(--space-3xl); }
-  .is-scrub .window { position: relative; inset: auto; order: 2; width: auto; height: calc(100svh - var(--nav-h) - var(--space-3xl)); aspect-ratio: 9 / 16; border-radius: var(--radius-window); }
+  .is-scrub .journey__stage { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); align-items: center; max-width: var(--container); margin-inline: auto; padding: var(--nav-h) var(--gutter) 0; gap: var(--space-2xl); }
+  .is-scrub .window { position: relative; inset: auto; order: 2; width: 100%; height: calc(100svh - var(--nav-h) - var(--space-xl)); aspect-ratio: auto; border-radius: var(--radius-window); }
   .is-scrub .window__shade { background: none; }
   .is-scrub .chapters { position: relative; inset: auto; padding: 0; min-height: 60svh; }
   .is-scrub .chapter { left: 0; right: 0; bottom: auto; top: 50%; transform: translateY(calc(-50% + 18px)); }
@@ -162,3 +162,33 @@
 .foot__col a:hover { text-decoration: underline; }
 .foot__small { color: var(--color-muted); font-size: var(--text-sm); max-width: 60ch; }
 @media (min-width: 60rem) { .foot__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr); } }
+
+/* ---------- 2026-12-12 upgrade: futuristic layer, trust strip, services, header phone ---------- */
+body { background-color: var(--color-paper); background-image: linear-gradient(var(--color-grid) 1px, transparent 1px), linear-gradient(90deg, var(--color-grid) 1px, transparent 1px); background-size: 64px 64px; background-attachment: fixed; }
+.wordmark { display: inline-flex; align-items: center; gap: var(--space-sm); }
+.wordmark__logo { height: 36px; width: auto; max-width: 140px; object-fit: contain; border-radius: 6px; background: var(--color-logo-bg); padding: 3px 6px; }
+.nav__phone { display: none; font-weight: 700; color: var(--color-ink); text-decoration: none; margin-left: auto; margin-right: var(--space-md); }
+.nav__phone:hover { color: var(--color-accent-2); }
+.nav__phone:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; border-radius: 6px; }
+@media (min-width: 40rem) { .nav__phone { display: inline; } }
+.kicker { font-size: var(--text-sm); color: var(--color-accent-2); margin-bottom: var(--space-sm); }
+.btn { box-shadow: 0 0 0 1px var(--color-accent), 0 8px 32px -8px var(--color-glow); }
+@media (min-width: 60rem) { .is-scrub .window { box-shadow: 0 0 0 1px var(--color-rule), 0 0 80px -20px var(--color-glow); } }
+
+.trust { padding-block: var(--space-2xl); border-block: 1px solid var(--color-rule); background: var(--color-paper-2); }
+.trust__row { display: grid; gap: var(--space-lg); grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.trust__item { display: flex; flex-direction: column; gap: var(--space-2xs); }
+.trust__item strong { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 850; font-stretch: 108%; letter-spacing: -0.02em; color: var(--color-ink); }
+.trust__item span { color: var(--color-muted); font-size: var(--text-sm); }
+
+.services { padding-block: var(--section-gap); }
+.services__grid { list-style: none; margin: var(--space-2xl) 0 0; padding: 0; display: grid; gap: var(--space-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.svc { position: relative; padding: var(--space-xl) var(--space-lg); border-radius: var(--radius-card); background: linear-gradient(160deg, var(--color-paper-3), var(--color-paper-2)); border: 1px solid var(--color-rule); display: flex; flex-direction: column; gap: var(--space-md); transition: border-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.svc:hover { border-color: var(--color-accent); transform: translateY(-3px); }
+.svc h3 { font-size: var(--text-xl); font-weight: 800; font-stretch: 105%; letter-spacing: -0.02em; }
+.svc p { color: var(--color-ink-2); flex: 1; }
+.svc a { color: var(--color-accent-2); font-weight: 700; text-decoration: none; }
+.svc a:hover { text-decoration: underline; }
+.svc a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 4px; border-radius: 4px; }
+.svc--lead { border-color: var(--color-accent); box-shadow: 0 0 60px -24px var(--color-glow); }
+@media (prefers-reduced-motion: reduce) { .svc { transition: none; } .svc:hover { transform: none; } }

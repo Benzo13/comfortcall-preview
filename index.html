@@ -6,7 +6,7 @@
 <title>Hearthline Heating: furnace repair and tune-ups in Ottawa</title>
 <meta name="claude:search" content="A cinematic scroll-driven demo website for a heating company. Scrolling flies a camera from a snowy house at dusk through the window, past the thermostat, burner flame, filter and ducts, down to the furnace. Dark night-blue page with huge bold type, ember-orange pill buttons, a booking form and a floating call dock.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Furnace repair, tune-ups, filters and heat pumps across Ottawa. One call books a visit.">
+<meta name="description" content="Furnace repair, tune-ups, filters and heat pumps across Ottawa. Call or request a free quote.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
@@ -19,15 +19,16 @@
 
 <header class="nav">
   <div class="nav__inner">
-    <a class="wordmark" href="#top" data-brand="short">Hearthline</a>
+    <a class="wordmark" href="#top"><img class="wordmark__logo" data-logo alt="" hidden><span data-brand="short">Hearthline</span></a>
     <nav aria-label="Main">
       <ul class="nav__links">
-        <li><a href="#fix">What we fix</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#signs">When to call</a></li>
-        <li><a href="#area">Where we go</a></li>
+        <li><a href="#area">Service area</a></li>
       </ul>
     </nav>
-    <a class="btn btn--small" href="#book">Book a visit</a>
+    <a class="nav__phone" href="tel:+16135550142" data-tel><span data-brand="phone">(613) 555-0142</span></a>
+    <a class="btn btn--small" href="#book">Get a free quote</a>
   </div>
 </header>
 
@@ -46,50 +47,38 @@
 
       <div class="chapters">
         <div class="chapter chapter--hero is-on" data-from="0">
-          <h1>Follow the heat through your house.</h1>
-          <p class="lede"><span data-brand="short">Hearthline</span> repairs and tunes furnaces across Ottawa. One call books it.</p>
+          <p class="kicker" data-brand="tagline">Follow the heat through your house.</p>
+          <h1 data-brand="headline">Heating and cooling, done right.</h1>
+          <p class="lede" data-brand="about"><span data-brand="short">Hearthline</span> repairs, installs and tunes furnaces, AC and heat pumps across Ottawa.</p>
           <div class="actions">
-            <a class="btn" href="#book">Book a visit</a>
+            <a class="btn" href="#book">Get a free quote</a>
             <a class="btn btn--quiet" href="tel:+16135550142" data-tel>Call <span data-brand="phone">(613) 555-0142</span></a>
           </div>
           <p class="scroll-hint">Scroll to go inside</p>
-        </div>
-        <div class="chapter" data-from="0.18">
-          <h2>You set it to 21.</h2>
-          <p>From there it is the furnace’s job. Here is what has to go right.</p>
-        </div>
-        <div class="chapter" data-from="0.35">
-          <h2>A steady blue flame is a clean burn.</h2>
-          <p>Yellow, orange or a flame that dances is a reason to call.</p>
-        </div>
-        <div class="chapter" data-from="0.51">
-          <h2>The filter lets it breathe.</h2>
-          <p>A clogged one chokes the airflow and wears out the blower. Check it every month or two in winter.</p>
-        </div>
-        <div class="chapter" data-from="0.67">
-          <h2>Warm air reaches every room.</h2>
-          <p>A room that never warms up is usually an airflow problem, and often a quick fix.</p>
-        </div>
-        <div class="chapter" data-from="0.84">
-          <h2>We keep all of it working.</h2>
-          <p>One visit checks the flame, the filter, the airflow and the safety controls.</p>
-          <div class="actions"><a class="btn" href="#book">Book a visit</a></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="fix" id="fix" aria-labelledby="fix-h">
+  <section class="trust" aria-label="Why us">
+    <div class="container trust__row" data-trust>
+      <p class="trust__item"><strong>Furnaces first</strong><span>Heating season priority</span></p>
+      <p class="trust__item"><strong>AC and heat pumps</strong><span>Installed and serviced</span></p>
+      <p class="trust__item"><strong>Free quotes</strong><span>Price before any work</span></p>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-h">
     <div class="container">
-      <h2 id="fix-h" class="visually-hidden">What we fix</h2>
-      <p class="fix__line">
-        We fix <a href="#book" data-issue="Furnace repair">furnaces that quit</a>,
-        tune <a href="#book" data-issue="Tune-up">furnaces before winter</a>,
-        swap <a href="#book" data-issue="Filter and airflow">filters</a>,
-        set up <a href="#book" data-issue="Thermostat">thermostats</a>
-        and service <a href="#book" data-issue="Heat pump or AC">heat pumps and AC</a>.
-      </p>
-      <p class="fix__note">Tap any of them to start a booking for it.</p>
+      <h2 id="svc-h" class="section-head">What we do.</h2>
+      <ul class="services__grid" data-services>
+        <li class="svc svc--lead"><h3>Furnace repair</h3><p>No heat, strange noises, short cycling. Fixed fast.</p><a href="#book" data-issue="Furnace repair">Get a quote</a></li>
+        <li class="svc"><h3>Furnace installation</h3><p>High-efficiency replacements sized for your home.</p><a href="#book" data-issue="Furnace repair">Get a quote</a></li>
+        <li class="svc"><h3>Tune-ups</h3><p>Yearly maintenance that keeps it safe and efficient.</p><a href="#book" data-issue="Tune-up">Get a quote</a></li>
+        <li class="svc"><h3>Air conditioning</h3><p>Central AC installs and repairs, ready for summer.</p><a href="#book" data-issue="Heat pump or AC">Get a quote</a></li>
+        <li class="svc"><h3>Heat pumps</h3><p>Heat and cool with one efficient system.</p><a href="#book" data-issue="Heat pump or AC">Get a quote</a></li>
+        <li class="svc"><h3>Thermostats</h3><p>Smart thermostats set up and dialled in.</p><a href="#book" data-issue="Thermostat">Get a quote</a></li>
+      </ul>
     </div>
   </section>
 
@@ -109,7 +98,7 @@
   <section class="tuneup" aria-labelledby="tune-h">
     <div class="container tuneup__grid">
       <figure class="tuneup__photo">
-        <img src="img/7-furnace.webp" alt="A clean high-efficiency furnace in a basement utility room" width="720" height="1290" loading="lazy">
+        <img src="img/7-furnace.webp?v=2" alt="A clean high-efficiency furnace in a basement utility room" width="720" height="1290" loading="lazy">
       </figure>
       <div class="tuneup__copy">
         <h2 id="tune-h" class="section-head">What a tune-up actually covers.</h2>
@@ -121,15 +110,15 @@
           <li>Carbon monoxide and venting checked</li>
           <li>Thermostat calibrated</li>
         </ul>
-        <a class="link-cta" href="#book" data-issue="Tune-up">Book a tune-up</a>
+        <a class="link-cta" href="#book" data-issue="Tune-up">Get a tune-up quote</a>
       </div>
     </div>
   </section>
 
   <section class="area" id="area" aria-labelledby="area-h">
     <div class="container">
-      <h2 id="area-h" class="section-head">Where we go.</h2>
-      <p class="area__list">Kanata <span>Orléans</span> Barrhaven <span>Nepean</span> Westboro <span>The Glebe</span> Gloucester <span>Stittsville</span> Manotick</p>
+      <h2 id="area-h" class="section-head">Where we work.</h2>
+      <p class="area__list" data-areas>Kanata <span>Orléans</span> Barrhaven <span>Nepean</span> Westboro <span>The Glebe</span> Gloucester <span>Stittsville</span> Manotick</p>
       <p class="area__note">Somewhere else in Ottawa? Call and ask.</p>
     </div>
   </section>
@@ -159,7 +148,7 @@
           <label for="phone">Phone</label>
           <input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9 ()+\-.]{10,}">
         </div>
-        <button class="btn btn--wide" type="submit">Request a visit</button>
+        <button class="btn btn--wide" type="submit">Request my quote</button>
         <p class="book__help" id="book-help" aria-live="polite"></p>
       </form>
     </div>
@@ -171,7 +160,7 @@
     <p class="foot__mark" data-brand="short">Hearthline</p>
     <div class="foot__col">
       <a href="tel:+16135550142" data-tel><span data-brand="phone">(613) 555-0142</span></a>
-      <a href="#book">Book a visit</a>
+      <a href="#book">Get a free quote</a>
     </div>
     <p class="foot__small" data-brand="note">Demo site for a fictional Ottawa heating company. Name, phone and service details are placeholders. Footage and photographs are AI-generated.</p>
   </div>
@@ -179,7 +168,7 @@
 
 <div class="dock" role="group" aria-label="Quick contact">
   <a class="dock__call" href="tel:+16135550142" data-tel>Call</a>
-  <a class="dock__book" href="#book">Book a visit</a>
+  <a class="dock__book" href="#book">Get a free quote</a>
 </div>
 
 <script src="personalize.js"></script>
