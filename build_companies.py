@@ -60,4 +60,5 @@ out = {k: {f: clean(x) for f, x in v.items()} for k, v in out.items()}
 js = (here / "personalize.js").read_text(encoding="utf-8")
 js = re.sub(r"var COMPANIES = \{.*?\};", "var COMPANIES = " + json.dumps(out, ensure_ascii=False, indent=1) + ";", js, count=1, flags=re.S)
 (here / "personalize.js").write_text(js, encoding="utf-8")
+(here / "companies.js").write_text("var COMPANIES = " + json.dumps(out, ensure_ascii=False) + ";\n", encoding="utf-8")
 print("companies:", len(out)); [print(k, v["accent"], bool(v["logo"]), v["since"]) for k, v in out.items()]
