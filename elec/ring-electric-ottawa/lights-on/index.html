@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ring Electric: licensed electricians</title>
+<meta name="claude:search" content="A demo website for a residential electrician that opens on a dark snowy house at night which lights up as you scroll or flip an on-screen switch. Warm cream pages follow with a services list styled like a panel directory, the permit steps, and a quote form. A placeholder brand ready to rebrand.">
+<meta name="description" content="Lighting, panel upgrades, EV chargers and repairs. Licensed electrical contractor. Call or request a free quote.">
+<meta name="theme-color" content="#0b1324">
+<link href="fonts/fonts.css" rel="stylesheet">
+<link rel="preload" as="image" href="img/house-dark.webp">
+<link rel="stylesheet" href="site.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#main">Ring Electric</a>
+  <a class="top__call" href="tel:+16134214442">(613) 421-4442</a>
+</header>
+
+<main id="main">
+  <section class="night" data-scene aria-label="Introduction">
+    <div class="night__sticky">
+      <img class="night__img" src="img/house-dark.webp" alt="" width="768" height="1376">
+      <img class="night__img night__img--lit" src="img/house-lit.webp" alt="A house at night with every window and outdoor light glowing" width="768" height="1376">
+      <div class="night__copy">
+        <h1 class="night__title"><span class="night__off">Flip the switch.</span><span class="night__on" aria-hidden="true">There. That's us.</span></h1>
+        <p class="night__sub">Licensed electricians for homes in Ottawa.</p>
+        <div class="night__actions">
+          <button class="toggle" type="button" role="switch" aria-checked="false" aria-label="Turn the lights on"><span class="toggle__knob"></span></button>
+          <a class="pill pill--warm" href="tel:+16134214442">Call (613) 421-4442</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="directory" id="services" aria-labelledby="dir-h">
+    <div class="wrap">
+      <h2 id="dir-h" class="head">What we wire up.</h2>
+      <p class="lede">Laid out like the label inside your panel door.</p>
+      <ol class="panel">
+        <li><span class="panel__n">1</span><span class="panel__t">Pot lights and lighting</span></li>
+        <li><span class="panel__n">2</span><span class="panel__t">Panel upgrades, 100A to 200A</span></li>
+        <li><span class="panel__n">3</span><span class="panel__t">EV chargers</span></li>
+        <li><span class="panel__n">4</span><span class="panel__t">Outdoor and landscape lighting</span></li>
+        <li><span class="panel__n">5</span><span class="panel__t">Smart switches and dimmers</span></li>
+        <li><span class="panel__n">6</span><span class="panel__t">Renovation wiring</span></li>
+        <li><span class="panel__n">7</span><span class="panel__t">Repairs and troubleshooting</span></li>
+        <li><span class="panel__n">8</span><span class="panel__t">Knob-and-tube replacement</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="feature">
+    <div class="wrap feature__grid">
+      <img src="img/kitchen.webp" alt="A kitchen lit by rows of slim LED pot lights" width="1024" height="1024" loading="lazy">
+      <div>
+        <h2 class="head">Light where you actually need it.</h2>
+        <p>We plan pot lights around how you use the room, not a grid off the internet. Dimmers on everything that should have one.</p>
+        <a class="pill pill--ink" href="#quote">Plan my lighting</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="licence">
+    <div class="wrap licence__grid">
+      <h2 class="head">Licensed and inspected.</h2>
+      <div>
+        <ol class="steps">
+          <li>We quote it in writing.</li>
+          <li>We file the ESA notification before we start.</li>
+          <li>We do the work, clean and labelled.</li>
+          <li>The ESA inspects. You get the certificate.</li>
+        </ol>
+        <p class="licence__num">ECRA/ESA Lic. #7003099</p>
+        <p class="small">Your licence number goes here. Ontario requires it on your website.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="area">
+    <div class="wrap">
+      <h2 class="head">Where we work.</h2>
+      <p class="area__towns">Ottawa, Kanata, Stittsville and nearby.</p>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="wrap">
+      <h2 class="head">What customers say.</h2>
+      <p class="small">Your real Google reviews go here before launch. We don't put made-up reviews on your site.</p>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-h">
+    <div class="wrap quote__grid">
+      <div>
+        <h2 id="quote-h" class="head">Tell us about the job.</h2>
+        <p>We call you back to set a time. Or skip the form:</p>
+        <a class="quote__tel" href="tel:+16134214442">(613) 421-4442</a>
+      </div>
+      <form class="form" novalidate>
+        <label>The job
+          <select name="need"><option>Lighting</option><option>Panel upgrade</option><option>EV charger</option><option>Repair or troubleshooting</option><option>Something else</option></select>
+        </label>
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+        <button class="pill pill--warm pill--wide" type="submit">Request my free quote</button>
+        <p class="form__msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__name">Ring Electric</p>
+    <p>ECRA/ESA Lic. #7003099</p>
+    <p><a href="tel:+16134214442">(613) 421-4442</a></p>
+    <p class="small">Preview built by Comfort Call. Sample photos.</p>
+  </div>
+</footer>
+
+<div class="dock" role="group" aria-label="Quick contact">
+  <a class="dock__call" href="tel:+16134214442">Call now</a>
+  <a class="dock__quote" href="#quote">Free quote</a>
+</div>
+
+<script src="site.js?v=2" defer></script>
+</body>
+</html>

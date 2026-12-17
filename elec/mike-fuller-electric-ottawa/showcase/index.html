@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mike Fuller Electric: licensed electricians</title>
+<meta name="claude:search" content="A demo website for a residential electrician: a dark product showcase where a breaker panel, EV charger, pot light and smart switch rotate through on a starry blue stage with electric-yellow call buttons. Visitors tap through services, read FAQs and request a quote. A placeholder brand ready to rebrand.">
+<meta name="description" content="Panel upgrades, EV chargers, pot lights and smart switches. Licensed electricians. Call or request a free quote.">
+<meta name="theme-color" content="#2a0f06">
+<link href="fonts/fonts.css" rel="stylesheet">
+<link rel="preload" as="image" href="img/panel.webp">
+<link rel="stylesheet" href="showcase.css?v=6">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#main" aria-label="Home">
+    <span class="brand__plate" hidden><img data-brand="logo" alt="" width="120" height="40"></span>
+    <span class="brand__name" data-brand="short">Mike Fuller Electric</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <ul class="nav__list" id="nav-list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#area">Areas</a></li>
+    </ul>
+  </nav>
+  <a class="top__call" href="tel:+16132253249" data-tel>
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    <span data-brand="phone">(613) 225-3249</span>
+  </a>
+</header>
+
+<main id="main">
+  <section class="stage" aria-roledescription="carousel" aria-label="What we install" data-theme="furnace">
+    <canvas class="stage__fx" aria-hidden="true"></canvas>
+    <p class="stage__word" aria-hidden="true">POWER</p>
+
+    <div class="stage__grid">
+      <div class="stage__copy">
+        <p class="stage__where"><span data-brand="short">Mike Fuller Electric</span> in <span data-brand="city">Ottawa</span></p>
+        <h1 class="stage__title"><span class="stage__name">Panel upgrades</span><span class="stage__line">Room for everything.</span></h1>
+        <p class="stage__desc">100A to 200A service upgrades, new panels and breakers.</p>
+        <p class="rating" data-brand="rating" hidden></p>
+        <div class="stage__actions">
+          <a class="btn btn--call" href="tel:+16132253249" data-tel>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Call <span data-brand="phone">(613) 225-3249</span>
+          </a>
+          <a class="btn btn--ghost" href="#quote">Free quote</a>
+        </div>
+      </div>
+
+      <div class="stage__product">
+        <img class="stage__img" src="img/panel.webp" alt="A residential 200 amp breaker panel with the door open" width="900" height="1200">
+      </div>
+    </div>
+
+    <div class="picker" role="tablist" aria-label="Choose a service">
+      <button class="picker__btn" role="tab" aria-selected="true" data-i="0" aria-label="Panel upgrades"><img src="img/panel.webp" alt="" width="60" height="80"><span>Panel</span></button>
+      <button class="picker__btn" role="tab" aria-selected="false" data-i="1" aria-label="EV chargers"><img src="img/ev.webp" alt="" width="60" height="80"><span>EV</span></button>
+      <button class="picker__btn" role="tab" aria-selected="false" data-i="2" aria-label="Pot lights"><img src="img/pot.webp" alt="" width="60" height="80"><span>Pot lights</span></button>
+      <button class="picker__btn" role="tab" aria-selected="false" data-i="3" aria-label="Smart switches"><img src="img/switch.webp" alt="" width="60" height="80"><span>Switches</span></button>
+    </div>
+  </section>
+
+  <section class="lineup" aria-labelledby="lineup-h">
+    <div class="wrap">
+      <h2 id="lineup-h" class="head">The lineup.</h2>
+      <div class="lineup__grid">
+        <a class="card card--furnace" href="#quote" data-pick="Panel upgrade">
+          <img src="img/panel.webp" alt="" width="450" height="600" loading="lazy">
+          <h3>Panel upgrades</h3><p>More power for heat pumps, EVs and new kitchens.</p><span class="card__go">Get a quote</span>
+        </a>
+        <a class="card card--ac" href="#quote" data-pick="EV charger">
+          <img src="img/ev.webp" alt="" width="450" height="600" loading="lazy">
+          <h3>EV chargers</h3><p>Level 2 at home. Plug in at night, full by morning.</p><span class="card__go">Get a quote</span>
+        </a>
+        <a class="card card--heatpump" href="#quote" data-pick="Pot lights">
+          <img src="img/pot.webp" alt="" width="450" height="600" loading="lazy">
+          <h3>Pot lights</h3><p>Slim LED pot lights, laid out and installed clean.</p><span class="card__go">Get a quote</span>
+        </a>
+        <a class="card card--thermostat" href="#quote" data-pick="Smart switches">
+          <img src="img/switch.webp" alt="" width="450" height="600" loading="lazy">
+          <h3>Smart switches</h3><p>Dimmers and smart switches, set up on your phone.</p><span class="card__go">Get a quote</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h" class="head">Everything we do.</h2>
+      <ul class="svc__list" data-brand="services">
+        <li>Panel and service upgrades</li><li>EV chargers</li><li>Pot lights and lighting</li><li>Smart switches and dimmers</li><li>Renovation wiring</li><li>Troubleshooting and repairs</li><li>Generator hookups</li><li>Knob-and-tube and aluminum wiring replacement</li>
+      </ul>
+      <a class="btn btn--call svc__cta" href="tel:+16132253249" data-tel>Not sure what you need? Call <span data-brand="phone">(613) 225-3249</span></a>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h" class="head">What customers say.</h2>
+      <p class="reviews__note">Your real Google reviews go here before launch. We don't put made-up reviews on your site.</p>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="wrap about__grid">
+      <div>
+        <h2 id="about-h" class="head">About <span data-brand="short">Mike Fuller Electric</span>.</h2>
+        <p class="about__text" data-brand="about">Mike Fuller Electric is a licensed electrical contractor. We upgrade panels, install EV chargers and lighting, and fix what's not working. Your story goes here.</p>
+        <ul class="about__certs" data-brand="certs" hidden></ul>
+      </div>
+      <div class="about__facts">
+        <div class="about__fact" data-brand="since" hidden></div>
+        <div class="about__fact" data-brand="bigrating" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="signs" aria-labelledby="signs-h">
+    <div class="wrap">
+      <h2 id="signs-h" class="head">Call an electrician when you see it, smell it or feel it.</h2>
+      <ul class="signs__grid">
+        <li class="sign"><h3>Lights flicker or dim</h3><p>When the dryer or microwave kicks on. A loose connection or an overloaded circuit.</p></li>
+        <li class="sign"><h3>A breaker keeps tripping</h3><p>It's doing its job. Something on that circuit needs a look.</p></li>
+        <li class="sign"><h3>Warm outlets or switch plates</h3><p>Heat means resistance. Stop using it until it's checked.</p></li>
+        <li class="sign"><h3>Two-prong outlets, old fuses</h3><p>Common in older homes, and often a problem for home insurance.</p></li>
+        <li class="sign sign--alarm"><h3>Burning smell or sparks</h3><p>Shut off that breaker if it's safe to, then call us. If there's smoke or fire, call 911.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq__grid">
+      <h2 id="faq-h" class="head">Questions we get a lot.</h2>
+      <div class="faq__list">
+        <details><summary>Do I need a panel upgrade for an EV charger or heat pump?</summary><p>Sometimes. Many homes with 100A service can't take a big new load. We do a load calculation and tell you straight whether you need an upgrade.</p></details>
+        <details><summary>Is the work inspected?</summary><p>Yes. In Ontario, licensed contractors file the work with the Electrical Safety Authority (ESA), and it's inspected. We handle the paperwork.</p></details>
+        <details><summary>How long does a panel upgrade take?</summary><p>Usually one day. The power is off for part of it, and we coordinate with your utility for the disconnect and reconnect.</p></details>
+        <details><summary>Can you add pot lights without tearing up my ceiling?</summary><p>Usually, yes. Slim LED pot lights go in through small holes, with minimal patching.</p></details>
+        <details data-brand="financing" hidden><summary>Do you offer financing?</summary><p>Yes. Ask when you call and we'll go through the options.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="area" id="area" aria-labelledby="area-h">
+    <div class="wrap">
+      <h2 id="area-h" class="head">Where we work.</h2>
+      <ul class="area__list" data-brand="areas"><li>Ottawa</li><li>Nepean</li><li>Kanata</li></ul>
+      <p class="area__note">Somewhere nearby that isn't listed? Call and ask.</p>
+    </div>
+  </section>
+
+  <section class="quote" id="quote" aria-labelledby="quote-h">
+    <div class="wrap quote__grid">
+      <div>
+        <h2 id="quote-h" class="head">Tell us what's going on.</h2>
+        <p class="quote__sub">We call you back to set a time. Or skip the form:</p>
+        <a class="quote__tel" href="tel:+16132253249" data-tel><span data-brand="phone">(613) 225-3249</span></a>
+      </div>
+      <form class="form" novalidate>
+        <label>What do you need?
+          <select name="need">
+            <option>Panel upgrade</option><option>EV charger</option><option>Pot lights</option><option>Smart switches</option><option>Repair or troubleshooting</option><option>Something else</option>
+          </select>
+        </label>
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+        <button class="btn btn--call btn--wide" type="submit">Request my free quote</button>
+        <p class="form__msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__name" data-brand="name">Mike Fuller Electric</p>
+    <ul class="foot__links"><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Free quote</a></li></ul>
+    <a href="tel:+16132253249" data-tel><span data-brand="phone">(613) 225-3249</span></a>
+    <p class="foot__small">ECRA/ESA Lic. #7000374.</p>
+    <p class="foot__small">Preview built by Comfort Call. Sample product photos.</p>
+  </div>
+</footer>
+
+<div class="dock" role="group" aria-label="Quick contact">
+  <a class="dock__call" href="tel:+16132253249" data-tel>
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Call now
+  </a>
+  <a class="dock__quote" href="#quote">Free quote</a>
+</div>
+
+<script src="showcase.js?v=5" defer></script>
+</body>
+</html>
