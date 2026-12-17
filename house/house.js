@@ -65,9 +65,8 @@ house.add(box(2.6, 0.02, 1.8, M("#7a3b2a", 0.95), -2.2, F1 + 0.09, -1.3));
 house.add(box(1.9, 0.02, 1.4, M("#2d4a6b", 0.95), -2.3, F2 + 0.09, -0.4));
 for (const [x, y] of [[-2.2, 1.5], [2.2, 1.5], [-2.2, 4.2], [2.2, 4.2]]) house.add(box(1.3, 1.1, 0.05, M("#1b2a44", 0.4, 0, { emissive: "#24406e", emissiveIntensity: 0.6 }), x, y, -DZ / 2 + 0.09));
 for (const [x, y] of [[-3.4, F1], [3.3, F2]]) { house.add(box(0.06, 1.4, 0.06, M("#222"), x, y + 0.75, -2.5)); house.add(box(0.35, 0.3, 0.35, new THREE.MeshStandardMaterial({ color: "#ffd9a8", emissive: "#ffb766", emissiveIntensity: 1.2 }), x, y + 1.55, -2.5)); }
-// basement lights: a work light plus the furnace glow
+// basement light
 { const bl = new THREE.PointLight("#ffd2a0", 9, 7, 1.5); bl.position.set(0, -0.6, 0); house.add(bl); }
-{ const fl = new THREE.PointLight(accent, 5, 3, 1.5); fl.position.set(-2, -1.6, -0.9); house.add(fl); }
 house.add(box(WX - 0.3, 0.02, DZ - 0.3, M("#6d6d70", 0.9), 0, B + 0.09, 0));
 // interior warm lights
 for (const [x, y] of [[-2, 2], [2.2, 2], [-2, 4.6], [2.2, 4.6]]) { const l = new THREE.PointLight("#ffc78a", 6, 6, 1.6); l.position.set(x, y, -0.5); house.add(l); }
@@ -84,10 +83,21 @@ const slope = Math.hypot(DZ / 2 + 0.4, 1.9);
 for (const s of [-1, 1]) { const p = box(WX + 0.6, 0.18, slope, mat.roof.clone()); p.position.set(0, TOP + 0.95, s * (DZ / 4 + 0.1)); p.rotation.x = s * Math.atan2(1.9, DZ / 2 + 0.4); roof.add(p); }
 for (const s of [-1, 1]) { const g = new THREE.Shape(); g.moveTo(-DZ / 2, 0); g.lineTo(DZ / 2, 0); g.lineTo(0, 1.9); g.closePath(); const m = new THREE.Mesh(new THREE.ShapeGeometry(g), mat.siding.clone()); m.position.set(s * WX / 2, TOP, 0); m.rotation.y = Math.PI / 2; m.material.side = THREE.DoubleSide; roof.add(m); }
 
+const trunkYPre = -0.4;
 // furnace + ducts in the basement
 const FX = -2, FZ = -1.6;
 house.add(box(0.55, 1.0, 0.72, mat.furnace, FX, B + 0.58, FZ));
-house.add(box(0.7, 0.35, 0.7, mat.duct, FX, B + 1.25, FZ)); // plenum
+house.add(box(0.56, 0.006, 0.01, mat.grille, FX, B + 0.58, FZ + 0.365)); // seam between the two doors
+for (const y of [B + 0.33, B + 0.83]) house.add(box(0.47, 0.42, 0.01, mat.furnace, FX, y, FZ + 0.37)); // pressed door panels
+house.add(box(0.58, 0.35, 0.72, mat.duct, FX, B + 1.25, FZ)); // A-coil cabinet the line set feeds
+// return drop into the furnace side (filter rack)
+house.add(box(0.35, B + 0.95 - trunkYPre, 0.5, mat.duct, FX - 0.45, (trunkYPre + B + 0.35) / 2 + 0.25, FZ));
+// PVC exhaust + intake: up to the joists, then out the back wall
+const pvcM = M("#eceae4", 0.55, 0);
+for (const dx of [0.12, -0.12]) {
+  house.add(box(0.06, -0.15 - (B + 1.08), 0.06, pvcM, FX + dx, (B + 1.08 - 0.15) / 2, FZ - 0.25));
+  house.add(box(0.06, 0.06, 1.4 - 0.25, pvcM, FX + dx, -0.15, FZ - 0.25 - (1.4 - 0.25) / 2 + 0.03));
+}
 const trunkY = -0.4;
 house.add(box(0.6, 0.6, 0.45, mat.duct, FX, (B + 1.42 + trunkY) / 2 + 0.05, FZ));
 house.add(box(6.6, 0.25, 0.45, mat.duct, 0.9, trunkY, FZ)); // supply trunk
@@ -98,9 +108,12 @@ const runs = [[-2.8, -1.0, false], [2.6, -0.3, false], [-3.6, -2.6, true], [3.6,
 for (const [x, z, up] of runs) { pipe(x, z, trunkY, up ? F2 + 0.05 : F1 + 0.05); reg(x, up ? F2 : F1, z); }
 // AC condenser outside, right side
 const acU = new THREE.Group(); acU.position.set(WX / 2 + 1.3, 0, -1.6); house.add(acU);
-acU.add(box(0.75, 0.75, 0.75, mat.ac, 0, 0.4, 0));
-for (let i = 0; i < 12; i++) acU.add(box(0.77, 0.015, 0.77, mat.grille, 0, 0.1 + i * 0.055, 0));
-acU.add(box(0.6, 0.02, 0.6, mat.grille, 0, 0.79, 0));
+acU.add(box(1.0, 0.08, 1.0, M("#8e8e8a", 0.95), 0, 0.04, 0)); // concrete pad
+acU.add(box(0.75, 0.72, 0.75, mat.ac, 0, 0.44, 0));
+for (let i = 0; i < 12; i++) for (const r of [0, 1]) { const f = box(0.012, 0.6, 0.77, mat.grille, -0.33 + i * 0.06, 0.42, 0); if (r) f.rotation.y = Math.PI / 2; acU.add(f); } // vertical louvres, all 4 sides
+acU.add(box(0.77, 0.06, 0.77, mat.ac, 0, 0.82, 0)); // top cap
+{ const fan = new THREE.Mesh(new THREE.CylinderGeometry(0.27, 0.27, 0.02, 32), mat.grille); fan.position.y = 0.86; acU.add(fan); }
+acU.add(box(0.2, 0.5, 0.02, mat.ac, 0.27, 0.42, 0.385)); // corner service panel
 const lineset = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([new THREE.Vector3(WX / 2 + 0.9, 0.3, -1.6), new THREE.Vector3(WX / 2 + 0.2, 0.05, -1.6), new THREE.Vector3(WX / 2 - 0.3, -0.25, -1.6), new THREE.Vector3(FX + 0.4, B + 1.3, FZ)]), 60, 0.025, 8), M("#b8703f", 0.3, 0.9)); house.add(lineset);
 
 // airflow paths (supply)

@@ -81,13 +81,15 @@ shellFrame.add(at(box(W, 0.03, D, mat.cabinetDark), 0, 0.015, 0));
 for (const x of [-1, 1]) { const r = box(0.02, 0.02, D, mat.cabinetDark); r.position.set(x * (W / 2 - 0.01), H - 0.01, 0); shellFrame.add(r); }
 const deck = box(W - 0.03, 0.012, D - 0.03, mat.galv); deck.position.set(0, 0.5, 0); shellFrame.add(deck);
 
-// Doors: upper burner door with vent louvres, lower blower door with rating plate
+// Doors: two plain pressed-steel panels (sealed-combustion furnace: no vents, no window)
 const doorT = addF(part("doorT", "", new THREE.Vector3(0, 0.75, D / 2), new THREE.Vector3(-0.62, 0.18, 0.42)));
 doorT.add(box(W, H * 0.5 - 0.005, 0.014, mat.cabinet));
-for (let i = 0; i < 6; i++) { const l = box(0.26, 0.012, 0.006, mat.cabinetDark); l.position.set(0, 0.16 - i * 0.022, 0.009); doorT.add(l); }
+doorT.add(at(box(W - 0.09, H * 0.5 - 0.1, 0.006, mat.cabinet), 0, 0, 0.009));
+doorT.add(at(cyl(0.008, 0.004, mat.black, 16).rotateX(Math.PI / 2), W / 2 - 0.05, -0.2, 0.011));
 const doorB = addF(part("doorB", "", new THREE.Vector3(0, 0.25, D / 2), new THREE.Vector3(0.62, -0.06, 0.42)));
 doorB.add(box(W, H * 0.5 - 0.005, 0.014, mat.cabinet));
-const plate = box(0.14, 0.09, 0.003, mat.label); plate.position.set(0.1, 0.1, 0.009); doorB.add(plate);
+doorB.add(at(box(W - 0.09, H * 0.5 - 0.1, 0.006, mat.cabinet), 0, 0, 0.009));
+doorB.add(at(cyl(0.008, 0.004, mat.black, 16).rotateX(Math.PI / 2), W / 2 - 0.05, 0.2, 0.011));
 
 // Heat exchanger: four clamshell serpentine sections
 const hx = addF(part("hx", "Heat exchanger", new THREE.Vector3(0, 0, 0), new THREE.Vector3(0, 0.34, -0.05), new THREE.Vector3(0, 0.8, 0)));
@@ -110,6 +112,11 @@ for (const x of [-0.18, -0.06, 0.06, 0.18]) {
 }
 const manifold = cyl(0.012, 0.46, mat.brass, 16); manifold.rotation.z = Math.PI / 2; manifold.position.set(0, 0.6, 0.29); burner.add(manifold);
 const valve = box(0.08, 0.07, 0.09, mat.black); valve.position.set(0.21, 0.6, 0.3); burner.add(valve);
+// black-iron gas line in through the right side, with a drip leg and shut-off
+const iron = M("#1c1d20", 0.6, 0.6);
+burner.add(at(cyl(0.012, 0.16, iron, 14).rotateZ(Math.PI / 2), 0.33, 0.6, 0.3));
+burner.add(at(cyl(0.012, 0.4, iron, 14), 0.42, 0.6, 0.3));
+burner.add(at(box(0.03, 0.012, 0.012, M("#d8b23a", 0.4, 0.6)), 0.42, 0.72, 0.32));
 const knob = cyl(0.014, 0.02, mat.black, 16); knob.rotation.x = Math.PI / 2; knob.position.set(0.21, 0.62, 0.335); burner.add(knob);
 
 // Inducer: collector box + draft inducer blower and motor
@@ -118,6 +125,10 @@ const coll = box(0.42, 0.12, 0.06, mat.galv); coll.position.set(0, 0.86, 0.2); i
 const ihouse = cyl(0.085, 0.06, mat.black, 36); ihouse.rotation.x = Math.PI / 2; ihouse.position.set(0.08, 0.86, 0.26); inducer.add(ihouse);
 const imotor = cyl(0.05, 0.08, mat.cabinetDark, 28); imotor.rotation.x = Math.PI / 2; imotor.position.set(0.08, 0.86, 0.305); inducer.add(imotor);
 const iout = cyl(0.03, 0.07, mat.black, 20); iout.position.set(0.15, 0.93, 0.26); inducer.add(iout);
+// 2" PVC exhaust off the inducer and PVC combustion-air intake, both out the top
+const pvc = M("#eceae4", 0.55, 0);
+inducer.add(at(cyl(0.028, 0.2, pvc, 20), 0.15, 1.03, 0.26));
+inducer.add(at(cyl(0.028, 0.14, pvc, 20), -0.16, 1.06, 0.1));
 const pswitch = box(0.05, 0.05, 0.03, mat.black); pswitch.position.set(-0.14, 0.88, 0.25); inducer.add(pswitch);
 
 // Control board on the blower deck
