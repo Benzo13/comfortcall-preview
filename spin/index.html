@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08080a">
+<title>Hearthline: heating and cooling, up close</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../xray/xray.css?v=2">
+<link rel="stylesheet" href="spin.css?v=1">
+</head>
+<body>
+<canvas id="gl" aria-label="Furnace and air conditioner turning as you scroll"></canvas>
+<div class="bigword" id="bigword" aria-hidden="true">HEAT</div>
+<header class="top">
+  <a class="brand" href="#"><span data-brand="short">Hearthline</span></a>
+  <a class="pill call" href="tel:+16135550142" data-tel><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span data-brand="phone">(613) 555-0142</span></a>
+</header>
+<main id="story">
+  <section class="step hero" data-seq="furnace" data-p="0">
+    <p class="kicker"><span data-brand="short">Hearthline</span> in <span data-brand="city">Ottawa</span></p>
+    <h1>Warm by tonight.</h1>
+    <p class="lede">Furnace and AC repair, installs and tune-ups.</p>
+    <div class="ctas"><a class="pill solid" href="#book">Get a free quote</a><span class="hint">Scroll to turn it</span></div>
+  </section>
+  <section class="step card" data-seq="furnace" data-p="0.5">
+    <span class="num">01</span><h3>Same-day repairs</h3><p>No heat at 2 a.m.? Call. A real tech picks up.</p>
+  </section>
+  <section class="step card" data-seq="furnace" data-p="1">
+    <span class="num">02</span><h3>Clean installs</h3><p>Sized for your house, not the warehouse. Old unit hauled away.</p>
+  </section>
+  <section class="step" data-seq="ac" data-p="0" data-word="COOL">
+    <h2>Summer's covered too.</h2><p>Central AC repair and installs, same team.</p>
+  </section>
+  <section class="step card" data-seq="ac" data-p="0.5" data-word="COOL">
+    <span class="num">03</span><h3>AC tune-ups</h3><p>Coils, capacitor, refrigerant. Checked before the first heat wave.</p>
+  </section>
+  <section class="step card" data-seq="ac" data-p="1" data-word="COOL">
+    <span class="num">04</span><h3>Upfront pricing</h3><p>You see the price before we start. No surprises on the bill.</p>
+  </section>
+  <section class="step book" id="book" data-seq="ac" data-p="1" data-word="">
+    <h2>Book a visit.</h2>
+    <p>Tell us what's going on. We'll call you back today.</p>
+    <div class="ctas"><a class="pill solid" href="tel:+16135550142" data-tel>Call <span data-brand="phone">(613) 555-0142</span></a></div>
+    <p class="fine">Demo site by Comfort Call.</p>
+  </section>
+</main>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+<noscript><p class="noscript">Turn on JavaScript to see the 3D view.</p></noscript>
+<script src="../companies.js"></script>
+<script src="../brand3d.js"></script>
+<script src="spin.js?v=1"></script>
+</body>
+</html>
