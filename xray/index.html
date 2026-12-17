@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08080a">
+<title>Hearthline: see inside your furnace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="xray.css?v=2">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="gl" aria-label="Interactive 3D furnace and air conditioner"></canvas>
+<div class="bigword" id="bigword" aria-hidden="true">HEAT</div>
+
+<header class="top">
+  <a class="brand" href="#"><span data-brand="short">Hearthline</span></a>
+  <a class="pill call" href="tel:+16135550142" data-tel><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span data-brand="phone">(613) 555-0142</span></a>
+</header>
+
+<main id="story">
+  <section class="step hero" data-cam='{"yaw":-0.55,"pitch":0.12,"r":3.3,"ty":0.52,"ef":0,"m":0,"spin":1}'>
+    <p class="kicker"><span data-brand="short">Hearthline</span> in <span data-brand="city">Ottawa</span></p>
+    <h1>See inside your furnace.</h1>
+    <p class="lede">Scroll, and we'll take it apart for you.</p>
+    <div class="ctas"><a class="pill solid" href="#book">Get a free quote</a><span class="hint">Drag to spin it</span></div>
+  </section>
+  <section class="step" data-cam='{"yaw":-0.75,"pitch":0.18,"r":4.1,"ty":0.6,"ef":1,"m":0}'>
+    <h2>Every part.<br>Every visit.</h2><p>A real tune-up means opening it up. Here's what our techs check.</p>
+  </section>
+  <section class="step card" data-part="hx" data-cam='{"yaw":-0.35,"pitch":0.25,"r":2.4,"ty":0.95,"ef":1,"m":0}'>
+    <span class="num">01</span><h3>Heat exchanger</h3><p>A crack here can leak carbon monoxide into your home. We inspect it every tune-up.</p>
+  </section>
+  <section class="step card" data-part="burner" data-cam='{"yaw":-0.15,"pitch":0.05,"r":2.1,"ty":0.62,"ef":1,"m":0}'>
+    <span class="num">02</span><h3>Burners and gas valve</h3><p>Dirty burners waste gas and light rough. We clean them and test the valve.</p>
+  </section>
+  <section class="step card" data-part="inducer" data-cam='{"yaw":0.45,"pitch":0.22,"r":2.1,"ty":0.95,"ef":1,"m":0}'>
+    <span class="num">03</span><h3>Inducer motor</h3><p>It pushes exhaust safely outside. A noisy one is a warning sign.</p>
+  </section>
+  <section class="step card" data-part="board" data-cam='{"yaw":0.1,"pitch":0.02,"r":1.9,"ty":0.5,"ef":1,"m":0}'>
+    <span class="num">04</span><h3>Control board</h3><p>The brain. We read its fault codes before they turn into a no-heat call.</p>
+  </section>
+  <section class="step card" data-part="blower" data-cam='{"yaw":-0.5,"pitch":-0.05,"r":2.3,"ty":0.3,"ef":1,"m":0}'>
+    <span class="num">05</span><h3>Blower</h3><p>Moves the warm air through your ducts. We clean the wheel and check the motor.</p>
+  </section>
+  <section class="step card" data-part="filter" data-cam='{"yaw":-0.2,"pitch":-0.08,"r":2.4,"ty":0.05,"ef":1,"m":0}'>
+    <span class="num">06</span><h3>Filter</h3><p>A clogged filter strains everything above it. Swap it every 1 to 3 months.</p>
+  </section>
+  <section class="step" data-cam='{"yaw":0.6,"pitch":0.14,"r":3.4,"ty":0.52,"ef":0,"m":0}'>
+    <h2>Back together.<br>Running clean.</h2>
+  </section>
+  <section class="step" data-word="COOL" data-cam='{"yaw":-0.6,"pitch":0.25,"r":3.3,"ty":0.4,"ea":0,"m":1}'>
+    <h2>Now the AC.</h2><p>Same idea, outside your house.</p>
+  </section>
+  <section class="step card" data-word="COOL" data-part="fan" data-cam='{"yaw":-0.4,"pitch":0.55,"r":3.0,"ty":0.9,"ea":1,"m":1}'>
+    <span class="num">07</span><h3>Fan and motor</h3><p>Pulls heat out of your home. A weak motor means a hot house on the worst day.</p>
+  </section>
+  <section class="step card" data-word="COOL" data-part="comp" data-cam='{"yaw":0.35,"pitch":0.85,"r":2.6,"ty":0.3,"ea":1,"m":1}'>
+    <span class="num">08</span><h3>Compressor</h3><p>The heart of the system. We check its draw so it isn't working itself to death.</p>
+  </section>
+  <section class="step card" data-word="COOL" data-part="coil" data-cam='{"yaw":-0.9,"pitch":0.2,"r":2.8,"ty":0.4,"ea":1,"m":1}'>
+    <span class="num">09</span><h3>Condenser coil</h3><p>Cottonwood and dirt choke it. A clean coil can cut your cooling bill.</p>
+  </section>
+  <section class="step book" id="book" data-word="COOL" data-cam='{"yaw":0.5,"pitch":0.18,"r":3.4,"ty":0.4,"ea":0,"m":1,"spin":1}'>
+    <h2>Want yours checked?</h2>
+    <p>Furnace and AC tune-ups, repairs and new installs in <span data-brand="city">Ottawa</span>.</p>
+    <div class="ctas"><a class="pill solid" href="tel:+16135550142" data-tel>Call <span data-brand="phone">(613) 555-0142</span></a><a class="pill" href="tel:+16135550142" data-tel>Get a free quote</a></div>
+    <p class="fine"><span data-brand="name">Hearthline Heating &amp; Cooling</span>. Sample preview built by Comfort Call.</p>
+  </section>
+</main>
+<div class="tag" id="tag" hidden><i></i><span></span></div>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<noscript><p class="noscript">This preview needs JavaScript for the 3D model.</p></noscript>
+<script src="../companies.js"></script>
+<script src="../brand3d.js"></script>
+<script type="module" src="xray.js?v=2"></script>
+</body>
+</html>

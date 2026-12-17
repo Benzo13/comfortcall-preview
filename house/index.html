@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0c11">
+<title>Hearthline: follow the heat through your house</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../xray/xray.css?v=2">
+<link rel="stylesheet" href="house.css?v=2">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="gl" aria-label="Interactive 3D house showing warm and cool air moving through the ducts"></canvas>
+<div class="bigword" id="bigword" aria-hidden="true">HOME</div>
+<header class="top">
+  <a class="brand" href="#"><span data-brand="short">Hearthline</span></a>
+  <a class="pill call" href="tel:+16135550142" data-tel><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span data-brand="phone">(613) 555-0142</span></a>
+</header>
+<main id="story">
+  <section class="step hero" data-word="HOME" data-cam='{"px":9.5,"py":3.2,"pz":13,"tx":0,"ty":2.2,"tz":0,"cut":0,"flow":0,"mode":0}'>
+    <p class="kicker"><span data-brand="short">Hearthline</span> in <span data-brand="city">Ottawa</span></p>
+    <h1>Follow the heat.</h1>
+    <p class="lede">Scroll, and we'll open up the house.</p>
+    <div class="ctas"><a class="pill solid" href="#book">Get a free quote</a></div>
+  </section>
+  <section class="step" data-word="HOME" data-cam='{"px":1,"py":5.5,"pz":17,"tx":0,"ty":1.1,"tz":0,"cut":1,"flow":0.6,"mode":0}'>
+    <h2>Your house,<br>opened up.</h2><p>Every room is connected to one machine in the basement.</p>
+  </section>
+  <section class="step card" data-word="HEAT" data-cam='{"px":0.8,"py":-0.9,"pz":6.2,"tx":-1.7,"ty":-1.4,"tz":-1.4,"cut":1,"flow":1,"mode":0}'>
+    <span class="num">01</span><h3>It starts in the basement.</h3><p>Your furnace heats the air and the blower pushes it out.</p>
+  </section>
+  <section class="step card" data-word="HEAT" data-cam='{"px":4.5,"py":0.8,"pz":6,"tx":0.5,"ty":-0.3,"tz":-1,"cut":1,"flow":1,"mode":0}'>
+    <span class="num">02</span><h3>Through the ducts.</h3><p>Leaky or dirty ducts lose heat before it ever reaches a room.</p>
+  </section>
+  <section class="step card" data-word="HEAT" data-cam='{"px":3.5,"py":5.4,"pz":9,"tx":1.2,"ty":3.5,"tz":-1,"cut":1,"flow":1,"mode":0}'>
+    <span class="num">03</span><h3>Into every room.</h3><p>Cold bedroom upstairs? It's usually airflow, and it's usually fixable.</p>
+  </section>
+  <section class="step" data-word="COOL" data-cam='{"px":-5,"py":6,"pz":15,"tx":1.5,"ty":0.9,"tz":0,"cut":1,"flow":1,"mode":1}'>
+    <h2>Summer?<br>Same ducts.</h2><p>Your AC outside sends cool air through the same system.</p>
+  </section>
+  <section class="step book" id="book" data-word="HOME" data-cam='{"px":9.5,"py":3.6,"pz":12.5,"tx":0,"ty":2,"tz":0,"cut":0.35,"flow":0.6,"mode":0}'>
+    <h2>Even comfort, every room.</h2>
+    <p>Furnaces, AC, heat pumps and duct work in <span data-brand="city">Ottawa</span>.</p>
+    <div class="ctas"><a class="pill solid" href="tel:+16135550142" data-tel>Call <span data-brand="phone">(613) 555-0142</span></a><a class="pill" href="tel:+16135550142" data-tel>Get a free quote</a></div>
+    <p class="fine"><span data-brand="name">Hearthline Heating &amp; Cooling</span>. Sample preview built by Comfort Call.</p>
+  </section>
+</main>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<noscript><p class="noscript">This preview needs JavaScript for the 3D house.</p></noscript>
+<script src="../companies.js"></script>
+<script src="../brand3d.js"></script>
+<script type="module" src="house.js?v=4"></script>
+</body>
+</html>
