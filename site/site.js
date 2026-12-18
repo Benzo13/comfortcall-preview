@@ -10,12 +10,12 @@
     const kind = el.dataset.fx, len = el.textContent.trim().length;
     const add = (cls, css, html) => { const i = document.createElement("i"); i.className = cls; i.setAttribute("aria-hidden", "true"); i.style.cssText = css; if (html) i.innerHTML = html; el.appendChild(i); };
     if (kind === "fire") {
-      const n = Math.max(5, Math.round(len * 2.2));
+      const n = Math.max(4, Math.round(len * 1.2));
       for (let k = 0; k < n; k++) add("tongue", `left:${(k + 0.5) / n * 96}%;--d:${rnd(.5, 1.1).toFixed(2)}s;--dl:${rnd(0, .8).toFixed(2)}s;--sk:${rnd(-10, 10).toFixed(1)}deg;height:${rnd(.3, .5).toFixed(2)}em`);
-      for (let k = 0; k < Math.max(6, len * 2); k++) add("ember", `left:${rnd(5, 95).toFixed(1)}%;--d:${rnd(1.2, 2.4).toFixed(2)}s;--dl:${rnd(0, 2.4).toFixed(2)}s;--dx:${rnd(-14, 14).toFixed(0)}px`);
+      for (let k = 0; k < Math.max(3, len); k++) add("ember", `left:${rnd(5, 95).toFixed(1)}%;--d:${rnd(1.2, 2.4).toFixed(2)}s;--dl:${rnd(0, 2.4).toFixed(2)}s;--dx:${rnd(-14, 14).toFixed(0)}px`);
     } else if (kind === "snow") {
-      for (let k = 0; k < Math.max(8, len * 3); k++) add("flake", `left:${rnd(0, 100).toFixed(1)}%;--s:${rnd(2, 5).toFixed(1)}px;--d:${rnd(2.4, 4.6).toFixed(2)}s;--dl:${rnd(0, 4).toFixed(2)}s;--dx:${rnd(-10, 10).toFixed(0)}px`);
-      for (let k = 0; k < Math.max(2, Math.round(len / 2)); k++) add("flake flake--star", `left:${rnd(5, 95).toFixed(1)}%;--s:${rnd(8, 13).toFixed(0)}px;--d:${rnd(3.5, 5.5).toFixed(2)}s;--dl:${rnd(0, 4).toFixed(2)}s;--dx:${rnd(-8, 8).toFixed(0)}px`, STAR);
+      for (let k = 0; k < Math.max(5, Math.round(len * 1.5)); k++) add("flake", `left:${rnd(0, 100).toFixed(1)}%;--s:${rnd(2, 5).toFixed(1)}px;--d:${rnd(2.4, 4.6).toFixed(2)}s;--dl:${rnd(0, 4).toFixed(2)}s;--dx:${rnd(-10, 10).toFixed(0)}px`);
+      for (let k = 0; k < Math.max(1, Math.round(len / 4)); k++) add("flake flake--star", `left:${rnd(5, 95).toFixed(1)}%;--s:${rnd(8, 13).toFixed(0)}px;--d:${rnd(3.5, 5.5).toFixed(2)}s;--dl:${rnd(0, 4).toFixed(2)}s;--dx:${rnd(-8, 8).toFixed(0)}px`, STAR);
     } else if (kind === "air") {
       const txt = el.textContent; el.textContent = "";
       const sr = document.createElement("span"); sr.className = "sr"; sr.textContent = txt; sr.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"; el.appendChild(sr);
@@ -72,6 +72,11 @@
   }
   if ("IntersectionObserver" in window) new IntersectionObserver(es => { active = es[0].isIntersecting; }).observe(spin);
   addEventListener("resize", size); size(); requestAnimationFrame(draw);
+
+  /* ---------- Reveal on scroll ---------- */
+  const rv = document.querySelectorAll("[data-r]");
+  if (reduce || !("IntersectionObserver" in window)) rv.forEach(e => e.classList.add("in"));
+  else { const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); ro.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" }); rv.forEach(e => ro.observe(e)); }
 
   const top = document.querySelector(".top"), svc = document.getElementById("services");
   const solid = () => top.classList.toggle("is-solid", svc.getBoundingClientRect().top < 80);
