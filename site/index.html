@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0c">
+<title>Hearthline: furnace, AC and heat pump service</title>
+<meta name="description" content="Furnace and AC repair, new installs, heat pumps and yearly tune-ups. Call, text or book online.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../spin/frames/furnace/001.webp">
+<link rel="stylesheet" href="site.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Shared SVG filters for the lettering effects -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <filter id="fx-flame" x="-10%" y="-40%" width="120%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="2" seed="3" result="n">
+      <animate attributeName="baseFrequency" dur="2.4s" values="0.012 0.09;0.016 0.13;0.012 0.09" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="fx-wind" x="-10%" y="-30%" width="120%" height="160%">
+    <feTurbulence type="turbulence" baseFrequency="0.004 0.03" numOctaves="1" seed="8" result="n">
+      <animate attributeName="baseFrequency" dur="6s" values="0.004 0.03;0.008 0.05;0.004 0.03" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<header class="top">
+  <a class="brand" href="#main"><span data-brand="short">Hearthline</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#tuneup">Tune-ups</a>
+    <a href="#signs">Warning signs</a>
+    <a href="#faq">FAQ</a>
+    <a href="#book">Book</a>
+  </nav>
+  <a class="btn btn--call btn--sm" href="tel:+16135550142" data-tel>
+    <span class="btn__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+    <span data-brand="phone">(613) 555-0142</span>
+  </a>
+</header>
+
+<main id="main">
+
+  <!-- 1. Scroll turntable: furnace, then AC -->
+  <section class="spin" aria-label="Furnace and air conditioner, turning as you scroll">
+    <div class="spin__stage">
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <p class="bigword" id="bigword" aria-hidden="true"><span class="fx fx-fire" data-fx="fire">HEAT</span></p>
+      <noscript><img class="spin__fallback" src="../spin/frames/furnace/001.webp" alt="A modern high-efficiency gas furnace"></noscript>
+    </div>
+    <div class="spin__steps">
+      <div class="step step--hero" data-seq="furnace" data-p="0" data-word="HEAT">
+        <p class="where"><span data-brand="short">Hearthline</span> heating and cooling in <span data-brand="city">Ottawa</span></p>
+        <h1>Stay <span class="fx fx-fire" data-fx="fire">warm</span> all winter.</h1>
+        <p class="lede">Furnace and AC repair, new installs, heat pumps and yearly tune-ups.</p>
+        <div class="ctas">
+          <a class="btn btn--call btn--solid" href="tel:+16135550142" data-tel>
+            <span class="btn__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+            Call now
+          </a>
+          <a class="btn btn--text" href="sms:+16135550142" data-sms>
+            <span class="btn__ico btn__ico--bubble"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4v-4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg><i></i><i></i><i></i></span>
+            Text us
+          </a>
+          <a class="btn btn--book" href="#book">
+            <span class="btn__ico btn__ico--cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path class="cal__top" d="M3.5 9.5h17"/><path d="M8 3v4M16 3v4"/><path class="cal__tick" d="M8.5 14.5l2.4 2.4 4.6-4.8"/></svg></span>
+            Book a visit
+          </a>
+        </div>
+        <p class="hint">Scroll to turn it around</p>
+      </div>
+
+      <div class="step" data-seq="furnace" data-p="0.5" data-word="HEAT">
+        <p class="label">High-efficiency gas furnace</p>
+        <h2>What's inside a 96% furnace.</h2>
+        <ul class="facts">
+          <li><b>Sealed combustion.</b> Air comes in and exhaust goes out through PVC pipes in the wall, not up your chimney.</li>
+          <li><b>Two heat exchangers.</b> The second one pulls extra heat out of the exhaust, so 95 to 98 cents of every gas dollar heats the house.</li>
+          <li><b>Variable-speed blower.</b> Ramps up slowly, runs quieter and evens out cold rooms.</li>
+        </ul>
+      </div>
+
+      <div class="step" data-seq="furnace" data-p="1" data-word="HEAT">
+        <p class="label">Furnace repair, any brand</p>
+        <h2>The parts that fail most.</h2>
+        <ul class="facts">
+          <li><b>Hot surface igniter.</b> Cracks with age. The burners never light.</li>
+          <li><b>Flame sensor.</b> Gets coated and shuts the flame off after a few seconds.</li>
+          <li><b>Pressure switch and inducer motor.</b> A blocked vent or worn motor and the furnace won't start.</li>
+          <li><b>Control board and blower motor.</b> We test before we replace anything.</li>
+        </ul>
+      </div>
+
+      <div class="step" data-seq="ac" data-p="0" data-word="COOL">
+        <p class="label">Central air conditioning</p>
+        <h2>Stay <span class="fx fx-snow" data-fx="snow">cool</span> all summer.</h2>
+        <p class="lede">AC repair, new installs and spring tune-ups, by the same team that does your furnace.</p>
+      </div>
+
+      <div class="step" data-seq="ac" data-p="0.5" data-word="COOL">
+        <p class="label">The outdoor unit</p>
+        <h2>Why most ACs stop cooling.</h2>
+        <ul class="facts">
+          <li><b>Run capacitor.</b> The most common no-cool call. The fan or compressor hums and won't start.</li>
+          <li><b>Contactor.</b> Burnt contacts mean the unit never gets power.</li>
+          <li><b>Dirty condenser coil.</b> Cottonwood and dust choke the coil, so it runs hot and long.</li>
+          <li><b>Low refrigerant.</b> That means a leak. We find it, not just top it up.</li>
+        </ul>
+      </div>
+
+      <div class="step" data-seq="ac" data-p="1" data-word="COOL">
+        <p class="label">Heat pumps</p>
+        <h2>One unit for <span class="fx fx-fire" data-fx="fire">heat</span> and <span class="fx fx-snow" data-fx="snow">cold</span>.</h2>
+        <p class="lede">A heat pump cools like an AC in summer and runs in reverse to heat in winter. Cold-climate models keep heating well below -20°C, and your furnace takes over on the coldest nights.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Services -->
+  <section class="sec services" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h" class="head">What we do.</h2>
+      <p class="sub">Homes across <span data-brand="city">Ottawa</span>. Every job gets a written price before any work starts.</p>
+      <div class="svc">
+        <article class="svc__card svc__card--photo">
+          <img src="../img/7-furnace.webp" alt="A high-efficiency furnace in a finished basement with PVC venting and a gas shut-off" width="720" height="1290" loading="lazy">
+          <div class="svc__body">
+            <h3><span class="fx fx-fire" data-fx="fire">Heating</span></h3>
+            <p>Furnace repair, replacement and new installs. Gas, propane and electric.</p>
+            <ul class="ticks"><li>No-heat repairs</li><li>High-efficiency furnace installs</li><li>Venting and gas line work</li></ul>
+          </div>
+        </article>
+        <article class="svc__card svc__card--photo">
+          <img src="../spin/frames/ac/015.webp" alt="A central air conditioner condenser" width="800" height="800" loading="lazy">
+          <div class="svc__body">
+            <h3><span class="fx fx-snow" data-fx="snow">Cooling</span></h3>
+            <p>Central AC repair and installs, sized to your house with a proper load calculation.</p>
+            <ul class="ticks"><li>No-cool repairs</li><li>New AC with coil and line set</li><li>Leak search and repair</li></ul>
+          </div>
+        </article>
+        <article class="svc__card svc__card--photo">
+          <img class="svc__cut" src="../showcase/img/heatpump.webp" alt="A cold-climate heat pump outdoor unit" width="1100" height="833" loading="lazy">
+          <div class="svc__body">
+            <h3>Heat pumps</h3>
+            <p>Ducted heat pumps added to your furnace, or ductless units for rooms the ducts don't reach.</p>
+            <ul class="ticks"><li>Hybrid with your furnace</li><li>Ductless mini-splits</li><li>Help with rebate paperwork</li></ul>
+          </div>
+        </article>
+        <article class="svc__card svc__card--photo">
+          <img src="../img/6-vent.webp" alt="Warm air coming from a floor register into a living room" width="720" height="1290" loading="lazy">
+          <div class="svc__body">
+            <h3><span class="fx fx-air" data-fx="air">Air quality</span></h3>
+            <p>Better filters, humidifiers for dry winters and fixes for rooms that never feel right.</p>
+            <ul class="ticks"><li>Media filters</li><li>Whole-home humidifiers</li><li>Airflow and duct checks</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Airflow, with the dirty filter -->
+  <section class="sec split" aria-labelledby="air-h">
+    <div class="wrap split__grid">
+      <figure class="split__pic">
+        <img src="../img/4-filter.webp" alt="A clean furnace filter beside a clogged one, next to the furnace" width="720" height="1290" loading="lazy">
+      </figure>
+      <div class="split__copy">
+        <p class="label">The cheapest fix in the house</p>
+        <h2 id="air-h" class="head">Let it <span class="fx fx-air" data-fx="air">breathe</span>.</h2>
+        <p>A clogged filter is the number one reason a furnace overheats and shuts itself off. Less air across the heat exchanger means more heat, more wear and higher bills.</p>
+        <ul class="facts facts--plain">
+          <li><b>1-inch filters:</b> check monthly, change every 1 to 3 months.</li>
+          <li><b>4 to 5-inch media filters:</b> change every 6 to 12 months.</li>
+          <li><b>Pets, renos or allergies:</b> change sooner.</li>
+          <li><b>Rooms too hot or cold:</b> often a closed damper, a crushed duct or not enough return air.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Tune-up checklist -->
+  <section class="sec tune" id="tuneup" aria-labelledby="tune-h">
+    <div class="wrap">
+      <h2 id="tune-h" class="head">What a tune-up actually covers.</h2>
+      <p class="sub">Once a year: the furnace in the fall, the AC in the spring. Here is what we check, every time.</p>
+      <div class="tune__grid">
+        <div class="tune__col tune__col--heat">
+          <img src="../img/3-flame.webp" alt="Blue gas flames on furnace burners" width="720" height="1290" loading="lazy">
+          <div class="tune__body">
+            <h3><span class="fx fx-fire" data-fx="fire">Furnace</span>, every fall</h3>
+            <ol class="check">
+              <li>Heat exchanger inspected for cracks</li>
+              <li>Burners cleaned, flame checked for a clean blue burn</li>
+              <li>Flame sensor cleaned, igniter tested</li>
+              <li>Gas pressure measured and set</li>
+              <li>Carbon monoxide tested in the flue and the house</li>
+              <li>Venting, inducer and pressure switch checked</li>
+              <li>Blower motor amps measured, wheel inspected</li>
+              <li>High-limit and safety switches tested</li>
+              <li>Condensate trap and drain cleaned</li>
+              <li>Filter checked and changed</li>
+            </ol>
+          </div>
+        </div>
+        <div class="tune__col tune__col--cool">
+          <img src="../spin/frames/ac/040.webp" alt="An air conditioner condenser, side view" width="800" height="800" loading="lazy">
+          <div class="tune__body">
+            <h3><span class="fx fx-snow" data-fx="snow">AC</span>, every spring</h3>
+            <ol class="check">
+              <li>Condenser coil washed</li>
+              <li>Capacitor tested against its rating</li>
+              <li>Contactor and wiring checked</li>
+              <li>Refrigerant pressures read, superheat or subcooling checked</li>
+              <li>Fan motor and blades checked</li>
+              <li>Temperature drop across the indoor coil measured</li>
+              <li>Condensate drain flushed</li>
+              <li>Thermostat checked and calibrated</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="ctas ctas--center">
+        <a class="btn btn--book btn--solid" href="#book">
+          <span class="btn__ico btn__ico--cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path class="cal__top" d="M3.5 9.5h17"/><path d="M8 3v4M16 3v4"/><path class="cal__tick" d="M8.5 14.5l2.4 2.4 4.6-4.8"/></svg></span>
+          Book a tune-up
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Warning signs -->
+  <section class="sec signs" id="signs" aria-labelledby="signs-h">
+    <div class="wrap">
+      <h2 id="signs-h" class="head">Call when you hear it, see it or smell it.</h2>
+      <ul class="signs__grid">
+        <li><h3>A bang when it lights</h3><p>Gas is building up before it ignites. Usually dirty burners or a weak igniter.</p></li>
+        <li><h3>A yellow or lazy flame</h3><p>A healthy flame is blue. Yellow means a poor burn and a carbon monoxide risk.</p></li>
+        <li><h3>On, off, on again</h3><p>Short cycling: a dirty flame sensor, a clogged filter or an oversized unit.</p></li>
+        <li><h3>One room always cold</h3><p>Ducts, dampers or return air. Rarely the furnace itself.</p></li>
+        <li><h3>Water around the furnace</h3><p>A blocked condensate drain or a cracked trap. Fix it before the floor pays.</p></li>
+        <li><h3>Ice on the AC lines</h3><p>Low airflow or low refrigerant. Turn the AC off and give us a call.</p></li>
+        <li class="signs__alarm"><h3>You smell gas</h3><p>Leave the house first. Call your gas utility's emergency line from outside, then call us.</p></li>
+        <li class="signs__alarm"><h3>Your CO alarm goes off</h3><p>Get everyone outside and call 911. Every floor needs a working CO alarm.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. How it works -->
+  <section class="sec how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h" class="head">How a visit works.</h2>
+      <ol class="how__row">
+        <li><span class="how__n">1</span><h3>Call, text or book</h3><p>Tell us what's going on. We give you a time window.</p></li>
+        <li><span class="how__n">2</span><h3>We find the cause</h3><p>A licensed tech tests it and shows you what failed.</p></li>
+        <li><span class="how__n">3</span><h3>You see the price</h3><p>Written and upfront. Nothing starts until you say yes.</p></li>
+        <li><span class="how__n">4</span><h3>Fixed and cleaned up</h3><p>Tested, explained and the area left clean.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 7. Repair or replace -->
+  <section class="sec split split--flip" aria-labelledby="rr-h">
+    <div class="wrap split__grid">
+      <figure class="split__pic">
+        <img src="../img/1-house.webp" alt="A brick house at night in winter with warm lights on" width="720" height="1290" loading="lazy">
+      </figure>
+      <div class="split__copy">
+        <p class="label">The honest answer</p>
+        <h2 id="rr-h" class="head">Repair it or replace it?</h2>
+        <p>Most furnaces last 15 to 20 years and most ACs 12 to 15. If yours is younger and the fix is small, repair it. If it's near the end and the repair is big, replacing usually costs less over the next few winters.</p>
+        <p>We quote both and let you decide. If a heat pump makes sense for your house, we'll show you the numbers and help with the rebate paperwork.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Areas -->
+  <section class="sec areas" aria-labelledby="areas-h">
+    <div class="wrap">
+      <h2 id="areas-h" class="head">Where we work.</h2>
+      <ul class="areas__list" id="areas">
+        <li>Ottawa</li><li>Kanata</li><li>Barrhaven</li><li>Nepean</li><li>Orléans</li><li>Stittsville</li><li>Gloucester</li><li>Riverside South</li><li>Manotick</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section class="sec faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq__grid">
+      <h2 id="faq-h" class="head">Questions we get a lot.</h2>
+      <div class="faq__list">
+        <details><summary>My furnace is blowing cold air. What should I check?</summary><p>Make sure the thermostat is on heat, the furnace switch is on and the filter isn't clogged. A high-efficiency furnace also shuts down if its PVC intake or exhaust is blocked by snow, so check outside. Still cold? Call us.</p></details>
+        <details><summary>How often should I service my furnace and AC?</summary><p>Once a year each: the furnace in the fall and the AC in the spring. Many manufacturers ask for yearly service to keep the warranty valid.</p></details>
+        <details><summary>Furnace or heat pump: which do I need?</summary><p>It depends on your house, your ducts and your gas and hydro rates. Many Ottawa homes run a heat pump with a furnace as backup. We'll walk you through it.</p></details>
+        <details><summary>Why is my AC running but not cooling?</summary><p>Usually a failed capacitor, a dirty outdoor coil, a clogged filter or a refrigerant leak. Turn it off if you see ice on the lines and call us.</p></details>
+        <details><summary>Do you give prices before starting?</summary><p>Yes. You get a written price after the diagnosis and nothing starts until you approve it.</p></details>
+        <details data-brand="financing" hidden><summary>Do you offer financing?</summary><p>Yes. Ask when you call and we'll go through the options.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Book -->
+  <section class="sec book" id="book" aria-labelledby="book-h">
+    <div class="wrap book__grid">
+      <div>
+        <h2 id="book-h" class="head">Book a visit.</h2>
+        <p class="sub">Tell us what's going on and we'll call you back to set a time. No heat or no cool? Call, it's faster.</p>
+        <div class="ctas">
+          <a class="btn btn--call btn--solid" href="tel:+16135550142" data-tel>
+            <span class="btn__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>
+            <span data-brand="phone">(613) 555-0142</span>
+          </a>
+          <a class="btn btn--text" href="sms:+16135550142" data-sms>
+            <span class="btn__ico btn__ico--bubble"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4v-4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg><i></i><i></i><i></i></span>
+            Text us
+          </a>
+        </div>
+      </div>
+      <form class="form" id="form" novalidate>
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>What do you need?
+          <select name="need">
+            <option>No heat</option><option>No cooling</option><option>Furnace or AC tune-up</option><option>New furnace or AC quote</option><option>Heat pump quote</option><option>Something else</option>
+          </select>
+        </label>
+        <label>Anything we should know? <span class="opt">(optional)</span><textarea name="msg" rows="3"></textarea></label>
+        <button class="btn btn--book btn--solid btn--wide" type="submit">
+          <span class="btn__ico btn__ico--cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path class="cal__top" d="M3.5 9.5h17"/><path d="M8 3v4M16 3v4"/><path class="cal__tick" d="M8.5 14.5l2.4 2.4 4.6-4.8"/></svg></span>
+          Request a visit
+        </button>
+        <p class="form__done" id="done" role="status" hidden>Thanks. On the live site this goes straight to the owner's phone and inbox.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <p class="foot__brand" data-brand="name">Hearthline Heating and Cooling</p>
+    <p><a href="tel:+16135550142" data-tel data-brand="phone">(613) 555-0142</a></p>
+    <p class="foot__fine">Demo site by Comfort Call. Photos are illustrations.</p>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="Quick contact">
+  <a class="btn btn--call btn--solid" href="tel:+16135550142" data-tel>
+    <span class="btn__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span>Call
+  </a>
+  <a class="btn btn--text" href="sms:+16135550142" data-sms>
+    <span class="btn__ico btn__ico--bubble"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4v-4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg><i></i><i></i><i></i></span>Text
+  </a>
+  <a class="btn btn--book" href="#book">
+    <span class="btn__ico btn__ico--cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path class="cal__top" d="M3.5 9.5h17"/><path d="M8 3v4M16 3v4"/><path class="cal__tick" d="M8.5 14.5l2.4 2.4 4.6-4.8"/></svg></span>Book
+  </a>
+</nav>
+
+<script src="../companies.js"></script>
+<script src="../brand3d.js"></script>
+<script src="site.js?v=1"></script>
+</body>
+</html>
